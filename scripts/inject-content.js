@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const dataDir = path.join(__dirname, '..', 'data');
+const dataDir = path.join(__dirname, '..', 'data', 'mph101t');
 
 function inject(topicId, sectionId, blocks) {
   const p = path.join(dataDir, `units/unit-1/topics/${topicId}/sections/${sectionId}.json`);

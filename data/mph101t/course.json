@@ -1,0 +1,14 @@
+{
+  "courseCode": "MPH101T",
+  "courseName": "Modern Pharmaceutical Analytical Techniques",
+  "specialization": "Pharmaceutics",
+  "semester": 1,
+  "theoryHours": 60,
+  "credits": 4,
+  "marks": 100,
+  "syllabusSource": {
+    "organization": "Pharmacy Council of India",
+    "document": "M.Pharm Syllabus",
+    "url": "https://www.pci.nic.in/pdf/Syllabus_M_Pharm.pdf"
+  }
+}

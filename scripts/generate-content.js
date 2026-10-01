@@ -33,6 +33,7 @@ writeJson('index.json', indexData);
 // 2. Unit 1 Overview
 const unit1Data = {
   id: "unit-1",
+  number: "I",
   code: "UNIT I",
   title: "Spectroscopic Techniques",
   description: "A comprehensive study of major spectroscopic analytical techniques including UV-Visible, IR, Spectrofluorimetry, Flame Emission, and Atomic Absorption Spectroscopy.",
