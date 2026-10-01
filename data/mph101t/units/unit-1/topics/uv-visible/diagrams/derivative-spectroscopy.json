@@ -1,0 +1,10 @@
+{
+  "id": "derivative-spectroscopy",
+  "type": "process-flow",
+  "nodes": [
+    "Normal spectrum",
+    "Mathematical differentiation",
+    "First derivative",
+    "Second derivative"
+  ]
+}

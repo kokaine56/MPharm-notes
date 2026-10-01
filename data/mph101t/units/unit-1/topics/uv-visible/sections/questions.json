@@ -1,0 +1,39 @@
+{
+  "id": "questions",
+  "title": "Important Questions",
+  "blocks": [
+    {
+      "type": "subheading",
+      "content": "Long-Answer Questions"
+    },
+    {
+      "type": "numbered-list",
+      "items": [
+        "Explain the theory and principle of UV-Visible spectroscopy.",
+        "Discuss the different electronic transitions involved in UV-Visible spectroscopy.",
+        "Explain Lambert's law, Beer's law and the Beer-Lambert law.",
+        "Derive/explain the Beer-Lambert relationship and discuss its limitations and deviations.",
+        "Describe the instrumentation of a UV-Visible spectrophotometer.",
+        "Discuss the choice of solvents in UV-Visible spectroscopy.",
+        "Explain derivative spectroscopy, including first- and second-derivative methods and the zero-crossing technique."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Short-Answer Questions"
+    },
+    {
+      "type": "numbered-list",
+      "items": [
+        "Define chromophore and auxochrome.",
+        "What is λmax?",
+        "Define absorbance and transmittance.",
+        "What is molar absorptivity?",
+        "What is a bathochromic shift?",
+        "What is the hyperchromic effect?",
+        "Why is quartz used for UV measurements?",
+        "What is zero-crossing measurement?"
+      ]
+    }
+  ]
+}

@@ -1,47 +1,85 @@
 {
   "id": "uv-visible",
   "title": "UV-Visible Spectroscopy",
-  "shortDescription": "Electronic transitions, Beer-Lambert law, instrumentation, solvents and applications.",
+  "shortDescription": "Ultraviolet-Visible (UV-Visible) spectroscopy is an absorption spectroscopic technique used to study the interaction of ultraviolet and visible electromagnetic radiation with matter.",
   "sections": [
     {
       "id": "introduction",
-      "path": "./sections/introduction.json"
+      "title": "Introduction",
+      "path": "./sections/introduction.json",
+      "order": 1
     },
     {
       "id": "theory",
-      "path": "./sections/theory.json"
+      "title": "Theory of UV-Visible Spectroscopy",
+      "path": "./sections/theory.json",
+      "order": 2
     },
     {
       "id": "laws",
-      "path": "./sections/laws.json"
+      "title": "Laws of Absorption",
+      "path": "./sections/laws.json",
+      "order": 3
     },
     {
       "id": "beer-lambert-law",
-      "path": "./sections/beer-lambert-law.json"
+      "title": "Beer-Lambert Law",
+      "path": "./sections/beer-lambert-law.json",
+      "order": 4
     },
     {
       "id": "instrumentation",
-      "path": "./sections/instrumentation.json"
+      "title": "Instrumentation of UV-Visible Spectrophotometer",
+      "path": "./sections/instrumentation.json",
+      "order": 5
     },
     {
-      "id": "choice-of-solvents",
-      "path": "./sections/choice-of-solvents.json"
-    },
-    {
-      "id": "solvent-effect",
-      "path": "./sections/solvent-effect.json"
+      "id": "choice-of-solvent",
+      "title": "Choice of Solvent",
+      "path": "./sections/choice-of-solvent.json",
+      "order": 6
     },
     {
       "id": "applications",
-      "path": "./sections/applications.json"
+      "title": "Applications of UV-Visible Spectroscopy",
+      "path": "./sections/applications.json",
+      "order": 7
     },
     {
       "id": "difference-spectroscopy",
-      "path": "./sections/difference-spectroscopy.json"
+      "title": "Difference Spectroscopy",
+      "path": "./sections/difference-spectroscopy.json",
+      "order": 8
     },
     {
       "id": "derivative-spectroscopy",
-      "path": "./sections/derivative-spectroscopy.json"
+      "title": "Derivative Spectroscopy",
+      "path": "./sections/derivative-spectroscopy.json",
+      "order": 9
+    },
+    {
+      "id": "comparisons",
+      "title": "Important Comparisons",
+      "path": "./sections/comparisons.json",
+      "order": 10
+    },
+    {
+      "id": "exam-points",
+      "title": "High-Yield Examination Points",
+      "path": "./sections/exam-points.json",
+      "order": 11
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "path": "./sections/questions.json",
+      "order": 12
+    },
+    {
+      "id": "references",
+      "title": "References",
+      "path": "./sections/references.json",
+      "order": 13
     }
   ]
 }

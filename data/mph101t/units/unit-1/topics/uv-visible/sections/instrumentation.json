@@ -1,20 +1,96 @@
 {
   "id": "instrumentation",
-  "title": "Instrumentation",
-  "order": 5,
+  "title": "Instrumentation of UV-Visible Spectrophotometer",
   "blocks": [
     {
-      "type": "process-flow",
-      "id": "uv-vis-flow"
+      "type": "paragraph",
+      "content": "A UV-Visible spectrophotometer generally contains:"
     },
     {
-      "type": "bullet-list",
+      "type": "numbered-list",
       "items": [
-        "Radiation Sources: Deuterium lamp (UV), Tungsten-halogen lamp (Visible).",
-        "Monochromator: Gratings or prisms used to isolate a narrow waveband.",
-        "Sample Cells (Cuvettes): Quartz/fused silica (UV transparent), glass/plastic (visible only).",
-        "Detectors: Photomultiplier Tube (PMT), Photodiode Array (PDA)."
+        "Radiation source",
+        "Wavelength selector / monochromator",
+        "Sample compartment",
+        "Detector",
+        "Signal processing system",
+        "Display/readout"
       ]
+    },
+    {
+      "type": "process-flow",
+      "id": "uv-visible-process"
+    },
+    {
+      "type": "subheading",
+      "content": "5.1 Radiation sources"
+    },
+    {
+      "type": "paragraph",
+      "content": "The source must provide suitable radiation over the required wavelength range and should have adequate intensity and stability."
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "UV region: Deuterium discharge lamp",
+        "Visible region: Tungsten-halogen lamp"
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "5.4 Monochromator"
+    },
+    {
+      "type": "paragraph",
+      "content": "The monochromator selects a narrow wavelength band from the radiation provided by the source. Important components can include entrance slit, collimating optics, dispersing element, and exit slit. Modern UV-Visible instruments commonly use diffraction gratings."
+    },
+    {
+      "type": "subheading",
+      "content": "5.5 Sample cell / cuvette"
+    },
+    {
+      "type": "paragraph",
+      "content": "The sample is placed in a transparent cell. For measurements in the ultraviolet region, the cell material must transmit UV radiation adequately. Quartz or fused-silica cells are commonly used for UV measurements. Glass and many plastics absorb strongly in portions of the UV region."
+    },
+    {
+      "type": "subheading",
+      "content": "5.6 Detector"
+    },
+    {
+      "type": "paragraph",
+      "content": "The detector converts incident optical radiation into an electrical signal. Common detector types include photomultiplier tubes, photodiodes, and diode-array detectors."
+    },
+    {
+      "type": "subheading",
+      "content": "5.8 Single-beam spectrophotometer"
+    },
+    {
+      "type": "paragraph",
+      "content": "In a single-beam instrument, the radiation follows one optical path through the instrument. The reference/blank and sample measurements are generally made sequentially."
+    },
+    {
+      "type": "process-flow",
+      "id": "single-beam"
+    },
+    {
+      "type": "subheading",
+      "content": "5.9 Double-beam spectrophotometer"
+    },
+    {
+      "type": "paragraph",
+      "content": "A double-beam instrument divides or alternates the radiation so that sample and reference measurements can be compared through the instrument's optical system."
+    },
+    {
+      "type": "process-flow",
+      "id": "double-beam"
+    },
+    {
+      "type": "subheading",
+      "content": "5.10 Diode-array instruments"
+    },
+    {
+      "type": "paragraph",
+      "content": "A diode-array detector can measure many wavelengths simultaneously. This allows rapid acquisition of an entire spectrum and is particularly useful when fast spectral acquisition is required."
     }
   ]
 }

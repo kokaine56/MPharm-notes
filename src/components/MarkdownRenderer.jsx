@@ -148,15 +148,15 @@ export default function MarkdownRenderer({ blocks }) {
             );
 
           case 'diagram':
-            if (!block.data) return <div key={index} className="text-red-500">Missing diagram data for {block.id}</div>;
+          case 'process-flow':
+            if (!block.data) return <div key={index} className="text-red-500 text-sm">Missing diagram data for {block.id}</div>;
             if (block.data.type === 'hierarchy') {
               return <TreeDiagram key={index} data={block.data} />;
             }
-            return <div key={index} className="text-amber-500">Unsupported diagram type: {block.data.type}</div>;
-
-          case 'process-flow':
-            if (!block.data) return <div key={index} className="text-red-500">Missing process flow data for {block.id}</div>;
-            return <ProcessFlow key={index} steps={block.data.nodes} />;
+            if (block.data.type === 'process-flow') {
+              return <ProcessFlow key={index} steps={block.data.nodes} />;
+            }
+            return <div key={index} className="text-amber-500 text-sm">Unsupported diagram type: {block.data.type}</div>;
 
           default:
             return <div key={index} className="p-4 bg-amber-50 text-amber-700 rounded-md">Unsupported block type: {block.type}</div>;

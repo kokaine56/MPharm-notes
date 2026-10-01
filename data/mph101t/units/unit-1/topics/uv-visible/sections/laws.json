@@ -1,11 +1,48 @@
 {
   "id": "laws",
-  "title": "Laws",
-  "order": 3,
+  "title": "Laws of Absorption",
   "blocks": [
     {
       "type": "paragraph",
-      "content": "Content for Laws goes here."
+      "content": "The quantitative basis of UV-Visible absorption measurements involves the relationship between incident radiation, transmitted radiation, sample path length and concentration."
+    },
+    {
+      "type": "subheading",
+      "content": "3.1 Lambert's law"
+    },
+    {
+      "type": "paragraph",
+      "content": "Lambert's law describes the relationship between absorption/transmission and the path length of the absorbing medium. For a homogeneous absorbing medium under appropriate conditions, the transmittance decreases exponentially as the optical path length increases. In absorbance form, absorbance is proportional to path length when the other relevant variables remain constant."
+    },
+    {
+      "type": "formula",
+      "latex": "A \\propto b",
+      "description": "A = absorbance, b = path length"
+    },
+    {
+      "type": "subheading",
+      "content": "3.2 Beer's law"
+    },
+    {
+      "type": "paragraph",
+      "content": "Beer's law describes the relationship between absorbance and concentration. At a fixed wavelength and path length, under conditions where the law applies:"
+    },
+    {
+      "type": "formula",
+      "latex": "A \\propto c",
+      "description": "A = absorbance, c = concentration"
+    },
+    {
+      "type": "paragraph",
+      "content": "Thus, absorbance increases linearly with concentration over the appropriate analytical range."
+    },
+    {
+      "type": "subheading",
+      "content": "3.3 Bouguer-Lambert relationship"
+    },
+    {
+      "type": "paragraph",
+      "content": "Historically, Bouguer and Lambert described attenuation of radiation with path length, while Beer described the dependence on concentration. These relationships are combined in modern analytical practice in the Beer-Lambert law."
     }
   ]
 }

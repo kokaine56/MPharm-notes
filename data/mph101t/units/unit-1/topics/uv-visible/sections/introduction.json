@@ -1,26 +1,185 @@
 {
   "id": "introduction",
   "title": "Introduction",
-  "order": 1,
   "blocks": [
     {
       "type": "paragraph",
-      "content": "UV-Visible spectroscopy is a quantitative analytical technique that measures the absorption of ultraviolet (UV) and visible electromagnetic radiation by a substance."
+      "content": "UV-Visible spectroscopy, also called ultraviolet-visible absorption spectroscopy or UV-Vis spectrophotometry, is an instrumental analytical technique based on the measurement of the absorption of ultraviolet or visible electromagnetic radiation by a substance."
     },
     {
-      "type": "data-table",
-      "headers": ["Region", "Wavelength Range (nm)"],
-      "rows": [
-        ["Far UV (Vacuum UV)", "10 - 200 nm"],
-        ["Near UV (Analytical)", "200 - 400 nm"],
-        ["Visible", "400 - 800 nm"]
-      ]
+      "type": "paragraph",
+      "content": "When electromagnetic radiation of a suitable wavelength passes through a sample, part of the radiation may be absorbed. The absorbed energy causes an electronic transition from a lower-energy molecular orbital or electronic state to a higher-energy state."
+    },
+    {
+      "type": "paragraph",
+      "content": "UV-Visible spectroscopy is widely used in pharmaceutical analysis because many pharmaceutical substances contain chromophores that absorb ultraviolet or visible radiation."
+    },
+    {
+      "type": "paragraph",
+      "content": "The technique can be used for both qualitative and quantitative analysis."
+    },
+    {
+      "type": "paragraph",
+      "content": "For qualitative work, the position and shape of absorption bands, particularly the wavelength of maximum absorption (λmax), can provide useful information about a compound."
+    },
+    {
+      "type": "paragraph",
+      "content": "For quantitative analysis, absorbance is related to concentration through the Beer-Lambert law within its applicable range."
+    },
+    {
+      "type": "subheading",
+      "content": "1.1 Electromagnetic radiation"
+    },
+    {
+      "type": "paragraph",
+      "content": "Electromagnetic radiation has both wave and particle characteristics."
     },
     {
       "type": "key-points",
       "items": [
-        "The absorption of UV-Vis radiation causes excitation of valence electrons.",
-        "It is widely used for quantitative determination of highly conjugated organic compounds and transition metal ions."
+        "wavelength (λ)",
+        "frequency (ν)",
+        "velocity of light (c)",
+        "wavenumber (ν̄)"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The relationships are:"
+    },
+    {
+      "type": "formula",
+      "latex": "c = \\lambda\\nu",
+      "description": "c = velocity of light, λ = wavelength, ν = frequency"
+    },
+    {
+      "type": "formula",
+      "latex": "\\bar{\\nu} = \\frac{1}{\\lambda}",
+      "description": "ν̄ = wavenumber, λ = wavelength"
+    },
+    {
+      "type": "paragraph",
+      "content": "The energy of electromagnetic radiation is:"
+    },
+    {
+      "type": "formula",
+      "latex": "E = h\\nu",
+      "description": "E = energy, h = Planck's constant, ν = frequency"
+    },
+    {
+      "type": "formula",
+      "latex": "E = \\frac{hc}{\\lambda}",
+      "description": "E = energy, h = Planck's constant, c = velocity of light, λ = wavelength"
+    },
+    {
+      "type": "paragraph",
+      "content": "IMPORTANT: As wavelength decreases, the energy of radiation increases."
+    },
+    {
+      "type": "subheading",
+      "content": "1.2 UV and visible regions"
+    },
+    {
+      "type": "paragraph",
+      "content": "For pharmaceutical UV-Visible spectrophotometry, the commonly used analytical UV region is approximately: 200–400 nm."
+    },
+    {
+      "type": "paragraph",
+      "content": "The visible region is approximately: 400–800 nm."
+    },
+    {
+      "type": "paragraph",
+      "content": "The exact boundaries used for describing electromagnetic regions can vary slightly between references, but the above ranges are appropriate for routine UV-Visible spectrophotometric discussion."
+    },
+    {
+      "type": "paragraph",
+      "content": "IMPORTANT: Do not present these boundaries as an absolute physical boundary of all possible UV or visible radiation."
+    },
+    {
+      "type": "subheading",
+      "content": "1.3 Absorption"
+    },
+    {
+      "type": "paragraph",
+      "content": "When radiation passes through a sample, the incident radiation has an initial intensity and the transmitted radiation has a lower intensity if absorption occurs."
+    },
+    {
+      "type": "formula",
+      "latex": "T = \\frac{I}{I_0}",
+      "description": "Transmittance (T) where I₀ = incident intensity, I = transmitted intensity"
+    },
+    {
+      "type": "formula",
+      "latex": "\\%T = \\left(\\frac{I}{I_0}\\right) \\times 100",
+      "description": "Percentage transmittance"
+    },
+    {
+      "type": "formula",
+      "latex": "A = -\\log_{10}(T) = \\log_{10}\\left(\\frac{I_0}{I}\\right)",
+      "description": "Absorbance"
+    },
+    {
+      "type": "paragraph",
+      "content": "Absorbance is dimensionless."
+    },
+    {
+      "type": "subheading",
+      "content": "1.4 Chromophore"
+    },
+    {
+      "type": "paragraph",
+      "content": "A chromophore is the atom or group of atoms within a molecule responsible for absorption of UV or visible radiation associated with an electronic transition."
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "C=C",
+        "C=O",
+        "C=N",
+        "N=N",
+        "aromatic systems",
+        "conjugated π-electron systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The exact absorption wavelength depends on the molecular structure and electronic environment."
+    },
+    {
+      "type": "subheading",
+      "content": "1.5 Auxochrome"
+    },
+    {
+      "type": "paragraph",
+      "content": "An auxochrome is a substituent that, when attached to a chromophore, can modify the wavelength and/or intensity of absorption."
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "–OH",
+        "–NH₂",
+        "–OR"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "The effect of an auxochrome depends on its electronic interaction with the chromophore."
+    },
+    {
+      "type": "subheading",
+      "content": "1.6 λmax"
+    },
+    {
+      "type": "paragraph",
+      "content": "λmax is the wavelength at which a particular absorption band reaches its maximum absorbance."
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "It is useful for characterizing an absorption band",
+        "It is commonly selected for quantitative measurements",
+        "Measurement near an absorption maximum can provide good sensitivity",
+        "The exact analytical wavelength must be established experimentally for the substance and method"
       ]
     }
   ]

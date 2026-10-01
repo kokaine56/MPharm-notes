@@ -1,0 +1,58 @@
+{
+  "id": "choice-of-solvent",
+  "title": "Choice of Solvent",
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "The solvent is an important part of UV-Visible analysis because the solvent itself can absorb radiation and can sometimes influence the electronic spectrum of the analyte."
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "dissolve the analyte adequately",
+        "be sufficiently transparent at the analytical wavelength",
+        "not react with the analyte",
+        "provide adequate stability",
+        "be compatible with the sample cell"
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "6.1 Solvent cut-off"
+    },
+    {
+      "type": "paragraph",
+      "content": "Every solvent has a lower wavelength limit below which its own absorption becomes significant. This is commonly referred to as the solvent UV cut-off. The analytical wavelength should normally be sufficiently above the solvent's strong absorption region."
+    },
+    {
+      "type": "subheading",
+      "content": "6.2 Commonly used solvents"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "water",
+        "methanol",
+        "ethanol",
+        "acetonitrile",
+        "selected buffered aqueous systems"
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "6.3 Effect of solvent polarity"
+    },
+    {
+      "type": "paragraph",
+      "content": "Solvent polarity can affect the relative stabilization of ground and excited electronic states. As a result, changing the solvent can change λmax, absorption intensity, and band shape."
+    },
+    {
+      "type": "subheading",
+      "content": "6.5 pH and ionization"
+    },
+    {
+      "type": "paragraph",
+      "content": "For ionizable compounds, pH can change the proportion of different ionic forms. Different ionic forms may have different absorption spectra. This is particularly important for pharmaceutical substances containing acidic or basic functional groups."
+    }
+  ]
+}

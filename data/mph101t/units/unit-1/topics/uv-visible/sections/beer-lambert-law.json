@@ -1,42 +1,102 @@
 {
   "id": "beer-lambert-law",
   "title": "Beer-Lambert Law",
-  "order": 4,
   "blocks": [
     {
       "type": "paragraph",
-      "content": "The Beer-Lambert Law is the fundamental principle of quantitative spectrophotometry."
+      "content": "The Beer-Lambert law combines the dependence of absorbance on path length and concentration."
     },
     {
       "type": "formula",
-      "latex": "A = \\varepsilon b c",
-      "description": "Beer's Law"
+      "latex": "A = \\varepsilon bc",
+      "description": "A = absorbance, ε = molar absorptivity, b = optical path length, c = concentration of absorbing species"
     },
     {
-      "type": "bullet-list",
-      "items": [
-        "A = Absorbance (no units)",
-        "ε = Molar absorptivity (L·mol⁻¹·cm⁻¹)",
-        "b = Path length (usually 1 cm)",
-        "c = Concentration of the analyte (mol/L)"
-      ]
+      "type": "paragraph",
+      "content": "For molar concentration, ε has units of L mol⁻¹ cm⁻¹ when b is expressed in cm. Absorbance is dimensionless."
     },
     {
-      "type": "formula",
-      "latex": "A = -\\log_{10}(T) = 2 - \\log_{10}(\\%T)",
-      "description": "Relation of Absorbance to Transmittance"
+      "type": "diagram",
+      "id": "beer-lambert-concept"
     },
     {
       "type": "subheading",
-      "content": "Deviations from Beer's Law"
+      "content": "4.1 Transmittance relationship"
+    },
+    {
+      "type": "paragraph",
+      "content": "Since A = -log₁₀(T), combining this with the Beer-Lambert law gives:"
+    },
+    {
+      "type": "formula",
+      "latex": "-\\log_{10}(T) = \\varepsilon bc",
+      "description": "Relationship between Transmittance and Beer-Lambert Law"
+    },
+    {
+      "type": "subheading",
+      "content": "4.2 Percentage transmittance"
+    },
+    {
+      "type": "formula",
+      "latex": "A = 2 - \\log_{10}(\\%T)",
+      "description": "This relationship is useful when a spectrophotometer reports percentage transmittance."
+    },
+    {
+      "type": "subheading",
+      "content": "4.3 Meaning of molar absorptivity"
+    },
+    {
+      "type": "paragraph",
+      "content": "Molar absorptivity, ε, is a measure of how strongly a substance absorbs radiation at a specified wavelength."
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "the substance",
+        "wavelength",
+        "chemical environment",
+        "solvent and other relevant experimental conditions"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "A larger ε generally corresponds to stronger absorption at that wavelength."
+    },
+    {
+      "type": "subheading",
+      "content": "4.4 Beer-Lambert calibration curve"
+    },
+    {
+      "type": "paragraph",
+      "content": "For a fixed wavelength and path length, A = εbc. If ε and b remain constant, A ∝ c. Therefore, a plot of Absorbance vs concentration should be approximately linear over the concentration range in which Beer-Lambert behavior is valid. The slope is εb."
+    },
+    {
+      "type": "subheading",
+      "content": "4.5 Limitations and deviations"
+    },
+    {
+      "type": "paragraph",
+      "content": "Beer-Lambert law is not an unrestricted law. Deviations can be grouped into:"
     },
     {
       "type": "numbered-list",
       "items": [
-        "Real Deviations: Occur at high concentrations (>0.01M) where electrostatic interactions alter absorptivity.",
-        "Chemical Deviations: Analyte dissociates, associates, or reacts with the solvent.",
-        "Instrumental Deviations: Polychromatic light, stray light, mismatched cuvettes."
+        "Fundamental deviations",
+        "Chemical deviations",
+        "Instrumental deviations"
       ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Fundamental deviations: At higher concentrations, interactions between analyte particles and changes in refractive index can cause departures from ideal linearity."
+    },
+    {
+      "type": "paragraph",
+      "content": "Chemical deviations: Chemical changes involving the absorbing species can produce deviations. Examples include association, dissociation, acid-base equilibria, complex formation, and changes in ionization state."
+    },
+    {
+      "type": "paragraph",
+      "content": "Instrumental deviations: Important instrumental causes include stray radiation, insufficiently monochromatic radiation, and detector limitations. Stray radiation can become especially important at high absorbance and can cause negative deviation."
     }
   ]
 }

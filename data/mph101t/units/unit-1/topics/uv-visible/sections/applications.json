@@ -1,11 +1,58 @@
 {
   "id": "applications",
-  "title": "Applications",
-  "order": 8,
+  "title": "Applications of UV-Visible Spectroscopy",
   "blocks": [
     {
       "type": "paragraph",
-      "content": "Content for Applications goes here."
+      "content": "UV-Visible spectroscopy has many applications in pharmaceutical and analytical chemistry."
+    },
+    {
+      "type": "subheading",
+      "content": "7.1 Quantitative assay"
+    },
+    {
+      "type": "paragraph",
+      "content": "The most important routine application is quantitative determination of analytes using absorbance measurements via the Beer-Lambert law or a calibration curve."
+    },
+    {
+      "type": "subheading",
+      "content": "7.2 Identification / characterization"
+    },
+    {
+      "type": "paragraph",
+      "content": "The absorption spectrum and λmax can provide useful information for characterizing a substance, though it should not be treated as definitive structural identification on its own."
+    },
+    {
+      "type": "subheading",
+      "content": "7.3 Purity assessment"
+    },
+    {
+      "type": "paragraph",
+      "content": "UV spectra can sometimes be used to detect absorbing impurities or changes in spectral characteristics."
+    },
+    {
+      "type": "subheading",
+      "content": "7.4 Dissolution studies"
+    },
+    {
+      "type": "paragraph",
+      "content": "UV-Visible spectrophotometry can be used to quantify drug concentration in dissolution samples when the drug and formulation matrix permit."
+    },
+    {
+      "type": "subheading",
+      "content": "7.6 Multicomponent analysis"
+    },
+    {
+      "type": "paragraph",
+      "content": "If several components absorb in the same spectral region, simultaneous analysis can sometimes be performed using methods such as simultaneous equations, absorbance ratio methods, or derivative spectrophotometry."
+    },
+    {
+      "type": "subheading",
+      "content": "7.7 Reaction kinetics"
+    },
+    {
+      "type": "paragraph",
+      "content": "If one or more reactants/products absorb at a suitable wavelength, changes in absorbance can be monitored with time to track chemical reactions."
     }
   ]
 }

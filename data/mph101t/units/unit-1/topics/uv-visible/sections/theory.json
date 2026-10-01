@@ -1,39 +1,168 @@
 {
   "id": "theory",
-  "title": "Theory",
-  "order": 2,
+  "title": "Theory of UV-Visible Spectroscopy",
   "blocks": [
     {
       "type": "paragraph",
-      "content": "Absorption of UV-Visible radiation results in the excitation of electrons from lower energy molecular orbitals (bonding or non-bonding) to higher energy antibonding orbitals."
+      "content": "UV-Visible absorption occurs when a molecule absorbs radiation whose energy corresponds to the energy difference between two allowed or partially allowed electronic states."
+    },
+    {
+      "type": "paragraph",
+      "content": "The absorbed photon promotes an electron from a lower-energy orbital to a higher-energy orbital."
     },
     {
       "type": "formula",
       "latex": "\\Delta E = h\\nu = \\frac{hc}{\\lambda}",
-      "description": "Energy gap relation to wavelength"
+      "description": "A shorter wavelength corresponds to a larger energy difference."
     },
     {
       "type": "subheading",
-      "content": "Electronic Transitions"
+      "content": "2.1 Electronic transitions"
+    },
+    {
+      "type": "paragraph",
+      "content": "The important electronic transitions encountered in molecular UV-Visible spectroscopy include:"
     },
     {
       "type": "bullet-list",
       "items": [
-        "σ → σ*: High energy (vacuum UV <150 nm). Found in alkanes (e.g., Methane).",
-        "n → σ*: Lower energy (150-250 nm). Found in saturated compounds with heteroatoms (O, N, S, Halogens).",
-        "π → π*: Occurs in unsaturated compounds (double/triple bonds). Peak around 170-200 nm, heavily bathochromically shifted by conjugation.",
-        "n → π*: Occurs in compounds with multiple bonds containing heteroatoms (e.g., C=O). Lowest energy transition (longest wavelength)."
+        "σ → σ*",
+        "n → σ*",
+        "π → π*",
+        "n → π*"
       ]
     },
     {
-      "type": "definition",
-      "term": "Chromophore",
-      "definition": "A covalently bonded group of atoms that absorbs characteristic UV/Vis radiation regardless of whether color is produced (e.g., C=C, C=O, -NO2)."
+      "type": "key-points",
+      "items": [
+        "σ = bonding sigma orbital",
+        "π = bonding pi orbital",
+        "n = non-bonding orbital",
+        "σ* = antibonding sigma orbital",
+        "π* = antibonding pi orbital"
+      ]
     },
     {
-      "type": "definition",
-      "term": "Auxochrome",
-      "definition": "A saturated functional group with non-bonding electrons that, when attached to a chromophore, alters both the wavelength (bathochromic shift) and intensity (hyperchromic effect) of absorption (e.g., -OH, -NH2)."
+      "type": "diagram",
+      "id": "electronic-transitions"
+    },
+    {
+      "type": "subheading",
+      "content": "2.2 General energy order"
+    },
+    {
+      "type": "paragraph",
+      "content": "The approximate energy requirement for common molecular transitions is:"
+    },
+    {
+      "type": "paragraph",
+      "content": "σ → σ*  >  n → σ*  >  π → π*  >  n → π*"
+    },
+    {
+      "type": "paragraph",
+      "content": "Therefore, the approximate wavelength order is opposite:"
+    },
+    {
+      "type": "paragraph",
+      "content": "n → π*  >  π → π*  >  n → σ*  >  σ → σ*"
+    },
+    {
+      "type": "subheading",
+      "content": "2.3 σ → σ* transition"
+    },
+    {
+      "type": "paragraph",
+      "content": "A σ → σ* transition involves promotion of an electron from a sigma bonding orbital to a sigma antibonding orbital. It requires relatively high energy and therefore generally occurs at short wavelengths, often below the routinely useful UV range. It is characteristic of compounds containing saturated sigma bonds."
+    },
+    {
+      "type": "subheading",
+      "content": "2.4 n → σ* transition"
+    },
+    {
+      "type": "paragraph",
+      "content": "An n → σ* transition involves promotion of a non-bonding electron to a sigma antibonding orbital. It can occur in compounds containing heteroatoms with lone pairs, including oxygen, nitrogen, sulfur and halogens."
+    },
+    {
+      "type": "subheading",
+      "content": "2.5 π → π* transition"
+    },
+    {
+      "type": "paragraph",
+      "content": "A π → π* transition involves promotion of an electron from a pi bonding orbital to a pi antibonding orbital."
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "C=C bonds",
+        "conjugated double bonds",
+        "aromatic systems",
+        "other unsaturated chromophoric systems"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Conjugation generally lowers the energy gap and can shift absorption toward longer wavelengths."
+    },
+    {
+      "type": "subheading",
+      "content": "2.6 n → π* transition"
+    },
+    {
+      "type": "paragraph",
+      "content": "An n → π* transition involves promotion of a non-bonding electron to a pi antibonding orbital. It is commonly associated with compounds containing groups such as carbonyls. These transitions are generally lower-energy transitions than σ → σ* and often have lower intensity."
+    },
+    {
+      "type": "subheading",
+      "content": "2.7 Conjugation"
+    },
+    {
+      "type": "paragraph",
+      "content": "Conjugation allows π electrons to become delocalized over adjacent atoms. Increased conjugation generally reduces the energy difference between relevant electronic states and may shift an absorption band toward a longer wavelength. This phenomenon is important in understanding why many conjugated organic molecules absorb in the near-UV or visible region."
+    },
+    {
+      "type": "subheading",
+      "content": "2.8 Bathochromic shift"
+    },
+    {
+      "type": "paragraph",
+      "content": "A bathochromic shift is a shift of an absorption band toward a longer wavelength. It is also called a red shift."
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "increased conjugation",
+        "structural changes that reduce the electronic energy gap",
+        "appropriate solvent effects",
+        "ionization or substitution effects in suitable systems"
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "2.9 Hypsochromic shift"
+    },
+    {
+      "type": "paragraph",
+      "content": "A hypsochromic shift is a shift of an absorption band toward a shorter wavelength. It is also called a blue shift. It can occur when structural or environmental changes increase the effective electronic energy gap."
+    },
+    {
+      "type": "subheading",
+      "content": "2.10 Hyperchromic effect"
+    },
+    {
+      "type": "paragraph",
+      "content": "A hyperchromic effect refers to an increase in absorption intensity."
+    },
+    {
+      "type": "subheading",
+      "content": "2.11 Hypochromic effect"
+    },
+    {
+      "type": "paragraph",
+      "content": "A hypochromic effect refers to a decrease in absorption intensity."
+    },
+    {
+      "type": "paragraph",
+      "content": "IMPORTANT: Do not confuse Bathochromic/hypsochromic (wavelength shifts) with Hyperchromic/hypochromic (changes in intensity)."
     }
   ]
 }

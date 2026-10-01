@@ -1,11 +1,62 @@
 {
   "id": "derivative-spectroscopy",
   "title": "Derivative Spectroscopy",
-  "order": 10,
   "blocks": [
     {
       "type": "paragraph",
-      "content": "Content for Derivative Spectroscopy goes here."
+      "content": "Derivative spectrophotometry involves mathematically transforming an ordinary absorption spectrum by calculating the derivative of absorbance with respect to wavelength."
+    },
+    {
+      "type": "diagram",
+      "id": "derivative-spectroscopy"
+    },
+    {
+      "type": "formula",
+      "latex": "\\frac{dA}{d\\lambda}",
+      "description": "First derivative"
+    },
+    {
+      "type": "formula",
+      "latex": "\\frac{d^2A}{d\\lambda^2}",
+      "description": "Second derivative"
+    },
+    {
+      "type": "subheading",
+      "content": "9.3 Zero-crossing method"
+    },
+    {
+      "type": "paragraph",
+      "content": "The zero-crossing method is widely used in derivative spectrophotometry. At a selected wavelength, the derivative signal of one component can pass through zero while another component produces a measurable derivative signal, allowing selective measurement."
+    },
+    {
+      "type": "subheading",
+      "content": "9.4 Advantages"
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "improved resolution of overlapping bands",
+        "better discrimination between closely absorbing components",
+        "useful selectivity in multicomponent analysis",
+        "reduced influence of broad background signals"
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "9.5 Limitations"
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "increased noise",
+        "dependence on wavelength interval/data processing parameters",
+        "sensitivity to spectral quality",
+        "need for appropriate smoothing"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Higher-order derivatives generally require greater care because noise can become increasingly significant."
     }
   ]
 }

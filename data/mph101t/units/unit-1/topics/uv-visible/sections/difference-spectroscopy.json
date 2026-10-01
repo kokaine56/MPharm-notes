@@ -1,11 +1,35 @@
 {
   "id": "difference-spectroscopy",
   "title": "Difference Spectroscopy",
-  "order": 9,
   "blocks": [
     {
       "type": "paragraph",
-      "content": "Content for Difference Spectroscopy goes here."
+      "content": "Difference spectroscopy is a spectrophotometric technique in which the spectrum of one sample or condition is compared mathematically with the spectrum of another reference sample or condition."
+    },
+    {
+      "type": "diagram",
+      "id": "difference-spectroscopy"
+    },
+    {
+      "type": "formula",
+      "latex": "\\Delta A(\\lambda) = A_1(\\lambda) - A_2(\\lambda)",
+      "description": "Difference spectrum equation"
+    },
+    {
+      "type": "subheading",
+      "content": "8.2 Importance"
+    },
+    {
+      "type": "paragraph",
+      "content": "Difference spectroscopy can help reveal small spectral changes, changes caused by chemical environment or ionization, and spectral features that are obscured in ordinary spectra."
+    },
+    {
+      "type": "subheading",
+      "content": "8.4 Important limitation"
+    },
+    {
+      "type": "paragraph",
+      "content": "Difference spectroscopy does not automatically eliminate all interference. The reference and sample must be appropriately selected and the experimental conditions must be controlled."
     }
   ]
 }

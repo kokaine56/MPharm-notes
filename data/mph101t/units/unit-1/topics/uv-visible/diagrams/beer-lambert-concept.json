@@ -1,0 +1,9 @@
+{
+  "id": "beer-lambert-concept",
+  "type": "process-flow",
+  "nodes": [
+    "Incident radiation I₀",
+    "Sample (concentration c, path length b)",
+    "Transmitted radiation I"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "comparisons",
+  "title": "Important Comparisons",
+  "blocks": [
+    {
+      "type": "subheading",
+      "content": "Absorbance vs Transmittance"
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Absorbance (A)",
+        "Transmittance (T)"
+      ],
+      "rows": [
+        [
+          "A = -log₁₀(T)",
+          "T = I/I₀"
+        ],
+        [
+          "Higher absorbance means lower transmitted radiation.",
+          "Higher transmittance means more radiation passes through the sample."
+        ]
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Bathochromic vs Hypsochromic"
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Bathochromic",
+        "Hypsochromic"
+      ],
+      "rows": [
+        [
+          "shift toward longer wavelength",
+          "shift toward shorter wavelength"
+        ]
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Hyperchromic vs Hypochromic"
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Hyperchromic",
+        "Hypochromic"
+      ],
+      "rows": [
+        [
+          "increase in absorption intensity",
+          "decrease in absorption intensity"
+        ]
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Single beam vs Double beam"
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Single beam",
+        "Double beam"
+      ],
+      "rows": [
+        [
+          "Sample/reference measurements are made sequentially through one optical path.",
+          "Sample and reference measurements are compared through the instrument's optical arrangement."
+        ]
+      ]
+    }
+  ]
+}

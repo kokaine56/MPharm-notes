@@ -1,0 +1,12 @@
+{
+  "id": "uv-visible-process",
+  "type": "process-flow",
+  "nodes": [
+    "Source",
+    "Wavelength Selector",
+    "Sample",
+    "Detector",
+    "Signal Processing",
+    "Display"
+  ]
+}

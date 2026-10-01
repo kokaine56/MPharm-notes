@@ -1,0 +1,16 @@
+{
+  "id": "references",
+  "title": "References",
+  "blocks": [
+    {
+      "type": "numbered-list",
+      "items": [
+        "Pharmacy Council of India, M.Pharm syllabus (Official syllabus source).",
+        "David Harvey / Chemistry LibreTexts, Instrumental Analysis — Introduction to Ultraviolet/Visible Absorption Spectrometry.",
+        "Chemistry LibreTexts, Beer-Lambert Law / Beer's Law.",
+        "Chemistry LibreTexts, UV-Visible Spectrometer.",
+        "Peer-reviewed pharmaceutical analytical literature for derivative spectrophotometry examples."
+      ]
+    }
+  ]
+}
