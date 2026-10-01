@@ -1,0 +1,85 @@
+{
+  "id": "laws-of-absorption",
+  "title": "5. Laws of Light Absorption",
+  "order": 5,
+  "blocks": [
+    {
+      "type": "subheading",
+      "content": "A. Lambert's Law (Bouguer-Lambert Law)"
+    },
+    {
+      "type": "paragraph",
+      "content": "Statement: When a beam of monochromatic radiation passes perpendicularly through a homogeneous absorbing medium, the rate of decrease in radiant power (intensity) with the thickness (path length) of the absorbing medium is directly proportional to the radiant power (intensity) of the incident radiation."
+    },
+    {
+      "type": "formula",
+      "latex": "-\\frac{dI}{db} = k_1 I",
+      "description": "I = Intensity of radiation at thickness b, b = Path length (thickness), k₁ = Proportionality constant (absorption coefficient)"
+    },
+    {
+      "type": "paragraph",
+      "content": "Integrated Form:"
+    },
+    {
+      "type": "formula",
+      "latex": "\\ln\\left(\\frac{I_0}{I}\\right) = k_1 b \\implies \\log_{10}\\left(\\frac{I_0}{I}\\right) = Kb",
+      "description": "Where I₀ is the incident intensity and I is transmitted intensity."
+    },
+    {
+      "type": "subheading",
+      "content": "B. Beer's Law"
+    },
+    {
+      "type": "paragraph",
+      "content": "Statement: When a beam of monochromatic radiation passes through an absorbing solution, the rate of decrease in radiant power with the concentration of the absorbing solute is directly proportional to the radiant power of the incident radiation."
+    },
+    {
+      "type": "formula",
+      "latex": "-\\frac{dI}{dc} = k_2 I",
+      "description": "c = Concentration of absorbing species, k₂ = Constant dependent on the absorbing solute"
+    },
+    {
+      "type": "paragraph",
+      "content": "Integrated Form:"
+    },
+    {
+      "type": "formula",
+      "latex": "\\log_{10}\\left(\\frac{I_0}{I}\\right) = K'c",
+      "description": ""
+    },
+    {
+      "type": "subheading",
+      "content": "Comparative Summary: Lambert's vs. Beer's Law"
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Feature",
+        "Lambert's Law",
+        "Beer's Law"
+      ],
+      "rows": [
+        [
+          "Primary Variable",
+          "Path length / thickness (b)",
+          "Solute concentration (c)"
+        ],
+        [
+          "Constant Condition",
+          "Concentration kept constant",
+          "Path length kept constant"
+        ],
+        [
+          "Physical Scope",
+          "Applicable to all absorbing media (solids, liquids, gases)",
+          "Applicable specifically to solutions and dilute gaseous mixtures"
+        ],
+        [
+          "Core Limitation",
+          "Neglects refractive index variations",
+          "Restricted to dilute solutions (<0.01 M)"
+        ]
+      ]
+    }
+  ]
+}

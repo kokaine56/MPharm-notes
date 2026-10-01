@@ -1,0 +1,40 @@
+{
+  "id": "revision",
+  "title": "17. Last-Minute Revision",
+  "order": 17,
+  "blocks": [
+    {
+      "type": "bullet-list",
+      "items": [
+        "UV Range: Near UV: 200–400 nm; Vacuum UV: 10–200 nm.",
+        "Visible Range: 400–800 nm.",
+        "Core Mechanism: Electronic excitation coupled with vibrational and rotational transitions.",
+        "Energy Order: σ→σ* > n→σ* > π→π* > n→π*.",
+        "π→π* Transition: Symmetry-allowed, high intensity (ε > 10,000).",
+        "n→π* Transition: Symmetry-forbidden, low intensity (ε < 100).",
+        "Chromophore: Covalently unsaturated group that absorbs light (e.g., C=C, C=O, NO₂).",
+        "Auxochrome: Saturated group with lone pairs that increases λmax and ε when attached to a chromophore (e.g., −OH, −NH₂).",
+        "Bathochromic Shift (Red Shift): Shift of λmax to longer wavelength.",
+        "Hypsochromic Shift (Blue Shift): Shift of λmax to shorter wavelength.",
+        "Hyperchromic Effect: Increase in absorption intensity (ε).",
+        "Hypochromic Effect: Decrease in absorption intensity (ε).",
+        "Phenol in Alkali: Bathochromic shift due to phenolate ion formation (270→287 nm).",
+        "Aniline in Acid: Hypsochromic shift due to anilinium ion formation (280→254 nm).",
+        "Beer-Lambert Equation: A = log₁₀(I₀/It) = ε·b·c.",
+        "Transmittance Equation: A = 2 − log₁₀(%T).",
+        "Specific Absorbance Formula: ε = (A¹%₁cm × MW) / 10.",
+        "UV Source: Deuterium Arc Lamp (D₂, 190–380 nm).",
+        "Visible Source: Tungsten Filament Lamp (350–2500 nm).",
+        "Cuvette for UV: Quartz/Fused Silica (glass absorbs below 350 nm).",
+        "High Sensitivity Detector: Photomultiplier Tube (PMT, internal gain 10⁶–10⁷).",
+        "Simultaneous Multi-wavelength Detector: Photodiode Array (PDA/DAD).",
+        "Solvent Cut-offs: Acetonitrile (190 nm), Water (191 nm), Methanol (205 nm).",
+        "Polarity effect on π→π*: Red shift (excited state stabilized).",
+        "Polarity effect on n→π*: Blue shift (ground state stabilized by H-bonding).",
+        "Difference Spectroscopy (ΔA): Eliminates excipient interference using two different chemical states.",
+        "Derivative Spectroscopy (D₁, D₂): Mathematical differentiation of spectra; resolves overlapping peaks and eliminates background scattering.",
+        "Second Derivative Characteristic: Sharp negative peak at original λmax with narrowed bandwidth."
+      ]
+    }
+  ]
+}

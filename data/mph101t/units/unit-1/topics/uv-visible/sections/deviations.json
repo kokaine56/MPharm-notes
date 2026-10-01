@@ -1,0 +1,71 @@
+{
+  "id": "deviations",
+  "title": "7. Deviations from Beer-Lambert Law",
+  "order": 7,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Deviations occur when an experimental plot of Absorbance vs. Concentration is not linear across the measured concentration range."
+    },
+    {
+      "type": "subheading",
+      "content": "1. Fundamental / Real Deviations"
+    },
+    {
+      "type": "paragraph",
+      "content": "High Concentration Effects (c > 0.01 M): At elevated concentrations, the average electrostatic distance between absorbing analyte molecules decreases. Solute molecules interact, distorting individual electron charge distributions and altering the molar absorptivity (ε)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Refractive Index (n) Variation: Beer-Lambert Law assumes constant refractive index. At high concentrations, n shifts significantly:"
+    },
+    {
+      "type": "formula",
+      "latex": "A_{corrected} = \\varepsilon \\cdot b \\cdot c \\cdot \\left[\\frac{n}{(n^2+2)^2}\\right]",
+      "description": ""
+    },
+    {
+      "type": "subheading",
+      "content": "2. Chemical Deviations"
+    },
+    {
+      "type": "paragraph",
+      "content": "Caused by shifts in chemical equilibria involving the absorbing analyte:"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Association, Dissociation, or Polymerization: Example — Methylene blue dimerizes at higher concentrations; monomer and dimer possess distinct λmax and ε.",
+        "Solvolysis / Complexation: Interactions with solvent forming coordinate or solvated species.",
+        "pH-Dependent Equilibria: Unbuffered solutions containing acid-base indicators show variable absorption depending on the ratio of ionized to unionized forms."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Example: Potassium dichromate equilibrium:"
+    },
+    {
+      "type": "formula",
+      "latex": "\\text{Cr}_2\\text{O}_7^{2-} + \\text{H}_2\\text{O} \\rightleftharpoons 2\\text{HCrO}_4^{-} \\rightleftharpoons 2\\text{CrO}_4^{2-} + 2\\text{H}^+",
+      "description": ""
+    },
+    {
+      "type": "subheading",
+      "content": "3. Instrumental Deviations"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Polychromatic Radiation (Stray Light / Non-monochromaticity): The law strictly holds only for truly monochromatic light. If incident light contains wavelengths λ₁ and λ₂ with molar absorptivities ε₁ ≠ ε₂, the measured absorbance curve flattens (negative deviation).",
+        "Stray Light (Is): Radiation passing through the system hitting the detector without traversing the sample. Causes severe negative deviations at high absorbance values (A > 2.0).",
+        "Detector Non-linearity & Noise: Sluggish detector response at high radiant flux or low light intensity.",
+        "Cell Mismatch and Imperfections: Non-parallel windows, smudged surfaces, dust particles, and optical path length differences between sample and reference cuvettes."
+      ]
+    },
+    {
+      "type": "formula",
+      "latex": "A_{apparent} = \\log_{10}\\left(\\frac{I_0 + I_s}{I_t + I_s}\\right)",
+      "description": "Effect of stray light (Is) on apparent absorbance"
+    }
+  ]
+}

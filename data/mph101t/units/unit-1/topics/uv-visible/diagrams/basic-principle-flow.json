@@ -1,0 +1,12 @@
+{
+  "id": "basic-principle-flow",
+  "type": "process-flow",
+  "nodes": [
+    "Light Source",
+    "Monochromator",
+    "Sample",
+    "Detector",
+    "Amplifier",
+    "Readout"
+  ]
+}

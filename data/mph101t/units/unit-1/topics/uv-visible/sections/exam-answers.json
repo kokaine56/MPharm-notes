@@ -1,0 +1,139 @@
+{
+  "id": "exam-answers",
+  "title": "15. Ready-to-Write Exam Answers",
+  "order": 15,
+  "blocks": [
+    {
+      "type": "subheading",
+      "content": "QUESTION 1: Explain the Beer-Lambert Law, its mathematical derivation, and causes of deviation. [10 Marks]"
+    },
+    {
+      "type": "paragraph",
+      "content": "1. Statement: The Beer-Lambert Law states that when a beam of monochromatic radiation passes through a clear, homogeneous absorbing solution, the decrease in the radiant power of light with the path length and concentration of the solution is directly proportional to the incident radiant power."
+    },
+    {
+      "type": "paragraph",
+      "content": "2. Derivation: Combining Lambert's Law and Beer's Law:"
+    },
+    {
+      "type": "formula",
+      "latex": "-\\frac{dI}{I} = k \\cdot c \\cdot db",
+      "description": ""
+    },
+    {
+      "type": "paragraph",
+      "content": "Integrating between limits: when b = 0, I = I₀; when path length is b, transmitted intensity is It:"
+    },
+    {
+      "type": "formula",
+      "latex": "\\int_{I_0}^{I_t} -\\frac{dI}{I} = k \\cdot c \\int_0^b db",
+      "description": ""
+    },
+    {
+      "type": "formula",
+      "latex": "-\\ln\\left(\\frac{I_t}{I_0}\\right) = k \\cdot c \\cdot b",
+      "description": ""
+    },
+    {
+      "type": "paragraph",
+      "content": "Converting natural logarithm (ln) to common logarithm (log₁₀):"
+    },
+    {
+      "type": "formula",
+      "latex": "\\log_{10}\\left(\\frac{I_0}{I_t}\\right) = \\frac{k}{2.303} \\cdot c \\cdot b",
+      "description": ""
+    },
+    {
+      "type": "paragraph",
+      "content": "Substituting A = log₁₀(I₀/It) and ε = k/2.303:"
+    },
+    {
+      "type": "formula",
+      "latex": "A = \\varepsilon \\cdot b \\cdot c",
+      "description": "A = Absorbance (unitless), ε = Molar absorptivity (L·mol⁻¹·cm⁻¹), b = Path length (cm), c = Concentration (mol·L⁻¹)"
+    },
+    {
+      "type": "paragraph",
+      "content": "3. Deviations:"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Real / Fundamental: High concentrations (>0.01 M) cause inter-molecular interactions altering ε; refractive index changes at high solute loads.",
+        "Chemical: Association, dissociation, ionization of analyte. Example: K₂Cr₂O₇ shifting between Cr₂O₇²⁻ and CrO₄²⁻ with pH. Solvent forming solvated complexes.",
+        "Instrumental: Non-monochromatic radiation flattens curve (negative deviation). Stray light leads to negative deviations at high absorbance. Mismatched cuvettes cause path length differences."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "QUESTION 2: Explain the electronic transitions involved in UV-Visible Spectroscopy. [5 Marks]"
+    },
+    {
+      "type": "paragraph",
+      "content": "1. Principle: Absorption of UV-Vis radiation causes excitation of electrons from bonding/non-bonding orbitals to anti-bonding orbitals. The energy absorbed must match the gap ΔE = hν."
+    },
+    {
+      "type": "paragraph",
+      "content": "2. Types of Transitions:"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "σ→σ* Transition: Promotion of σ bonding electron to σ* anti-bonding orbital. Very high energy; absorbs in Vacuum UV (<200 nm). Example: Methane (C–H bond) at 125 nm.",
+        "n→σ* Transition: Promotion of unshared lone pair to σ* orbital. Absorbs 160–260 nm. Example: Methanol at 183 nm.",
+        "π→π* Transition: π bonding to π* anti-bonding orbital. Readily accessible UV-Vis region (200–700 nm). High molar absorptivity (ε > 10,000). Example: 1,3-Butadiene at 217 nm.",
+        "n→π* Transition: Non-bonding electron to π* orbital. Lowest energy; absorbs 270–350 nm. Symmetry forbidden, low intensity (ε < 100). Example: Acetone (279 nm, ε ≈ 15)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "3. Energy Sequence:"
+    },
+    {
+      "type": "formula",
+      "latex": "\\sigma \\to \\sigma^* > n \\to \\sigma^* > \\pi \\to \\pi^* > n \\to \\pi^*",
+      "description": ""
+    },
+    {
+      "type": "subheading",
+      "content": "QUESTION 3: Write a complete note on Derivative Spectroscopy. [5 Marks]"
+    },
+    {
+      "type": "paragraph",
+      "content": "1. Definition: Derivative Spectroscopy involves calculating and displaying the first, second, or higher-order derivatives of absorbance with respect to wavelength (dA/dλ, d²A/dλ², etc.) as a function of wavelength."
+    },
+    {
+      "type": "paragraph",
+      "content": "2. Principle and Mathematical Characteristic:"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "First Derivative (D₁ = dA/dλ): Converts peak maximum (λmax) into a zero-crossing point (dA/dλ = 0). Peak amplitude is proportional to analyte concentration.",
+        "Second Derivative (D₂ = d²A/dλ²): Inverts the original peak into a sharp negative band. Bandwidth narrows by a factor of ≈1.7, separating closely overlapping adjacent peaks."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "3. Advantages:"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Resolves Overlapping Spectra: Resolves multi-component mixtures with overlapping absorption profiles without physical extraction or chromatographic separation.",
+        "Suppression of Broad Background Interference: Scattering from matrix turbidity or formulation excipients (Abackground = aλ + b) drops to zero in second derivative spectra."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "4. Pharmaceutical Applications:"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Assay of Paracetamol and Ibuprofen combinations in solid oral dosage forms.",
+        "Quantification of drugs in colloidal suspensions, liposomes, and ophthalmic preparations without filtration."
+      ]
+    }
+  ]
+}

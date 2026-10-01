@@ -1,6 +1,0 @@
-{
-  "id": "fes-flow",
-  "type": "process-flow",
-  "title": "Flame Emission Spectroscopy Process",
-  "nodes": ["Sample", "Nebulizer", "Flame (Atomization & Excitation)", "Monochromator", "Detector"]
-}

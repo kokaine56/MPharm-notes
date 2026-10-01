@@ -1,11 +1,105 @@
 {
   "id": "choice-of-solvents",
-  "title": "Choice of Solvents",
-  "order": 6,
+  "title": "9. Choice of Solvents",
+  "order": 9,
   "blocks": [
     {
-      "type": "paragraph",
-      "content": "Content for Choice of Solvents goes here."
+      "type": "subheading",
+      "content": "Ideal Solvent Criteria"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Must not absorb radiation at the analytical wavelength (λmax) of the analyte.",
+        "Must dissolve the required concentration of the analyte without chemical reaction.",
+        "Must yield a stable, clear, non-fluorescing, and non-scattering solution.",
+        "Must maintain consistent pH (buffered systems preferred where ionization occurs).",
+        "Must be volatile-stable and safe (low toxicity, low flammability)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Solvent UV Cut-Off Concept"
+    },
+    {
+      "type": "definition",
+      "term": "Solvent Cut-Off Wavelength",
+      "definition": "The wavelength below which the solvent itself exhibits significant absorbance (A ≥ 1.0 in a 1.0 cm path length cell against air/water). Measurements must always be performed above the cut-off value."
+    },
+    {
+      "type": "subheading",
+      "content": "Important Solvents and UV Cut-Off Values"
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Solvent",
+        "UV Cut-off (nm)",
+        "Polarity Character",
+        "Analytical Suitability"
+      ],
+      "rows": [
+        [
+          "Acetonitrile",
+          "190 nm",
+          "Polar aprotic",
+          "Excellent for far UV and reverse-phase HPLC."
+        ],
+        [
+          "Water (Milli-Q)",
+          "191 nm",
+          "Highly polar protic",
+          "Ideal transparent solvent for water-soluble drugs."
+        ],
+        [
+          "Cyclohexane",
+          "205 nm",
+          "Non-polar",
+          "Preserves fine vibrational structure of aromatics."
+        ],
+        [
+          "n-Hexane",
+          "201 nm",
+          "Non-polar",
+          "Excellent inert solvent for lipophilic molecules."
+        ],
+        [
+          "Methanol",
+          "205 nm",
+          "Polar protic",
+          "Widely used general pharmaceutical solvent."
+        ],
+        [
+          "Ethanol (95%)",
+          "205 nm",
+          "Polar protic",
+          "Clean transmission above 210 nm."
+        ],
+        [
+          "Dichloromethane",
+          "233 nm",
+          "Moderately polar",
+          "Use strictly above 245 nm."
+        ],
+        [
+          "Chloroform",
+          "245 nm",
+          "Moderately polar",
+          "Stabilized with ethanol; avoid below 250 nm."
+        ],
+        [
+          "Benzene",
+          "280 nm",
+          "Aromatic non-polar",
+          "Absorbs strongly due to π→π*; poor UV solvent."
+        ],
+        [
+          "Acetone",
+          "330 nm",
+          "Polar carbonyl",
+          "Strong n→π* transition; unusable below 340 nm."
+        ]
+      ]
     }
   ]
 }

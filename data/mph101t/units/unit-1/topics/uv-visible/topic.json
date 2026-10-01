@@ -1,85 +1,109 @@
 {
   "id": "uv-visible",
   "title": "UV-Visible Spectroscopy",
-  "shortDescription": "Ultraviolet-Visible (UV-Visible) spectroscopy is an absorption spectroscopic technique used to study the interaction of ultraviolet and visible electromagnetic radiation with matter.",
+  "shortDescription": "An electronic absorption spectroscopy technique in which molecules absorb radiant energy in the UV (200–400 nm) and visible (400–800 nm) regions, promoting valence electrons from ground to excited electronic states.",
   "sections": [
     {
       "id": "introduction",
-      "title": "Introduction",
+      "title": "1. Introduction",
       "path": "./sections/introduction.json",
       "order": 1
     },
     {
       "id": "theory",
-      "title": "Theory of UV-Visible Spectroscopy",
+      "title": "2. Theory",
       "path": "./sections/theory.json",
       "order": 2
     },
     {
-      "id": "laws",
-      "title": "Laws of Absorption",
-      "path": "./sections/laws.json",
+      "id": "electronic-transitions",
+      "title": "3. Electronic Transitions",
+      "path": "./sections/electronic-transitions.json",
       "order": 3
     },
     {
-      "id": "beer-lambert-law",
-      "title": "Beer-Lambert Law",
-      "path": "./sections/beer-lambert-law.json",
+      "id": "chromophores-shifts",
+      "title": "4. Chromophores, Auxochromes & Spectral Shifts",
+      "path": "./sections/chromophores-shifts.json",
       "order": 4
     },
     {
-      "id": "instrumentation",
-      "title": "Instrumentation of UV-Visible Spectrophotometer",
-      "path": "./sections/instrumentation.json",
+      "id": "laws-of-absorption",
+      "title": "5. Laws of Light Absorption",
+      "path": "./sections/laws-of-absorption.json",
       "order": 5
     },
     {
-      "id": "choice-of-solvent",
-      "title": "Choice of Solvent",
-      "path": "./sections/choice-of-solvent.json",
+      "id": "beer-lambert-law",
+      "title": "6. Beer-Lambert Law (In-Depth)",
+      "path": "./sections/beer-lambert-law.json",
       "order": 6
     },
     {
-      "id": "applications",
-      "title": "Applications of UV-Visible Spectroscopy",
-      "path": "./sections/applications.json",
+      "id": "deviations",
+      "title": "7. Deviations from Beer-Lambert Law",
+      "path": "./sections/deviations.json",
       "order": 7
     },
     {
-      "id": "difference-spectroscopy",
-      "title": "Difference Spectroscopy",
-      "path": "./sections/difference-spectroscopy.json",
+      "id": "instrumentation",
+      "title": "8. Instrumentation",
+      "path": "./sections/instrumentation.json",
       "order": 8
     },
     {
-      "id": "derivative-spectroscopy",
-      "title": "Derivative Spectroscopy",
-      "path": "./sections/derivative-spectroscopy.json",
+      "id": "choice-of-solvents",
+      "title": "9. Choice of Solvents",
+      "path": "./sections/choice-of-solvents.json",
       "order": 9
     },
     {
-      "id": "comparisons",
-      "title": "Important Comparisons",
-      "path": "./sections/comparisons.json",
+      "id": "solvent-effects",
+      "title": "10. Solvent Effects",
+      "path": "./sections/solvent-effects.json",
       "order": 10
     },
     {
-      "id": "exam-points",
-      "title": "High-Yield Examination Points",
-      "path": "./sections/exam-points.json",
+      "id": "applications",
+      "title": "11. Pharmaceutical Applications",
+      "path": "./sections/applications.json",
       "order": 11
     },
     {
-      "id": "questions",
-      "title": "Questions",
-      "path": "./sections/questions.json",
+      "id": "difference-spectroscopy",
+      "title": "12. Difference Spectroscopy",
+      "path": "./sections/difference-spectroscopy.json",
       "order": 12
     },
     {
-      "id": "references",
-      "title": "References",
-      "path": "./sections/references.json",
+      "id": "derivative-spectroscopy",
+      "title": "13. Derivative Spectroscopy",
+      "path": "./sections/derivative-spectroscopy.json",
       "order": 13
+    },
+    {
+      "id": "formulas",
+      "title": "14. Important Formulas & Constants",
+      "path": "./sections/formulas.json",
+      "order": 14
+    },
+    {
+      "id": "exam-answers",
+      "title": "15. Ready-to-Write Exam Answers",
+      "path": "./sections/exam-answers.json",
+      "order": 15
+    },
+    {
+      "id": "exam-questions",
+      "title": "16. Important Exam Questions",
+      "path": "./sections/exam-questions.json",
+      "order": 16
+    },
+    {
+      "id": "revision",
+      "title": "17. Last-Minute Revision",
+      "path": "./sections/revision.json",
+      "order": 17
     }
   ]
 }

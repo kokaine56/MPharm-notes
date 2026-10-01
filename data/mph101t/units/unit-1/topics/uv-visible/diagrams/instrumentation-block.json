@@ -1,0 +1,12 @@
+{
+  "id": "instrumentation-block",
+  "type": "process-flow",
+  "nodes": [
+    "Radiation Source",
+    "Monochromator (Prism/Grating)",
+    "Sample Cell (Cuvette)",
+    "Detector",
+    "Amplifier Circuit",
+    "Readout Display"
+  ]
+}

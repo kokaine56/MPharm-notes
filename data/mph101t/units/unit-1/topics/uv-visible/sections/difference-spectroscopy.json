@@ -1,35 +1,67 @@
 {
   "id": "difference-spectroscopy",
-  "title": "Difference Spectroscopy",
+  "title": "12. Difference Spectroscopy",
+  "order": 12,
   "blocks": [
     {
-      "type": "paragraph",
-      "content": "Difference spectroscopy is a spectrophotometric technique in which the spectrum of one sample or condition is compared mathematically with the spectrum of another reference sample or condition."
+      "type": "subheading",
+      "content": "Definition and Concept"
     },
     {
-      "type": "diagram",
-      "id": "difference-spectroscopy"
+      "type": "paragraph",
+      "content": "Difference Spectroscopy is an analytical technique where the absorption spectrum of an analyte in one chemical or physical state is recorded with an identical concentration of the same analyte in a modified chemical or physical state placed in the reference optical path."
+    },
+    {
+      "type": "paragraph",
+      "content": "Instead of measuring the sample against a blank solvent, the spectrophotometer measures:"
     },
     {
       "type": "formula",
-      "latex": "\\Delta A(\\lambda) = A_1(\\lambda) - A_2(\\lambda)",
-      "description": "Difference spectrum equation"
+      "latex": "\\Delta A = A_{\\text{Sample State 1}} - A_{\\text{Reference State 2}}",
+      "description": ""
     },
     {
       "type": "subheading",
-      "content": "8.2 Importance"
+      "content": "Principle of Operation"
     },
     {
       "type": "paragraph",
-      "content": "Difference spectroscopy can help reveal small spectral changes, changes caused by chemical environment or ionization, and spectral features that are obscured in ordinary spectra."
+      "content": "Many drugs contain ionizable chromophores whose absorption profiles change significantly with pH or oxidation state, while formulation excipients remain unaffected."
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Cell 1 (Sample Cell): Drug in State A (e.g., alkaline buffer, pH 13).",
+        "Cell 2 (Reference Cell): Drug in State B (e.g., acidic buffer, pH 1).",
+        "The spectrophotometer subtracts the baseline: common background absorbance from interfering excipients cancels out (ΔAexcipients = 0), leaving an amplified, highly selective difference peak (ΔA)."
+      ]
     },
     {
       "type": "subheading",
-      "content": "8.4 Important limitation"
+      "content": "Step-by-Step Procedure"
     },
     {
-      "type": "paragraph",
-      "content": "Difference spectroscopy does not automatically eliminate all interference. The reference and sample must be appropriately selected and the experimental conditions must be controlled."
+      "type": "numbered-list",
+      "items": [
+        "Prepare two equal aliquots containing identical quantities of the formulated drug.",
+        "Adjust aliquot 1 to conditions promoting ionization (e.g., 0.1 M NaOH).",
+        "Adjust aliquot 2 to conditions promoting the unionized form (e.g., 0.1 M HCl).",
+        "Fill the sample cuvette with Aliquot 1 and the reference cuvette with Aliquot 2.",
+        "Scan across the UV range to generate the difference spectrum (ΔA vs. λ).",
+        "Measure the difference between the positive peak maximum and negative trough minimum (ΔAtotal = Apeak − Atrough)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Pharmaceutical Applications"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Assay of Phenobarbital in Tablets: Phenobarbital undergoes strong tautomerization at pH 10 and pH 13. Excipients absorb equally at both pH levels and cancel out completely.",
+        "Analysis of Phenolic Drugs: Direct assay of morphine or acetaminophen in multi-component syrups without preliminary extraction.",
+        "Protein Conformation: Detection of tyrosine/tryptophan residue exposure upon protein denaturation."
+      ]
     }
   ]
 }

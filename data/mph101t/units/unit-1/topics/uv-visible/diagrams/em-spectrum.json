@@ -1,0 +1,13 @@
+{
+  "id": "em-spectrum",
+  "type": "process-flow",
+  "nodes": [
+    "Radio Waves",
+    "Microwaves",
+    "Infrared (IR)",
+    "Visible (400–800 nm)",
+    "Ultraviolet (200–400 nm)",
+    "X-Rays",
+    "Gamma Rays"
+  ]
+}

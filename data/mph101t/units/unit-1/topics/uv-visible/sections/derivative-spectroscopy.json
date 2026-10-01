@@ -1,62 +1,100 @@
 {
   "id": "derivative-spectroscopy",
-  "title": "Derivative Spectroscopy",
+  "title": "13. Derivative Spectroscopy",
+  "order": 13,
   "blocks": [
     {
-      "type": "paragraph",
-      "content": "Derivative spectrophotometry involves mathematically transforming an ordinary absorption spectrum by calculating the derivative of absorbance with respect to wavelength."
-    },
-    {
-      "type": "diagram",
-      "id": "derivative-spectroscopy"
-    },
-    {
-      "type": "formula",
-      "latex": "\\frac{dA}{d\\lambda}",
-      "description": "First derivative"
-    },
-    {
-      "type": "formula",
-      "latex": "\\frac{d^2A}{d\\lambda^2}",
-      "description": "Second derivative"
-    },
-    {
       "type": "subheading",
-      "content": "9.3 Zero-crossing method"
+      "content": "Definition and Core Principle"
     },
     {
       "type": "paragraph",
-      "content": "The zero-crossing method is widely used in derivative spectrophotometry. At a selected wavelength, the derivative signal of one component can pass through zero while another component produces a measurable derivative signal, allowing selective measurement."
+      "content": "Derivative Spectroscopy is an analytical approach wherein the original absorption spectrum (zero-order, A = f(λ)) is mathematically transformed into its first (dA/dλ), second (d²A/dλ²), third (d³A/dλ³), or higher-order derivatives with respect to wavelength."
+    },
+    {
+      "type": "paragraph",
+      "content": "Derivative processing separates overlapping spectral bands, resolves complex mixtures without prior separation, and eliminates broadband background interferences caused by light scattering or colloidal turbidity."
     },
     {
       "type": "subheading",
-      "content": "9.4 Advantages"
+      "content": "Spectral Characteristics by Derivative Order"
     },
     {
-      "type": "key-points",
-      "items": [
-        "improved resolution of overlapping bands",
-        "better discrimination between closely absorbing components",
-        "useful selectivity in multicomponent analysis",
-        "reduced influence of broad background signals"
+      "type": "data-table",
+      "headers": [
+        "Derivative Order",
+        "Mathematical Expression",
+        "Key Spectral Feature at λmax",
+        "Signal Property & Utility"
+      ],
+      "rows": [
+        [
+          "Zero-Order (D₀)",
+          "A = ε·b·c",
+          "Absorbance Maximum (Amax).",
+          "Standard absorption curve; subject to broad interference and turbidity."
+        ],
+        [
+          "First Derivative (D₁)",
+          "dA/dλ",
+          "Zero-crossing point (dA/dλ = 0). Peak converted to biphasic wave.",
+          "Inflection points of D₀ appear as maxima/minima. Useful for locating precise shoulder positions."
+        ],
+        [
+          "Second Derivative (D₂)",
+          "d²A/dλ²",
+          "Sharp negative peak at the original λmax.",
+          "Inverts the peak. Significantly narrows bandwidth, separating closely overlapping adjacent peaks."
+        ],
+        [
+          "Third Derivative (D₃)",
+          "d³A/dλ³",
+          "Zero-crossing point.",
+          "Further resolves complex multiplet envelopes."
+        ],
+        [
+          "Fourth Derivative (D₄)",
+          "d⁴A/dλ⁴",
+          "Sharp positive peak at λmax.",
+          "Highest resolving power; requires extremely low instrumental noise."
+        ]
       ]
     },
     {
       "type": "subheading",
-      "content": "9.5 Limitations"
+      "content": "Mathematical Elimination of Background Interference"
     },
     {
-      "type": "key-points",
+      "type": "bullet-list",
       "items": [
-        "increased noise",
-        "dependence on wavelength interval/data processing parameters",
-        "sensitivity to spectral quality",
-        "need for appropriate smoothing"
+        "Light scattering and broad matrix interference often follow an empirical power law: Abackground = k·λⁿ or appear linear (Abg = aλ + b).",
+        "Differentiating once (D₁): constant background (b) drops to zero (d/dλ[b] = 0).",
+        "Differentiating twice (D₂): linear sloping background (aλ + b) drops to zero (d²/dλ²[aλ + b] = 0). Thus, matrix interference is cancelled mathematically."
       ]
     },
     {
-      "type": "paragraph",
-      "content": "Higher-order derivatives generally require greater care because noise can become increasingly significant."
+      "type": "subheading",
+      "content": "Quantitative Techniques"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Peak-to-Baseline Technique: Measure vertical distance from derivative zero line to derivative extremum.",
+        "Peak-to-Peak Technique: Measure vertical distance between adjacent positive and negative extrema.",
+        "Zero-Crossing Method: Measure the derivative amplitude of Analyte 1 at the precise wavelength where interfering Analyte 2 crosses the zero line. Allows quantification of binary mixtures without separation."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Applications in Pharmaceutical Analysis"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Simultaneous multicomponent assay (e.g., Paracetamol and Ibuprofen in combined tablets).",
+        "Assay of active drugs in turbid solutions, suspensions, and liposomal carriers without filtering.",
+        "Assay of ophthalmic formulations containing benzalkonium chloride preservatives."
+      ]
     }
   ]
 }

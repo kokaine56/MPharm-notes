@@ -1,58 +1,80 @@
 {
   "id": "applications",
-  "title": "Applications of UV-Visible Spectroscopy",
+  "title": "11. Pharmaceutical Applications",
+  "order": 11,
   "blocks": [
     {
-      "type": "paragraph",
-      "content": "UV-Visible spectroscopy has many applications in pharmaceutical and analytical chemistry."
+      "type": "subheading",
+      "content": "1. Qualitative Identification"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Comparison of the λmax, λmin, and absorbance ratios (Aλ₁/Aλ₂) of a test sample against reference pharmacopoeial standards.",
+        "Confirmation of conjugated chromophores and aromatic ring systems."
+      ]
     },
     {
       "type": "subheading",
-      "content": "7.1 Quantitative assay"
+      "content": "2. Quantitative Assay of Bulk Drugs and Formulations"
     },
     {
       "type": "paragraph",
-      "content": "The most important routine application is quantitative determination of analytes using absorbance measurements via the Beer-Lambert law or a calibration curve."
+      "content": "Direct determination of active drug content via the standard curve method or single-point standard comparison:"
+    },
+    {
+      "type": "formula",
+      "latex": "c_{sample} = \\left(\\frac{A_{sample}}{A_{standard}}\\right) \\times c_{standard}",
+      "description": ""
+    },
+    {
+      "type": "paragraph",
+      "content": "Pharmacopoeial Examples: Assay of Paracetamol (249 nm in 0.1 M NaOH), Ibuprofen (264 nm and 272 nm), Ciprofloxacin HCl (277 nm)."
     },
     {
       "type": "subheading",
-      "content": "7.2 Identification / characterization"
+      "content": "3. Dissolution Testing of Solid Dosage Forms"
     },
     {
       "type": "paragraph",
-      "content": "The absorption spectrum and λmax can provide useful information for characterizing a substance, though it should not be treated as definitive structural identification on its own."
+      "content": "Continuous automated sampling and quantification of drug release from tablets/capsules over time at specified intervals using multi-channel UV flow cells."
     },
     {
       "type": "subheading",
-      "content": "7.3 Purity assessment"
+      "content": "4. Determination of Dissociation Constant (pKa)"
     },
     {
       "type": "paragraph",
-      "content": "UV spectra can sometimes be used to detect absorbing impurities or changes in spectral characteristics."
+      "content": "Measurement of absorbance changes as a function of precise pH for ionizable drugs (e.g., sulfonamides, barbiturates). Calculated using the spectrophotometric Henderson-Hasselbalch equation:"
+    },
+    {
+      "type": "formula",
+      "latex": "pK_a = pH + \\log_{10}\\left(\\frac{A_I - A}{A - A_U}\\right)",
+      "description": "Where AI is absorbance of fully ionized species, AU is unionized, and A is intermediate."
     },
     {
       "type": "subheading",
-      "content": "7.4 Dissolution studies"
+      "content": "5. Impurity Profiling and Limit Tests"
     },
     {
       "type": "paragraph",
-      "content": "UV-Visible spectrophotometry can be used to quantify drug concentration in dissolution samples when the drug and formulation matrix permit."
+      "content": "Detecting non-absorbing or differently absorbing impurities in drugs. Example: Detecting free salicylic acid impurity in Aspirin tablets (aspirin absorbs at 278 nm; free salicylic acid absorbs at 308 nm)."
     },
     {
       "type": "subheading",
-      "content": "7.6 Multicomponent analysis"
+      "content": "6. Chemical Reaction Kinetics"
     },
     {
       "type": "paragraph",
-      "content": "If several components absorb in the same spectral region, simultaneous analysis can sometimes be performed using methods such as simultaneous equations, absorbance ratio methods, or derivative spectrophotometry."
+      "content": "Monitoring reaction velocity by recording the rise or fall of absorbance at a characteristic λmax over time to calculate degradation rate constants (k), shelf-life (t₉₀), and half-life (t½) during accelerated stability studies."
     },
     {
       "type": "subheading",
-      "content": "7.7 Reaction kinetics"
+      "content": "7. Structural Elucidation via Woodward-Fieser Rules"
     },
     {
       "type": "paragraph",
-      "content": "If one or more reactants/products absorb at a suitable wavelength, changes in absorbance can be monitored with time to track chemical reactions."
+      "content": "Empirical calculation of absorption maximum (λmax) for conjugated dienes, polyenes, and enone systems to confirm isomeric configurations."
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "id": "exam-questions",
+  "title": "16. Important Exam Questions",
+  "order": 16,
+  "blocks": [
+    {
+      "type": "subheading",
+      "content": "2 Marks (Short Answers)"
+    },
+    {
+      "type": "numbered-list",
+      "items": [
+        "Define a chromophore. Give two examples.",
+        "What is an auxochrome? How does it induce a bathochromic shift?",
+        "State Beer's Law and express it mathematically.",
+        "Convert 20% Transmittance into Absorbance.",
+        "Why are quartz cuvettes mandatory for UV measurements below 350 nm?",
+        "Define solvent UV cut-off. What is the cut-off for water and chloroform?",
+        "What is a hypsochromic shift? Give an example involving aniline."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "5 Marks (Medium Answers)"
+    },
+    {
+      "type": "numbered-list",
+      "items": [
+        "Describe the four possible electronic transitions in organic molecules with suitable examples and relative energy requirements.",
+        "Explain the solvent effect on π→π* and n→π* transitions.",
+        "Classify and explain the causes of deviation from the Beer-Lambert Law.",
+        "Compare Single-Beam and Double-Beam spectrophotometers using schematic block diagrams.",
+        "Explain the principle and pharmaceutical applications of Difference Spectroscopy.",
+        "Write a note on derivative spectroscopy and explain how it resolves overlapping spectral bands."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "10 Marks (Long Essays)"
+    },
+    {
+      "type": "numbered-list",
+      "items": [
+        "State and derive the Beer-Lambert Law. Discuss its chemical, instrumental, and real deviations in detail.",
+        "Describe the construction, optical components, radiation sources, dispersing elements, and detectors used in a modern double-beam UV-Visible spectrophotometer.",
+        "Discuss the theoretical basis, methodology, advantages, and pharmaceutical applications of Derivative Spectroscopy and Difference Spectroscopy."
+      ]
+    }
+  ]
+}

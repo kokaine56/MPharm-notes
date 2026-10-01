@@ -38,26 +38,6 @@
       "id": "uv-visible",
       "title": "UV-Visible Spectroscopy",
       "path": "./topics/uv-visible/topic.json"
-    },
-    {
-      "id": "ir",
-      "title": "IR Spectroscopy",
-      "path": "./topics/ir/topic.json"
-    },
-    {
-      "id": "spectrofluorimetry",
-      "title": "Spectrofluorimetry",
-      "path": "./topics/spectrofluorimetry/topic.json"
-    },
-    {
-      "id": "flame-emission",
-      "title": "Flame Emission Spectroscopy",
-      "path": "./topics/flame-emission/topic.json"
-    },
-    {
-      "id": "aas",
-      "title": "Atomic Absorption Spectroscopy",
-      "path": "./topics/aas/topic.json"
     }
   ]
 }

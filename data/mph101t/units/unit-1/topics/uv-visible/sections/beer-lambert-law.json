@@ -1,102 +1,87 @@
 {
   "id": "beer-lambert-law",
-  "title": "Beer-Lambert Law",
+  "title": "6. Beer-Lambert Law (In-Depth)",
+  "order": 6,
   "blocks": [
     {
-      "type": "paragraph",
-      "content": "The Beer-Lambert law combines the dependence of absorbance on path length and concentration."
-    },
-    {
-      "type": "formula",
-      "latex": "A = \\varepsilon bc",
-      "description": "A = absorbance, ε = molar absorptivity, b = optical path length, c = concentration of absorbing species"
+      "type": "subheading",
+      "content": "Comprehensive Statement"
     },
     {
       "type": "paragraph",
-      "content": "For molar concentration, ε has units of L mol⁻¹ cm⁻¹ when b is expressed in cm. Absorbance is dimensionless."
-    },
-    {
-      "type": "diagram",
-      "id": "beer-lambert-concept"
+      "content": "When a beam of parallel, monochromatic radiation passes through a homogeneous, isotropic, non-scattering medium containing absorbing molecules, the absorbance (A) is directly proportional to the path length (b) of the absorbing medium and the concentration (c) of the absorbing solute."
     },
     {
       "type": "subheading",
-      "content": "4.1 Transmittance relationship"
-    },
-    {
-      "type": "paragraph",
-      "content": "Since A = -log₁₀(T), combining this with the Beer-Lambert law gives:"
+      "content": "Mathematical Formulation"
     },
     {
       "type": "formula",
-      "latex": "-\\log_{10}(T) = \\varepsilon bc",
-      "description": "Relationship between Transmittance and Beer-Lambert Law"
-    },
-    {
-      "type": "subheading",
-      "content": "4.2 Percentage transmittance"
-    },
-    {
-      "type": "formula",
-      "latex": "A = 2 - \\log_{10}(\\%T)",
-      "description": "This relationship is useful when a spectrophotometer reports percentage transmittance."
-    },
-    {
-      "type": "subheading",
-      "content": "4.3 Meaning of molar absorptivity"
+      "latex": "A = \\log_{10}\\left(\\frac{I_0}{I_t}\\right) = \\varepsilon \\cdot b \\cdot c",
+      "description": ""
     },
     {
       "type": "paragraph",
-      "content": "Molar absorptivity, ε, is a measure of how strongly a substance absorbs radiation at a specified wavelength."
+      "content": "Where:"
     },
     {
-      "type": "key-points",
+      "type": "bullet-list",
       "items": [
-        "the substance",
-        "wavelength",
-        "chemical environment",
-        "solvent and other relevant experimental conditions"
+        "A = Absorbance (dimensionless, optical density)",
+        "I₀ = Intensity of incident monochromatic light",
+        "It = Intensity of transmitted light",
+        "b = Path length of the sample cell (expressed in cm, standard is 1.0 cm)",
+        "c = Concentration of the absorbing analyte"
       ]
     },
     {
       "type": "paragraph",
-      "content": "A larger ε generally corresponds to stronger absorption at that wavelength."
+      "content": "If c is in mol·L⁻¹ (Molarity), the proportionality factor is ε (Molar Absorptivity / Molar Extinction Coefficient), unit: L·mol⁻¹·cm⁻¹."
+    },
+    {
+      "type": "paragraph",
+      "content": "If c is in g/100 mL (1% w/v), the proportionality factor is A¹%₁cm (Specific Absorbance)."
     },
     {
       "type": "subheading",
-      "content": "4.4 Beer-Lambert calibration curve"
+      "content": "Relationship between ε and A¹%₁cm"
     },
     {
-      "type": "paragraph",
-      "content": "For a fixed wavelength and path length, A = εbc. If ε and b remain constant, A ∝ c. Therefore, a plot of Absorbance vs concentration should be approximately linear over the concentration range in which Beer-Lambert behavior is valid. The slope is εb."
+      "type": "formula",
+      "latex": "A^{1\\%}_{1\\text{cm}} = \\frac{\\varepsilon \\times 10}{\\text{Molecular Weight}}",
+      "description": ""
+    },
+    {
+      "type": "formula",
+      "latex": "\\varepsilon = \\frac{A^{1\\%}_{1\\text{cm}} \\times \\text{Molecular Weight}}{10}",
+      "description": ""
     },
     {
       "type": "subheading",
-      "content": "4.5 Limitations and deviations"
+      "content": "Transmittance (T) vs. Absorbance (A)"
     },
     {
       "type": "paragraph",
-      "content": "Beer-Lambert law is not an unrestricted law. Deviations can be grouped into:"
+      "content": "Transmittance (T): The fraction of incident radiation transmitted through the sample."
     },
     {
-      "type": "numbered-list",
-      "items": [
-        "Fundamental deviations",
-        "Chemical deviations",
-        "Instrumental deviations"
-      ]
+      "type": "formula",
+      "latex": "T = \\frac{I_t}{I_0}",
+      "description": ""
     },
     {
-      "type": "paragraph",
-      "content": "Fundamental deviations: At higher concentrations, interactions between analyte particles and changes in refractive index can cause departures from ideal linearity."
-    },
-    {
-      "type": "paragraph",
-      "content": "Chemical deviations: Chemical changes involving the absorbing species can produce deviations. Examples include association, dissociation, acid-base equilibria, complex formation, and changes in ionization state."
+      "type": "formula",
+      "latex": "\\%T = \\frac{I_t}{I_0} \\times 100",
+      "description": ""
     },
     {
       "type": "paragraph",
-      "content": "Instrumental deviations: Important instrumental causes include stray radiation, insufficiently monochromatic radiation, and detector limitations. Stray radiation can become especially important at high absorbance and can cause negative deviation."
+      "content": "Derivation of A in terms of %T:"
+    },
+    {
+      "type": "formula",
+      "latex": "A = \\log_{10}\\left(\\frac{1}{T}\\right) = \\log_{10}\\left(\\frac{100}{\\%T}\\right) = 2 - \\log_{10}(\\%T)",
+      "description": ""
     }
   ]
 }

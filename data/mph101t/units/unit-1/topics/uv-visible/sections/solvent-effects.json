@@ -1,0 +1,84 @@
+{
+  "id": "solvent-effects",
+  "title": "10. Solvent Effects",
+  "order": 10,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Changing solvent polarity alters the stabilization of ground electronic states relative to excited electronic states, producing reproducible shifts in λmax and band shape."
+    },
+    {
+      "type": "subheading",
+      "content": "1. Effect on π → π* Transitions"
+    },
+    {
+      "type": "paragraph",
+      "content": "Observation: Increasing solvent polarity produces a Bathochromic Shift (Red Shift)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Mechanism: The excited state (π*) is more polar than the ground state (π). Polar solvent dipoles interact strongly with the excited state via dipole-dipole interactions, stabilizing it more than the ground state."
+    },
+    {
+      "type": "paragraph",
+      "content": "Consequence: The energy gap decreases (ΔE₂ < ΔE₁). From ΔE = hc/λ, a lower ΔE requires longer wavelength radiation (λmax shifts to red)."
+    },
+    {
+      "type": "subheading",
+      "content": "2. Effect on n → π* Transitions"
+    },
+    {
+      "type": "paragraph",
+      "content": "Observation: Increasing solvent polarity produces a Hypsochromic Shift (Blue Shift)."
+    },
+    {
+      "type": "paragraph",
+      "content": "Mechanism: Non-bonding (n) electrons on heteroatoms form intermolecular hydrogen bonds or dipole-dipole complexes with polar/protic solvents in the ground state. The excited state (π*) cannot support these hydrogen bonds as effectively."
+    },
+    {
+      "type": "paragraph",
+      "content": "Consequence: The ground state (n) is stabilized substantially more than the excited state (π*). The energy gap widens (ΔE₂ > ΔE₁), shifting λmax to shorter wavelengths."
+    },
+    {
+      "type": "paragraph",
+      "content": "Example: Acetone absorbs at 279 nm in n-hexane, but shifts to 264 nm in water."
+    },
+    {
+      "type": "subheading",
+      "content": "3. Loss of Fine Structure"
+    },
+    {
+      "type": "paragraph",
+      "content": "In non-polar solvents (e.g., n-hexane, cyclohexane), discrete vibrational sub-peaks of aromatic systems (fine structure) are preserved. In polar solvents, strong solvent-solute electrostatic collisions broaden the vibrational levels, blending them into a single smooth envelope."
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Transition Type",
+        "Solvent Shift with Increasing Polarity",
+        "Direction of ΔE",
+        "Direction of λmax"
+      ],
+      "rows": [
+        [
+          "π → π*",
+          "Bathochromic (Red Shift)",
+          "Decreases (↓)",
+          "Increases (↑)"
+        ],
+        [
+          "n → π*",
+          "Hypsochromic (Blue Shift)",
+          "Increases (↑)",
+          "Decreases (↓)"
+        ],
+        [
+          "n → σ*",
+          "Hypsochromic (Blue Shift)",
+          "Increases (↑)",
+          "Decreases (↓)"
+        ]
+      ]
+    }
+  ]
+}

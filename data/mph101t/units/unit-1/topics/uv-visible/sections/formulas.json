@@ -1,0 +1,66 @@
+{
+  "id": "formulas",
+  "title": "14. Important Formulas & Constants",
+  "order": 14,
+  "blocks": [
+    {
+      "type": "subheading",
+      "content": "1. Fundamental Energy Equation"
+    },
+    {
+      "type": "formula",
+      "latex": "\\Delta E = h\\nu = \\frac{hc}{\\lambda} = hc\\bar{\\nu}",
+      "description": "ΔE = Energy difference (J), h = 6.626×10⁻³⁴ J·s, c = 3.0×10⁸ m·s⁻¹, λ = Wavelength (m), ν̄ = Wavenumber (cm⁻¹) = 1/λ"
+    },
+    {
+      "type": "subheading",
+      "content": "2. Beer-Lambert Law"
+    },
+    {
+      "type": "formula",
+      "latex": "A = \\log_{10}\\left(\\frac{I_0}{I_t}\\right) = \\varepsilon \\cdot b \\cdot c",
+      "description": "A = Absorbance (dimensionless), I₀ = Incident light intensity (W·m⁻²), It = Transmitted light intensity (W·m⁻²), ε = Molar absorptivity (L·mol⁻¹·cm⁻¹), b = Path length (cm), c = Molar concentration (mol·L⁻¹)"
+    },
+    {
+      "type": "subheading",
+      "content": "3. Percent Transmittance to Absorbance"
+    },
+    {
+      "type": "formula",
+      "latex": "A = -\\log_{10}(T) = 2 - \\log_{10}(\\%T)",
+      "description": "%T = Percent Transmittance (0–100%)"
+    },
+    {
+      "type": "subheading",
+      "content": "4. Specific Absorbance Conversion"
+    },
+    {
+      "type": "formula",
+      "latex": "A = A^{1\\%}_{1\\text{cm}} \\cdot b \\cdot c_{\\%}",
+      "description": "A¹%₁cm = Absorbance of a 1% w/v solution (1 g/100 mL) in a 1 cm cell. c% = Concentration in g/100 mL."
+    },
+    {
+      "type": "formula",
+      "latex": "\\varepsilon = \\frac{A^{1\\%}_{1\\text{cm}} \\times \\text{Molecular Weight}}{10}",
+      "description": ""
+    },
+    {
+      "type": "subheading",
+      "content": "Important Numerical Values & Constants"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Vacuum UV Region: 10–200 nm",
+        "Analytical UV Region: 200–400 nm",
+        "Visible Region: 400–800 nm",
+        "Standard Analytical Cuvette Path Length: 1.0 cm (10 mm)",
+        "Deuterium (D₂) Lamp Range: 190–380 nm",
+        "Tungsten Lamp Range: 350–2500 nm",
+        "High-Yield Solvent Cut-offs: Acetonitrile (190 nm), Water (191 nm), Methanol (205 nm), n-Hexane (201 nm), Chloroform (245 nm)",
+        "Allowed transitions (π→π*): ε > 10,000 L·mol⁻¹·cm⁻¹",
+        "Forbidden transitions (n→π*): ε < 100 L·mol⁻¹·cm⁻¹"
+      ]
+    }
+  ]
+}

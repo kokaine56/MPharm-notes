@@ -1,9 +1,0 @@
-{
-  "id": "difference-spectroscopy",
-  "type": "process-flow",
-  "nodes": [
-    "Spectrum A",
-    "Subtract Spectrum B",
-    "Difference Spectrum"
-  ]
-}

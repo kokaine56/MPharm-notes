@@ -1,0 +1,39 @@
+{
+  "id": "energy-level-diagram",
+  "type": "hierarchy",
+  "title": "Molecular Orbital Energy Level Diagram",
+  "nodes": [
+    {
+      "id": "antibonding",
+      "label": "Anti-bonding Orbitals",
+      "children": [
+        {
+          "id": "sigma-star",
+          "label": "σ* (highest energy)"
+        },
+        {
+          "id": "pi-star",
+          "label": "π*"
+        }
+      ]
+    },
+    {
+      "id": "nonbonding",
+      "label": "Non-bonding (n)"
+    },
+    {
+      "id": "bonding",
+      "label": "Bonding Orbitals",
+      "children": [
+        {
+          "id": "pi",
+          "label": "π"
+        },
+        {
+          "id": "sigma",
+          "label": "σ (lowest energy)"
+        }
+      ]
+    }
+  ]
+}

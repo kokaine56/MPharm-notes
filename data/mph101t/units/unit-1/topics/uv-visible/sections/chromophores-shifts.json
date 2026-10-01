@@ -1,0 +1,84 @@
+{
+  "id": "chromophores-shifts",
+  "title": "4. Chromophores, Auxochromes & Spectral Shifts",
+  "order": 4,
+  "blocks": [
+    {
+      "type": "subheading",
+      "content": "Chromophore"
+    },
+    {
+      "type": "definition",
+      "term": "Chromophore",
+      "definition": "A covalently unsaturated group responsible for electronic absorption in the UV-visible region."
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Independent Chromophores: Exhibit characteristic absorption independently (e.g., −C=C− at 170 nm, −C=O at 280 nm, −NO₂ at 270 nm).",
+        "Conjugated Chromophores: When two or more chromophores alternate with single bonds, resonance lowers the energy gap (ΔE), shifting λmax to higher wavelengths with higher intensity (e.g., 1,3-Butadiene λmax = 217 nm)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Auxochrome"
+    },
+    {
+      "type": "definition",
+      "term": "Auxochrome",
+      "definition": "A saturated functional group with non-bonding lone pairs (n-electrons) that does not absorb significantly on its own above 200 nm, but when attached directly to a chromophore, alters both the wavelength (λmax) and intensity of absorption (εmax)."
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Examples: −OH, −NH₂, −NHR, −OR, −SH, −Cl.",
+        "Mechanism: Delocalization of the lone pair into the adjacent π-system extends conjugation, decreases the HOMO–LUMO energy gap, and produces a bathochromic shift.",
+        "Example: Benzene (λmax = 255 nm, ε ≈ 200) → Aniline (λmax = 280 nm, ε ≈ 1430)."
+      ]
+    },
+    {
+      "type": "subheading",
+      "content": "Spectral Shifts and Intensity Changes"
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Term",
+        "Alternative Name",
+        "Definition",
+        "Chemical / Environmental Cause",
+        "Direct Pharmaceutical Example"
+      ],
+      "rows": [
+        [
+          "Bathochromic Shift",
+          "Red Shift",
+          "Shift of λmax to a longer wavelength (lower energy).",
+          "Extended conjugation; attachment of auxochromes; basic medium for phenols.",
+          "Phenol (λmax = 270 nm) in alkaline solution forms Phenolate ion (λmax = 287 nm)."
+        ],
+        [
+          "Hypsochromic Shift",
+          "Blue Shift",
+          "Shift of λmax to a shorter wavelength (higher energy).",
+          "Removal of conjugation; loss of auxochrome resonance; acidic medium for amines.",
+          "Aniline (λmax = 280 nm) in acidic medium forms Anilinium cation (λmax = 254 nm)."
+        ],
+        [
+          "Hyperchromic Effect",
+          "—",
+          "Increase in molar absorptivity (εmax); intensity increases.",
+          "Structural modification introducing an auxochrome; DNA denaturation.",
+          "Introduction of auxochrome: Pyridine (ε = 2,750) → 2-Aminopyridine (ε = 3,500)."
+        ],
+        [
+          "Hypochromic Effect",
+          "—",
+          "Decrease in molar absorptivity (εmax); intensity decreases.",
+          "Distortion of planarity by steric hindrance; hypochromism in intact double-stranded DNA.",
+          "Biphenyl substituted with bulky ortho-groups (e.g., 2,2'-dimethylbiphenyl)."
+        ]
+      ]
+    }
+  ]
+}

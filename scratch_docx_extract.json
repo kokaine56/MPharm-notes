@@ -1,0 +1,2357 @@
+{
+  "paragraphs": [
+    {
+      "i": 0,
+      "style": "Heading 1",
+      "text": "M.PHARM EXAMINATION STUDY NOTES"
+    },
+    {
+      "i": 1,
+      "style": "Heading 2",
+      "text": "SUBJECT: MODERN PHARMACEUTICAL ANALYTICAL TECHNIQUES (MPAT)"
+    },
+    {
+      "i": 2,
+      "style": "Heading 2",
+      "text": "TOPIC: UV-VISIBLE SPECTROSCOPY"
+    },
+    {
+      "i": 3,
+      "style": "Heading 2",
+      "text": "1. INTRODUCTION"
+    },
+    {
+      "i": 4,
+      "style": "Heading 3",
+      "text": "Definition of Spectroscopy"
+    },
+    {
+      "i": 5,
+      "style": "normal",
+      "text": "Spectroscopy is the branch of science dealing with the study of the interaction between electromagnetic radiation (EMR) and matter (atoms, molecules, or ions), resulting in absorption, emission, or scattering of radiant energy."
+    },
+    {
+      "i": 6,
+      "style": "Heading 3",
+      "text": "Definition of UV-Visible Spectroscopy"
+    },
+    {
+      "i": 7,
+      "style": "normal",
+      "text": "Exam Definition:"
+    },
+    {
+      "i": 8,
+      "style": "normal",
+      "text": "UV-Visible Spectroscopy is an electronic absorption spectroscopy technique in which molecules absorb radiant energy in the ultraviolet (100–400 nm) and visible (400–800 nm) regions of the electromagnetic spectrum, promoting valence electrons from a ground electronic state (σ,π,n) to an excited electronic state (σ∗,π∗)."
+    },
+    {
+      "i": 9,
+      "style": "Heading 3",
+      "text": "Regions of UV-Visible Radiation"
+    },
+    {
+      "i": 11,
+      "style": "Heading 3",
+      "text": "Basic Purpose of the Technique"
+    },
+    {
+      "i": 12,
+      "style": "normal",
+      "text": "Qualitative Analysis: Identification of functional groups, chromophores, and conjugation by determining the wavelength of maximum absorbance (λmax​)."
+    },
+    {
+      "i": 13,
+      "style": "normal",
+      "text": "Quantitative Analysis: Determining the exact concentration of an active pharmaceutical ingredient (API), impurities, or formulation content based on the Beer-Lambert Law."
+    },
+    {
+      "i": 14,
+      "style": "Heading 3",
+      "text": "What Type of Substances Absorb UV-Visible Radiation?"
+    },
+    {
+      "i": 15,
+      "style": "normal",
+      "text": "Molecules containing π-bonds (alkenes, alkynes, aromatics, carbonyls)."
+    },
+    {
+      "i": 16,
+      "style": "normal",
+      "text": "Molecules containing heteroatoms with non-bonding electrons (n-electrons) such as O,N,S, halogens."
+    },
+    {
+      "i": 17,
+      "style": "normal",
+      "text": "Conjugated systems (alternate single and double bonds, shifting absorption into the measurable 200–800 nm window)."
+    },
+    {
+      "i": 18,
+      "style": "normal",
+      "text": "Transition metal complexes exhibiting d–d orbital electronic transitions."
+    },
+    {
+      "i": 19,
+      "style": "Heading 3",
+      "text": "Basic Mechanism of Absorption"
+    },
+    {
+      "i": 20,
+      "style": "normal",
+      "text": "When a photon of electromagnetic radiation carrying energy equal to the difference (ΔE) between two electronic energy levels impinges on a molecule, the energy is absorbed instantaneously (∼10−15 s):"
+    },
+    {
+      "i": 21,
+      "style": "normal",
+      "text": "ΔE=Eexcited​−Eground​=hν=λhc​"
+    },
+    {
+      "i": 22,
+      "style": "normal",
+      "text": "Because electronic transitions are coupled with vibrational and rotational energy level changes, UV-visible spectra appear as broad absorption bands rather than sharp lines."
+    },
+    {
+      "i": 23,
+      "style": "Heading 2",
+      "text": "2. THEORY"
+    },
+    {
+      "i": 24,
+      "style": "Heading 3",
+      "text": "Electromagnetic Radiation (EMR) & Spectrum"
+    },
+    {
+      "i": 25,
+      "style": "normal",
+      "text": "EMR is a form of radiant energy propagated through space as oscillating electric (E) and magnetic (B) fields oriented mutually perpendicular to each other and perpendicular to the direction of propagation."
+    },
+    {
+      "i": 26,
+      "style": "normal",
+      "text": "Wavelength (λ) decreases  ───►   Energy (E) increases\n┌─────────┬──────────┬─────────────┬─────────┬─────────────┬────────┬──────────┐\n│  Radio  │ Micro-   │  Infrared   │ Visible │ Ultraviolet │ X-Rays │  Gamma   │\n│  Waves  │ waves    │    (IR)     │ (Vis)   │    (UV)     │        │   Rays   │\n└─────────┴──────────┴─────────────┴─────────┴─────────────┴────────┴──────────┘\n                      780 nm     400 nm    200 nm        10 nm"
+    },
+    {
+      "i": 27,
+      "style": "Heading 3",
+      "text": "Electronic Orbitals and Transitions"
+    },
+    {
+      "i": 28,
+      "style": "normal",
+      "text": "Molecules contain three basic types of electrons:"
+    },
+    {
+      "i": 29,
+      "style": "normal",
+      "text": "σ (Sigma) electrons: Saturated single bonds (e.g., C–C, C–H). Bond strength is high; requires high energy to excite."
+    },
+    {
+      "i": 30,
+      "style": "normal",
+      "text": "π (Pi) electrons: Unsaturated double/triple bonds (e.g., C=C, C=O, C≡N). Held loosely; requires moderate energy."
+    },
+    {
+      "i": 31,
+      "style": "normal",
+      "text": "n (Non-bonding) electrons: Lone pairs residing on heteroatoms (:O,:N,:S,:X¨). Do not participate directly in bonding; intermediate excitation energy."
+    },
+    {
+      "i": 32,
+      "style": "normal",
+      "text": "Upon excitation, electrons promote to anti-bonding molecular orbitals: σ∗ or π∗."
+    },
+    {
+      "i": 33,
+      "style": "Heading 3",
+      "text": "Relative Energy Order of Transitions"
+    },
+    {
+      "i": 34,
+      "style": "normal",
+      "text": "σ→σ∗>n→σ∗>π→π∗>n→π∗"
+    },
+    {
+      "i": 35,
+      "style": "normal",
+      "text": "ANTI-BONDING ORBITALS\n        ───────────────────────────────────────── σ*\n                        ▲         ▲\n                        │         │\n        ────────────────┼─────────┼────────────── π*\n                        │         │    ▲    ▲\n                        │         │    │    │\n  ENERGY (E)            │         │    │    │\n                        │         │    │    │\n        ────────────────┼─────────┴────┼────┴──── n (Non-bonding)\n                        │              │\n        ────────────────┼──────────────┴───────── π\n                        │\n        ────────────────┴──────────────────────── σ\n                    BONDING ORBITALS"
+    },
+    {
+      "i": 36,
+      "style": "Heading 3",
+      "text": "Detailed Transition Analysis"
+    },
+    {
+      "i": 38,
+      "style": "Heading 3",
+      "text": "Important Chromophoric and Spectral Shift Terminology"
+    },
+    {
+      "i": 39,
+      "style": "Heading 4",
+      "text": "1. Chromophore"
+    },
+    {
+      "i": 40,
+      "style": "normal",
+      "text": "A covalently unsaturated group responsible for electronic absorption in the UV-visible region."
+    },
+    {
+      "i": 41,
+      "style": "normal",
+      "text": "Independent Chromophores: Exhibit characteristic absorption independently (e.g., −C=C− at 170 nm, −C=O at 280 nm, −NO2​ at 270 nm)."
+    },
+    {
+      "i": 42,
+      "style": "normal",
+      "text": "Conjugated Chromophores: When two or more chromophores alternate with single bonds, resonance lowers the energy gap (ΔE), shifting λmax​ to higher wavelengths with higher intensity (e.g., 1,3-Butadiene λmax​=217 nm)."
+    },
+    {
+      "i": 43,
+      "style": "Heading 4",
+      "text": "2. Auxochrome"
+    },
+    {
+      "i": 44,
+      "style": "normal",
+      "text": "A saturated functional group with non-bonding lone pairs (n-electrons) that does not absorb significantly on its own above 200 nm, but when attached directly to a chromophore, alters both the wavelength (λmax​) and intensity of absorption (ϵmax​)."
+    },
+    {
+      "i": 45,
+      "style": "normal",
+      "text": "Examples: −O¨H,−N¨H2​,−N¨HR,−O¨R,−S¨H,−C¨l."
+    },
+    {
+      "i": 46,
+      "style": "normal",
+      "text": "Mechanism: Delocalization of the lone pair into the adjacent π-system extends conjugation, decreases the HOMO–LUMO energy gap, and produces a bathochromic shift."
+    },
+    {
+      "i": 47,
+      "style": "normal",
+      "text": "Example: Benzene (λmax​=255 nm,ϵ≈200) → Aniline (λmax​=280 nm,ϵ≈1430)."
+    },
+    {
+      "i": 48,
+      "style": "Heading 3",
+      "text": "Spectral Shifts and Intensity Changes"
+    },
+    {
+      "i": 49,
+      "style": "normal",
+      "text": "HYPERCHROMIC SHIFT\n                           (Intensity increases)\n                                   ▲\n                                   │\n   HYPSOCHROMIC SHIFT              │              BATHOCHROMIC SHIFT\n      (Blue Shift)          ◄──────┼──────►          (Red Shift)\n    (λ decreases)                  │                (λ increases)\n                                   │\n                                   ▼\n                         HYPOCHROMIC SHIFT\n                           (Intensity decreases)"
+    },
+    {
+      "i": 51,
+      "style": "Heading 2",
+      "text": "3. LAWS OF LIGHT ABSORPTION"
+    },
+    {
+      "i": 52,
+      "style": "Heading 3",
+      "text": "A. Lambert’s Law (Bouguer-Lambert Law)"
+    },
+    {
+      "i": 53,
+      "style": "normal",
+      "text": "Statement: When a beam of monochromatic radiation passes perpendicularly through a homogeneous absorbing medium, the rate of decrease in radiant power (intensity) with the thickness (path length) of the absorbing medium is directly proportional to the radiant power (intensity) of the incident radiation."
+    },
+    {
+      "i": 54,
+      "style": "normal",
+      "text": "Mathematical Expression:"
+    },
+    {
+      "i": 55,
+      "style": "normal",
+      "text": "−dbdI​=k1​I"
+    },
+    {
+      "i": 56,
+      "style": "normal",
+      "text": "Where:"
+    },
+    {
+      "i": 57,
+      "style": "normal",
+      "text": "I = Intensity of radiation at thickness b"
+    },
+    {
+      "i": 58,
+      "style": "normal",
+      "text": "b = Path length (thickness) of the medium"
+    },
+    {
+      "i": 59,
+      "style": "normal",
+      "text": "k1​ = Proportionality constant (absorption coefficient)"
+    },
+    {
+      "i": 60,
+      "style": "normal",
+      "text": "Integrated Form:"
+    },
+    {
+      "i": 61,
+      "style": "normal",
+      "text": "ln(II0​​)=k1​b⟹log10​(II0​​)=Kb"
+    },
+    {
+      "i": 62,
+      "style": "normal",
+      "text": "Where I0​ is the incident intensity and I is transmitted intensity."
+    },
+    {
+      "i": 63,
+      "style": "Heading 3",
+      "text": "B. Beer’s Law"
+    },
+    {
+      "i": 64,
+      "style": "normal",
+      "text": "Statement: When a beam of monochromatic radiation passes through an absorbing solution, the rate of decrease in radiant power with the concentration of the absorbing solute is directly proportional to the radiant power of the incident radiation."
+    },
+    {
+      "i": 65,
+      "style": "normal",
+      "text": "Mathematical Expression:"
+    },
+    {
+      "i": 66,
+      "style": "normal",
+      "text": "−dcdI​=k2​I"
+    },
+    {
+      "i": 67,
+      "style": "normal",
+      "text": "Where:"
+    },
+    {
+      "i": 68,
+      "style": "normal",
+      "text": "c = Concentration of absorbing species"
+    },
+    {
+      "i": 69,
+      "style": "normal",
+      "text": "k2​ = Constant dependent on the absorbing solute"
+    },
+    {
+      "i": 70,
+      "style": "normal",
+      "text": "Integrated Form:"
+    },
+    {
+      "i": 71,
+      "style": "normal",
+      "text": "log10​(II0​​)=K′c"
+    },
+    {
+      "i": 72,
+      "style": "Heading 3",
+      "text": "Comparative Summary: Lambert's vs. Beer's Law"
+    },
+    {
+      "i": 74,
+      "style": "Heading 2",
+      "text": "4. BEER-LAMBERT LAW (IN-DEPTH EXAM SECTION)"
+    },
+    {
+      "i": 75,
+      "style": "Heading 3",
+      "text": "Comprehensive Statement"
+    },
+    {
+      "i": 76,
+      "style": "normal",
+      "text": "When a beam of parallel, monochromatic radiation passes through a homogeneous, isotropic, non-scattering medium containing absorbing molecules, the absorbance (A) is directly proportional to the path length (b) of the absorbing medium and the concentration (c) of the absorbing solute."
+    },
+    {
+      "i": 77,
+      "style": "Heading 3",
+      "text": "Mathematical Formulations"
+    },
+    {
+      "i": 78,
+      "style": "normal",
+      "text": "A=log10​(It​I0​​)=ϵ⋅b⋅c"
+    },
+    {
+      "i": 79,
+      "style": "normal",
+      "text": "Where:"
+    },
+    {
+      "i": 80,
+      "style": "normal",
+      "text": "A = Absorbance (dimensionless, optical density)"
+    },
+    {
+      "i": 81,
+      "style": "normal",
+      "text": "I0​ = Intensity of incident monochromatic light"
+    },
+    {
+      "i": 82,
+      "style": "normal",
+      "text": "It​ = Intensity of transmitted light"
+    },
+    {
+      "i": 83,
+      "style": "normal",
+      "text": "b = Path length of the sample cell (expressed in cm, standard is 1.0 cm)"
+    },
+    {
+      "i": 84,
+      "style": "normal",
+      "text": "c = Concentration of the absorbing analyte:"
+    },
+    {
+      "i": 85,
+      "style": "normal",
+      "text": "If c is in mol⋅L−1 (Molarity), the proportionality factor is ϵ (Molar Absorptivity / Molar Extinction Coefficient), unit: L⋅mol−1⋅cm−1 (often expressed as M−1⋅cm−1)."
+    },
+    {
+      "i": 86,
+      "style": "normal",
+      "text": "If c is in g/100 mL (1% w/v), the proportionality factor is A1 cm1%​ or E1 cm1%​ (Specific Absorbance), dimensionless or (g/100 mL)−1⋅cm−1."
+    },
+    {
+      "i": 87,
+      "style": "Heading 3",
+      "text": "Relationship between ϵ and A1 cm1%​"
+    },
+    {
+      "i": 88,
+      "style": "normal",
+      "text": "A1 cm1%​=Molecular Weightϵ×10​"
+    },
+    {
+      "i": 89,
+      "style": "normal",
+      "text": "ϵ=10A1 cm1%​×Molecular Weight​"
+    },
+    {
+      "i": 90,
+      "style": "Heading 3",
+      "text": "Transmittance (T) vs. Absorbance (A)"
+    },
+    {
+      "i": 91,
+      "style": "normal",
+      "text": "Transmittance (T): The fraction of incident radiation transmitted through the sample:"
+    },
+    {
+      "i": 92,
+      "style": "normal",
+      "text": "T=I0​It​​"
+    },
+    {
+      "i": 93,
+      "style": "normal",
+      "text": "Percent Transmittance (%T):"
+    },
+    {
+      "i": 94,
+      "style": "normal",
+      "text": "%T=(I0​It​​)×100"
+    },
+    {
+      "i": 95,
+      "style": "normal",
+      "text": "Derivation of A in terms of %T:"
+    },
+    {
+      "i": 96,
+      "style": "normal",
+      "text": "A=log10​(T1​)=log10​(%T100​)=log10​(100)−log10​(%T)"
+    },
+    {
+      "i": 97,
+      "style": "normal",
+      "text": "A=2−log10​(%T)"
+    },
+    {
+      "i": 98,
+      "style": "normal",
+      "text": "Absorbance (A) vs Concentration (c)        Percent Transmittance (%T) vs Concentration (c)\n  \n       Absorbance (A)                             % Transmittance (%T)\n       ▲                                          ▲\n       │          /                               │ 100% ───────\\\n       │        /                                 │              \\\n       │      /                                   │               \\\n       │    /                                     │                \\\n       │  /                                       │                 ───────►\n       └──────────────► Concentration (c)         └────────────────────────► Concentration (c)\n       (Directly Linear)                          (Exponential Decay)"
+    },
+    {
+      "i": 99,
+      "style": "Heading 3",
+      "text": "Deviations from the Beer-Lambert Law"
+    },
+    {
+      "i": 100,
+      "style": "normal",
+      "text": "Deviations occur when an experimental plot of Absorbance vs. Concentration is not linear across the measured concentration range."
+    },
+    {
+      "i": 101,
+      "style": "normal",
+      "text": "Absorbance (A)\n       ▲\n       │           / ── Positive Deviation (Slope increases)\n       │         /\n       │       /  ─── Ideal Linear Response (A = ε·b·c)\n       │     /\n       │   / ──────── Negative Deviation (Slope flattens)\n       │ /\n       └──────────────────► Concentration (c)"
+    },
+    {
+      "i": 102,
+      "style": "normal",
+      "text": "Deviations fall into three distinct classes:"
+    },
+    {
+      "i": 103,
+      "style": "Heading 4",
+      "text": "1. Fundamental / Real Deviations"
+    },
+    {
+      "i": 104,
+      "style": "normal",
+      "text": "High Concentration Effects (c>0.01 M): At elevated concentrations, the average electrostatic distance between absorbing analyte molecules decreases. Solute molecules interact, distorting individual electron charge distributions and altering the molar absorptivity (ϵ)."
+    },
+    {
+      "i": 105,
+      "style": "normal",
+      "text": "Refractive Index (n) Variation: Beer-Lambert Law assumes constant refractive index. At high concentrations, n shifts significantly:"
+    },
+    {
+      "i": 106,
+      "style": "normal",
+      "text": "Acorrected​=ϵ⋅b⋅c⋅[(n2+2)2n​]"
+    },
+    {
+      "i": 107,
+      "style": "Heading 4",
+      "text": "2. Chemical Deviations"
+    },
+    {
+      "i": 108,
+      "style": "normal",
+      "text": "Caused by shifts in chemical equilibria involving the absorbing analyte:"
+    },
+    {
+      "i": 109,
+      "style": "normal",
+      "text": "Association, Dissociation, or Polymerization:"
+    },
+    {
+      "i": 110,
+      "style": "normal",
+      "text": "Example: Methylene blue dimerizes at higher concentrations; monomer and dimer possess distinct λmax​ and ϵ."
+    },
+    {
+      "i": 111,
+      "style": "normal",
+      "text": "Solvolysis / Complexation: Interactions with solvent forming coordinate or solvated species."
+    },
+    {
+      "i": 112,
+      "style": "normal",
+      "text": "pH-Dependent Equilibria: Unbuffered solutions containing acid-base indicators show variable absorption depending on the ratio of ionized to unionized forms."
+    },
+    {
+      "i": 113,
+      "style": "normal",
+      "text": "Example: Potassium dichromate equilibrium:"
+    },
+    {
+      "i": 114,
+      "style": "normal",
+      "text": "Cr2​O72−​+H2​O⇌2HCrO4−​⇌2CrO42−​+2H+"
+    },
+    {
+      "i": 115,
+      "style": "Heading 4",
+      "text": "3. Instrumental Deviations"
+    },
+    {
+      "i": 116,
+      "style": "normal",
+      "text": "Polychromatic Radiation (Stray Light / Non-monochromaticity): The law strictly holds only for truly monochromatic light. If incident light contains wavelengths λ1​ and λ2​ with molar absorptivities ϵ1​=ϵ2​, the measured absorbance curve flattens toward the concentration axis (negative deviation)."
+    },
+    {
+      "i": 117,
+      "style": "normal",
+      "text": "Stray Light (Is​): Radiation passing through the system hitting the detector without traversing the sample:"
+    },
+    {
+      "i": 118,
+      "style": "normal",
+      "text": "Aapparent​=log10​(It​+Is​I0​+Is​​)"
+    },
+    {
+      "i": 119,
+      "style": "normal",
+      "text": "Causes severe negative deviations at high absorbance values (A>2.0)."
+    },
+    {
+      "i": 120,
+      "style": "normal",
+      "text": "Detector Non-linearity & Noise: Sluggish detector response at high radiant flux or low light intensity."
+    },
+    {
+      "i": 121,
+      "style": "normal",
+      "text": "Cell Mismatch and Imperfections: Non-parallel windows, smudged surfaces, dust particles, and optical path length differences between sample and reference cuvettes."
+    },
+    {
+      "i": 122,
+      "style": "Heading 2",
+      "text": "5. INSTRUMENTATION"
+    },
+    {
+      "i": 123,
+      "style": "Heading 3",
+      "text": "General Exam Block Diagram"
+    },
+    {
+      "i": 124,
+      "style": "normal",
+      "text": "┌──────────────┐     ┌───────────────┐     ┌─────────────┐     ┌──────────┐     ┌───────────┐     ┌─────────┐\n│  Radiation   │────►│ Monochromator │────►│ Sample Cell │────►│ Detector │────►│ Amplifier │────►│ Readout │\n│    Source    │     │(Prism/Grating)│     │  (Cuvette)  │     │          │     │  Circuit  │     │ Display │\n└──────────────┘     └───────────────┘     └─────────────┘     └──────────┘     └───────────┘     └─────────┘"
+    },
+    {
+      "i": 125,
+      "style": "Heading 3",
+      "text": "Component-by-Component Analysis"
+    },
+    {
+      "i": 126,
+      "style": "Heading 4",
+      "text": "1. Radiation Sources"
+    },
+    {
+      "i": 127,
+      "style": "normal",
+      "text": "Must emit a stable, continuous, high-intensity spectrum across the desired analytical wavelength range."
+    },
+    {
+      "i": 129,
+      "style": "Heading 4",
+      "text": "2. Monochromators (Wavelength Selectors)"
+    },
+    {
+      "i": 130,
+      "style": "normal",
+      "text": "Isolates a narrow band of wavelengths (spectral bandpass) from the polychromatic source spectrum."
+    },
+    {
+      "i": 131,
+      "style": "normal",
+      "text": "Components of Monochromator:"
+    },
+    {
+      "i": 132,
+      "style": "normal",
+      "text": "Entrance Slit: Produces a narrow, parallel beam of polychromatic light."
+    },
+    {
+      "i": 133,
+      "style": "normal",
+      "text": "Collimating Mirror/Lens: Renders converging rays parallel."
+    },
+    {
+      "i": 134,
+      "style": "normal",
+      "text": "Dispersing Element: Separates light into individual constituent wavelengths."
+    },
+    {
+      "i": 135,
+      "style": "normal",
+      "text": "Focusing Element: Focuses dispersed wavelengths onto the focal plane."
+    },
+    {
+      "i": 136,
+      "style": "normal",
+      "text": "Exit Slit: Isolates the chosen nominal analytical wavelength band."
+    },
+    {
+      "i": 137,
+      "style": "normal",
+      "text": "Dispersing Elements Compared:"
+    },
+    {
+      "i": 138,
+      "style": "normal",
+      "text": "Prisms (Refraction):"
+    },
+    {
+      "i": 139,
+      "style": "normal",
+      "text": "Principle: Differential Snell's law refraction: shorter wavelengths refract more strongly than longer wavelengths."
+    },
+    {
+      "i": 140,
+      "style": "normal",
+      "text": "Materials: Quartz/Fused Silica (for UV: 190–400 nm); Glass (for Visible: 350–800 nm)."
+    },
+    {
+      "i": 141,
+      "style": "normal",
+      "text": "Drawback: Non-linear dispersion (crowded at longer wavelengths)."
+    },
+    {
+      "i": 142,
+      "style": "normal",
+      "text": "Diffraction Gratings (Diffraction & Interference):"
+    },
+    {
+      "i": 143,
+      "style": "normal",
+      "text": "Principle: Constructive interference from closely spaced, parallel reflective grooves cut into an aluminized surface (600–2400 grooves/mm):"
+    },
+    {
+      "i": 144,
+      "style": "normal",
+      "text": "nλ=d(sinθ±sinϕ)"
+    },
+    {
+      "i": 145,
+      "style": "normal",
+      "text": "*   *Advantages:* Completely **linear dispersion**, superior resolving power, operates uniformly across both UV and visible regions. Predominantly used in modern instruments."
+    },
+    {
+      "i": 146,
+      "style": "Heading 4",
+      "text": "3. Sample Cells (Cuvettes)"
+    },
+    {
+      "i": 147,
+      "style": "normal",
+      "text": "Contains the analytical solution. Path length is standardized to 1.0 cm (standard square cell)."
+    },
+    {
+      "i": 149,
+      "style": "normal",
+      "text": "Handling Rule: Never touch the optical faces of the cuvette; hold by frosted sides only."
+    },
+    {
+      "i": 150,
+      "style": "Heading 4",
+      "text": "4. Detectors (Photometric Transducers)"
+    },
+    {
+      "i": 151,
+      "style": "normal",
+      "text": "Converts absorbed radiant photon energy into an electrical signal (current/voltage) proportional to radiant power."
+    },
+    {
+      "i": 153,
+      "style": "Heading 3",
+      "text": "Single-Beam vs. Double-Beam Spectrophotometers"
+    },
+    {
+      "i": 154,
+      "style": "normal",
+      "text": "SINGLE-BEAM OPTICAL TRAIN:\nSource ──► Monochromator ──► Sample Cuvette ──► Detector ──► Readout\n(Must swap blank and sample manually at each wavelength)\n\nDOUBLE-BEAM-IN-TIME OPTICAL TRAIN:\n                           ┌──► Reference Cell ──┐\nSource ──► Monochromator ──┤ (Rotating Chopper)  ├──► Single Detector ──► Ratio Amplifier\n                           └──► Sample Cell ────┘"
+    },
+    {
+      "i": 156,
+      "style": "Heading 2",
+      "text": "6. CHOICE OF SOLVENTS"
+    },
+    {
+      "i": 157,
+      "style": "Heading 3",
+      "text": "Ideal Solvent Criteria"
+    },
+    {
+      "i": 158,
+      "style": "normal",
+      "text": "Must not absorb radiation at the analytical wavelength (λmax​) of the analyte."
+    },
+    {
+      "i": 159,
+      "style": "normal",
+      "text": "Must dissolve the required concentration of the analyte without chemical reaction."
+    },
+    {
+      "i": 160,
+      "style": "normal",
+      "text": "Must yield a stable, clear, non-fluorescing, and non-scattering solution."
+    },
+    {
+      "i": 161,
+      "style": "normal",
+      "text": "Must maintain consistent pH (buffered systems preferred where ionization occurs)."
+    },
+    {
+      "i": 162,
+      "style": "normal",
+      "text": "Must be volatile-stable and safe (low toxicity, low flammability)."
+    },
+    {
+      "i": 163,
+      "style": "Heading 3",
+      "text": "Solvent UV Cut-Off Concept"
+    },
+    {
+      "i": 164,
+      "style": "normal",
+      "text": "Solvent Cut-Off Wavelength: The wavelength below which the solvent itself exhibits significant absorbance (A≥1.0 in a 1.0 cm path length cell against air/water). Measurements must always be performed above the cut-off value."
+    },
+    {
+      "i": 165,
+      "style": "Heading 3",
+      "text": "Important Solvents and UV Cut-Off Values"
+    },
+    {
+      "i": 167,
+      "style": "Heading 2",
+      "text": "7. SOLVENT EFFECTS"
+    },
+    {
+      "i": 168,
+      "style": "normal",
+      "text": "Changing solvent polarity alters the stabilization of ground electronic states relative to excited electronic states, producing reproducible shifts in λmax​ and band shape."
+    },
+    {
+      "i": 169,
+      "style": "normal",
+      "text": "π ──► π* TRANSITION                       n ──► π* TRANSITION\n  (Solvent Polarity Increases)              (Solvent Polarity Increases)\n\n  E ▲                                       E ▲\n    │       Excited π*                        │       Excited π*\n    │       ──────────                        │       ──────────\n    │       ▲        ▲                        │       ▲        ▲\n    │       │        │ (ΔE decreases)         │       │        │ (ΔE increases)\n    │       │        ▼                        │       │        ▼\n    │  ΔE₁  │      ΔE₂                   ΔE₁  │      ΔE₂\n    │       │        ▲                        │       ▲        ▲\n    │       │        │                        │       │        │\n    │       ──────────                        │       ──────────\n    │       Ground π                          │       Ground n\n    └──────────────────────►                  └──────────────────────►\n      Non-Polar    Polar                        Non-Polar    Polar\n     (Bathochromic Shift)                      (Hypsochromic Shift)"
+    },
+    {
+      "i": 170,
+      "style": "Heading 3",
+      "text": "1. Effect on π→π∗ Transitions"
+    },
+    {
+      "i": 171,
+      "style": "normal",
+      "text": "Observation: Increasing solvent polarity produces a Bathochromic Shift (Red Shift)."
+    },
+    {
+      "i": 172,
+      "style": "normal",
+      "text": "Mechanism: The excited state (π∗) is more polar than the ground state (π). Polar solvent dipoles interact strongly with the excited state via dipole-dipole interactions, stabilizing it more than the ground state."
+    },
+    {
+      "i": 173,
+      "style": "normal",
+      "text": "Consequence: The energy gap decreases (ΔE2​<ΔE1​). From ΔE=hc/λ, a lower ΔE requires longer wavelength radiation (λmax​ shifts to red)."
+    },
+    {
+      "i": 174,
+      "style": "Heading 3",
+      "text": "2. Effect on n→π∗ Transitions"
+    },
+    {
+      "i": 175,
+      "style": "normal",
+      "text": "Observation: Increasing solvent polarity produces a Hypsochromic Shift (Blue Shift)."
+    },
+    {
+      "i": 176,
+      "style": "normal",
+      "text": "Mechanism: Non-bonding (n) electrons on heteroatoms form intermolecular hydrogen bonds or dipole-dipole complexes with polar/protic solvents in the ground state. The excited state (π∗) cannot support these hydrogen bonds as effectively."
+    },
+    {
+      "i": 177,
+      "style": "normal",
+      "text": "Consequence: The ground state (n) is stabilized substantially more than the excited state (π∗). The energy gap widens (ΔE2​>ΔE1​), shifting λmax​ to shorter wavelengths."
+    },
+    {
+      "i": 178,
+      "style": "normal",
+      "text": "Example: Acetone absorbs at 279 nm in n-hexane, but shifts to 264 nm in water."
+    },
+    {
+      "i": 179,
+      "style": "Heading 3",
+      "text": "3. Loss of Fine Structure"
+    },
+    {
+      "i": 180,
+      "style": "normal",
+      "text": "In non-polar solvents (e.g., n-hexane, cyclohexane), discrete vibrational sub-peaks of aromatic systems (fine structure) are preserved. In polar solvents, strong solvent-solute electrostatic collisions broaden the vibrational levels, blending them into a single smooth envelope."
+    },
+    {
+      "i": 182,
+      "style": "Heading 2",
+      "text": "8. PHARMACEUTICAL APPLICATIONS"
+    },
+    {
+      "i": 183,
+      "style": "Heading 3",
+      "text": "1. Qualitative Identification"
+    },
+    {
+      "i": 184,
+      "style": "normal",
+      "text": "Comparison of the λmax​, λmin​, and absorbance ratios (Aλ1​/Aλ2​) of a test sample against reference pharmacopoeial standards."
+    },
+    {
+      "i": 185,
+      "style": "normal",
+      "text": "Confirmation of conjugated chromophores and aromatic ring systems."
+    },
+    {
+      "i": 186,
+      "style": "Heading 3",
+      "text": "2. Quantitative Assay of Bulk Drugs and Formulations"
+    },
+    {
+      "i": 187,
+      "style": "normal",
+      "text": "Direct determination of active drug content via the standard curve method or single-point standard comparison:"
+    },
+    {
+      "i": 188,
+      "style": "normal",
+      "text": "csample​=(Astandard​Asample​​)×cstandard​"
+    },
+    {
+      "i": 189,
+      "style": "normal",
+      "text": "Pharmacopoeial Examples: Assay of Paracetamol (249 nm in 0.1 M NaOH), Ibuprofen (264 nm and 272 nm), Ciprofloxacin HCl (277 nm)."
+    },
+    {
+      "i": 190,
+      "style": "Heading 3",
+      "text": "3. Dissolution Testing of Solid Dosage Forms"
+    },
+    {
+      "i": 191,
+      "style": "normal",
+      "text": "Continuous automated sampling and quantification of drug release from tablets/capsules over time at specified intervals using multi-channel UV flow cells."
+    },
+    {
+      "i": 192,
+      "style": "Heading 3",
+      "text": "4. Determination of Dissociation Constant (pKa​)"
+    },
+    {
+      "i": 193,
+      "style": "normal",
+      "text": "Measurement of absorbance changes as a function of precise pH for ionizable drugs (e.g., sulfonamides, barbiturates). Calculated using the spectrophotometric Henderson-Hasselbalch equation:"
+    },
+    {
+      "i": 194,
+      "style": "normal",
+      "text": "pKa​=pH+log10​(A−AU​AI​−A​)"
+    },
+    {
+      "i": 195,
+      "style": "normal",
+      "text": "Where AI​ is absorbance of fully ionized species, AU​ is unionized, and A is intermediate."
+    },
+    {
+      "i": 196,
+      "style": "Heading 3",
+      "text": "5. Impurity Profiling and Limit Tests"
+    },
+    {
+      "i": 197,
+      "style": "normal",
+      "text": "Detecting non-absorbing or differently absorbing impurities in drugs."
+    },
+    {
+      "i": 198,
+      "style": "normal",
+      "text": "Example: Detecting free salicylic acid impurity in Aspirin tablets via complexation or direct UV reading at 308 nm (aspirin absorbs at 278 nm; free salicylic acid absorbs at 308 nm)."
+    },
+    {
+      "i": 199,
+      "style": "Heading 3",
+      "text": "6. Chemical Reaction Kinetics"
+    },
+    {
+      "i": 200,
+      "style": "normal",
+      "text": "Monitoring reaction velocity by recording the rise or fall of absorbance at a characteristic λmax​ over time to calculate degradation rate constants (k), shelf-life (t90​), and half-life (t1/2​) during accelerated stability studies."
+    },
+    {
+      "i": 201,
+      "style": "Heading 3",
+      "text": "7. Structural Elucidation via Woodward-Fieser Rules"
+    },
+    {
+      "i": 202,
+      "style": "normal",
+      "text": "Empirical calculation of absorption maximum (λmax​) for conjugated dienes, polyenes, and enone systems to confirm isomeric configurations."
+    },
+    {
+      "i": 203,
+      "style": "Heading 2",
+      "text": "9. DIFFERENCE SPECTROSCOPY (ΔA SPECTROSCOPY)"
+    },
+    {
+      "i": 204,
+      "style": "Heading 3",
+      "text": "Definition and Concept"
+    },
+    {
+      "i": 205,
+      "style": "normal",
+      "text": "Difference Spectroscopy is an analytical technique where the absorption spectrum of an analyte in one chemical or physical state is recorded with an identical concentration of the same analyte in a modified chemical or physical state placed in the reference optical path."
+    },
+    {
+      "i": 206,
+      "style": "normal",
+      "text": "Instead of measuring the sample against a blank solvent, the spectrophotometer measures:"
+    },
+    {
+      "i": 207,
+      "style": "normal",
+      "text": "ΔA=ASample State 1​−AReference State 2​"
+    },
+    {
+      "i": 208,
+      "style": "normal",
+      "text": "DIFFERENCE SPECTROSCOPY SETUP\n  Light Beam ──► [ Cuvette 1: Analyte at pH 12.0 ] ──► Detector 1\n                                                            ▲\n                                                            ├── Measured Output: ΔA\n                                                            ▼\n  Light Beam ──► [ Cuvette 2: Analyte at pH 2.0  ] ──► Detector 2"
+    },
+    {
+      "i": 209,
+      "style": "Heading 3",
+      "text": "Principle of Operation"
+    },
+    {
+      "i": 210,
+      "style": "normal",
+      "text": "Many drugs contain ionizable chromophores whose absorption profiles change significantly with pH or oxidation state, while formulation excipients remain unaffected."
+    },
+    {
+      "i": 211,
+      "style": "normal",
+      "text": "Cell 1 (Sample Cell): Drug in State A (e.g., alkaline buffer, pH 13)."
+    },
+    {
+      "i": 212,
+      "style": "normal",
+      "text": "Cell 2 (Reference Cell): Drug in State B (e.g., acidic buffer, pH 1)."
+    },
+    {
+      "i": 213,
+      "style": "normal",
+      "text": "The spectrophotometer subtracts the baseline: common background absorbance from interfering excipients cancels out (ΔAexcipients​=0), leaving an amplified, highly selective difference peak (ΔA)."
+    },
+    {
+      "i": 214,
+      "style": "Heading 3",
+      "text": "Step-by-Step Procedure"
+    },
+    {
+      "i": 215,
+      "style": "normal",
+      "text": "Prepare two equal aliquots containing identical quantities of the formulated drug."
+    },
+    {
+      "i": 216,
+      "style": "normal",
+      "text": "Adjust aliquot 1 to conditions promoting ionization (e.g., 0.1 M NaOH)."
+    },
+    {
+      "i": 217,
+      "style": "normal",
+      "text": "Adjust aliquot 2 to conditions promoting the unionized form (e.g., 0.1 M HCl)."
+    },
+    {
+      "i": 218,
+      "style": "normal",
+      "text": "Fill the sample cuvette with Aliquot 1 and the reference cuvette with Aliquot 2."
+    },
+    {
+      "i": 219,
+      "style": "normal",
+      "text": "Scan across the UV range to generate the difference spectrum (ΔA vs. λ)."
+    },
+    {
+      "i": 220,
+      "style": "normal",
+      "text": "Measure the difference between the positive peak maximum and negative trough minimum (ΔAtotal​=Apeak​−Atrough​)."
+    },
+    {
+      "i": 221,
+      "style": "Heading 3",
+      "text": "Pharmaceutical Applications"
+    },
+    {
+      "i": 222,
+      "style": "normal",
+      "text": "Assay of Phenobarbital in Tablets: Phenobarbital has negligible absorption differences at pH 2, but undergoes strong tautomerization at pH 10 and pH 13. Excipients absorb equally at both pH levels and cancel out completely."
+    },
+    {
+      "i": 223,
+      "style": "normal",
+      "text": "Analysis of Phenolic Drugs: Direct assay of morphine or acetaminophen in multi-component syrups without preliminary extraction."
+    },
+    {
+      "i": 224,
+      "style": "normal",
+      "text": "Protein Conformation: Detection of tyrosine/tryptophan residue exposure upon protein denaturation."
+    },
+    {
+      "i": 225,
+      "style": "Heading 2",
+      "text": "10. DERIVATIVE SPECTROSCOPY"
+    },
+    {
+      "i": 226,
+      "style": "Heading 3",
+      "text": "Definition and Core Principle"
+    },
+    {
+      "i": 227,
+      "style": "normal",
+      "text": "Derivative Spectroscopy is an analytical approach wherein the original absorption spectrum (zero-order, A=f(λ)) is mathematically transformed into its first (dA/dλ), second (d2A/dλ2), third (d3A/dλ3), or higher-order derivatives with respect to wavelength."
+    },
+    {
+      "i": 228,
+      "style": "normal",
+      "text": "Derivative processing separates overlapping spectral bands, resolves complex mixtures without prior separation, and eliminates broadband background interferences caused by light scattering or colloidal turbidity."
+    },
+    {
+      "i": 229,
+      "style": "normal",
+      "text": "Zero-Order Spectrum (A)          First Derivative (dA/dλ)         Second Derivative (d²A/dλ²)\n       ▲                                 ▲                                 ▲\n       │        Peak                     │       +                         │         +\n     A │        ┌───┐                  dA│       ┌─┐                       │       ┌─┐   ┌─┐\n       │       /     \\                 ──│──────/───\\───────► λ            │──────/───\\─/───\\──► λ\n       │      /       \\                dλ│           \\   /             d²A │     /     V     \\\n       │     /         \\                 │            \\_/              ─── │    /   Negative  \\\n       └────┴───────────┴──► λ           │       -                     dλ² │   /      Peak     \\\n               λmax                              Zero-Crossing             ▼  /                 \\\n                                                 at λmax"
+    },
+    {
+      "i": 230,
+      "style": "Heading 3",
+      "text": "Spectral Characteristics by Derivative Order"
+    },
+    {
+      "i": 232,
+      "style": "Heading 3",
+      "text": "Mathematical Elimination of Background Interference"
+    },
+    {
+      "i": 233,
+      "style": "normal",
+      "text": "Light scattering and broad matrix interference often follow an empirical power law: Abackground​=k⋅λn or appear linear (Abg​=aλ+b)."
+    },
+    {
+      "i": 234,
+      "style": "normal",
+      "text": "Differentiating once (D1​): constant background (b) drops to zero (d/dλ[b]=0)."
+    },
+    {
+      "i": 235,
+      "style": "normal",
+      "text": "Differentiating twice (D2​): linear sloping background (aλ+b) drops to zero (d2/dλ2[aλ+b]=0). Thus, matrix interference is cancelled mathematically."
+    },
+    {
+      "i": 236,
+      "style": "Heading 3",
+      "text": "Quantitative Techniques in Derivative Spectroscopy"
+    },
+    {
+      "i": 237,
+      "style": "normal",
+      "text": "Peak-to-Baseline Technique: Measure vertical distance from derivative zero line to derivative extremum."
+    },
+    {
+      "i": 238,
+      "style": "normal",
+      "text": "Peak-to-Peak Technique: Measure vertical distance between adjacent positive and negative extrema."
+    },
+    {
+      "i": 239,
+      "style": "normal",
+      "text": "Zero-Crossing Method: Measure the derivative amplitude of Analyte 1 at the precise wavelength where the interfering Analyte 2 crosses the zero line (dA2​/dλ=0). Allows quantification of binary mixtures without separation."
+    },
+    {
+      "i": 240,
+      "style": "Heading 3",
+      "text": "Applications in Pharmaceutical Analysis"
+    },
+    {
+      "i": 241,
+      "style": "normal",
+      "text": "Simultaneous multicomponent assay (e.g., Paracetamol and Ibuprofen in combined tablets)."
+    },
+    {
+      "i": 242,
+      "style": "normal",
+      "text": "Assay of active drugs in turbid solutions, suspensions, and liposomal carriers without filtering."
+    },
+    {
+      "i": 243,
+      "style": "normal",
+      "text": "Assay of ophthalmic formulations containing benzalkonium chloride preservatives."
+    },
+    {
+      "i": 244,
+      "style": "Heading 2",
+      "text": "IMPORTANT FORMULAS"
+    },
+    {
+      "i": 245,
+      "style": "Heading 3",
+      "text": "1. Fundamental Energy Equation"
+    },
+    {
+      "i": 246,
+      "style": "normal",
+      "text": "ΔE=hν=λhc​=hcνˉ"
+    },
+    {
+      "i": 247,
+      "style": "normal",
+      "text": "ΔE = Energy difference between orbitals (Joules, J)"
+    },
+    {
+      "i": 248,
+      "style": "normal",
+      "text": "h = Planck's constant (6.626×10−34 J⋅s)"
+    },
+    {
+      "i": 249,
+      "style": "normal",
+      "text": "c = Speed of light (3.0×108 m⋅s−1 or 3.0×1010 cm⋅s−1)"
+    },
+    {
+      "i": 250,
+      "style": "normal",
+      "text": "λ = Wavelength (m or cm)"
+    },
+    {
+      "i": 251,
+      "style": "normal",
+      "text": "νˉ = Wavenumber (cm−1) where νˉ=1/λ"
+    },
+    {
+      "i": 252,
+      "style": "Heading 3",
+      "text": "2. Beer-Lambert Law"
+    },
+    {
+      "i": 253,
+      "style": "normal",
+      "text": "A=log10​(It​I0​​)=ϵ⋅b⋅c"
+    },
+    {
+      "i": 254,
+      "style": "normal",
+      "text": "A = Absorbance (dimensionless)"
+    },
+    {
+      "i": 255,
+      "style": "normal",
+      "text": "I0​ = Incident light intensity (W⋅m−2)"
+    },
+    {
+      "i": 256,
+      "style": "normal",
+      "text": "It​ = Transmitted light intensity (W⋅m−2)"
+    },
+    {
+      "i": 257,
+      "style": "normal",
+      "text": "ϵ = Molar absorptivity (L⋅mol−1⋅cm−1)"
+    },
+    {
+      "i": 258,
+      "style": "normal",
+      "text": "b = Path length (cm)"
+    },
+    {
+      "i": 259,
+      "style": "normal",
+      "text": "c = Molar concentration (mol⋅L−1)"
+    },
+    {
+      "i": 260,
+      "style": "Heading 3",
+      "text": "3. Percent Transmittance to Absorbance"
+    },
+    {
+      "i": 261,
+      "style": "normal",
+      "text": "A=−log10​(T)=−log10​(100%T​)=2−log10​(%T)"
+    },
+    {
+      "i": 262,
+      "style": "normal",
+      "text": "%T = Percent Transmittance (0–100%)"
+    },
+    {
+      "i": 263,
+      "style": "Heading 3",
+      "text": "4. Specific Absorbance Conversion"
+    },
+    {
+      "i": 264,
+      "style": "normal",
+      "text": "A=A1 cm1%​⋅b⋅c%​"
+    },
+    {
+      "i": 265,
+      "style": "normal",
+      "text": "ϵ=10A1 cm1%​×Molecular Weight​"
+    },
+    {
+      "i": 266,
+      "style": "normal",
+      "text": "A1 cm1%​ = Absorbance of a 1% w/v solution (1 g/100 mL) in a 1 cm cell."
+    },
+    {
+      "i": 267,
+      "style": "normal",
+      "text": "c%​ = Concentration in g/100 mL."
+    },
+    {
+      "i": 268,
+      "style": "Heading 2",
+      "text": "IMPORTANT NUMERICAL VALUES & CONSTANTS"
+    },
+    {
+      "i": 269,
+      "style": "normal",
+      "text": "Vacuum UV Region: 10–200 nm"
+    },
+    {
+      "i": 270,
+      "style": "normal",
+      "text": "Analytical UV Region: 200–400 nm"
+    },
+    {
+      "i": 271,
+      "style": "normal",
+      "text": "Visible Region: 400–800 nm"
+    },
+    {
+      "i": 272,
+      "style": "normal",
+      "text": "Standard Analytical Cuvette Path Length: 1.0 cm (10 mm)"
+    },
+    {
+      "i": 273,
+      "style": "normal",
+      "text": "Deuterium (D2​) Lamp Range: 190–380 nm"
+    },
+    {
+      "i": 274,
+      "style": "normal",
+      "text": "Tungsten Lamp Range: 350–2500 nm"
+    },
+    {
+      "i": 275,
+      "style": "normal",
+      "text": "High-Yield Solvent Cut-offs:"
+    },
+    {
+      "i": 276,
+      "style": "normal",
+      "text": "Acetonitrile: 190 nm"
+    },
+    {
+      "i": 277,
+      "style": "normal",
+      "text": "Water: 191 nm"
+    },
+    {
+      "i": 278,
+      "style": "normal",
+      "text": "Methanol: 205 nm"
+    },
+    {
+      "i": 279,
+      "style": "normal",
+      "text": "n-Hexane: 201 nm"
+    },
+    {
+      "i": 280,
+      "style": "normal",
+      "text": "Chloroform: 245 nm"
+    },
+    {
+      "i": 281,
+      "style": "normal",
+      "text": "Molar Absorptivity Thresholds:"
+    },
+    {
+      "i": 282,
+      "style": "normal",
+      "text": "Allowed transitions (π→π∗): ϵ>10,000 L⋅mol−1⋅cm−1"
+    },
+    {
+      "i": 283,
+      "style": "normal",
+      "text": "Forbidden transitions (n→π∗): ϵ<100 L⋅mol−1⋅cm−1"
+    },
+    {
+      "i": 284,
+      "style": "Heading 2",
+      "text": "IMPORTANT EXAM QUESTIONS"
+    },
+    {
+      "i": 285,
+      "style": "Heading 3",
+      "text": "2 MARKS (Short Answers)"
+    },
+    {
+      "i": 286,
+      "style": "normal",
+      "text": "Define a chromophore. Give two examples."
+    },
+    {
+      "i": 287,
+      "style": "normal",
+      "text": "What is an auxochrome? How does it induce a bathochromic shift?"
+    },
+    {
+      "i": 288,
+      "style": "normal",
+      "text": "State Beer's Law and express it mathematically."
+    },
+    {
+      "i": 289,
+      "style": "normal",
+      "text": "Convert 20% Transmittance into Absorbance."
+    },
+    {
+      "i": 290,
+      "style": "normal",
+      "text": "Why are quartz cuvettes mandatory for UV measurements below 350 nm?"
+    },
+    {
+      "i": 291,
+      "style": "normal",
+      "text": "Define solvent UV cut-off. What is the cut-off for water and chloroform?"
+    },
+    {
+      "i": 292,
+      "style": "normal",
+      "text": "What is a hypsochromic shift? Give an example involving aniline."
+    },
+    {
+      "i": 293,
+      "style": "Heading 3",
+      "text": "5 MARKS (Medium Answers)"
+    },
+    {
+      "i": 294,
+      "style": "normal",
+      "text": "Describe the four possible electronic transitions in organic molecules with suitable examples and relative energy requirements."
+    },
+    {
+      "i": 295,
+      "style": "normal",
+      "text": "Explain the solvent effect on π→π∗ and n→π∗ transitions."
+    },
+    {
+      "i": 296,
+      "style": "normal",
+      "text": "Classify and explain the causes of deviation from the Beer-Lambert Law."
+    },
+    {
+      "i": 297,
+      "style": "normal",
+      "text": "Compare Single-Beam and Double-Beam spectrophotometers using schematic block diagrams."
+    },
+    {
+      "i": 298,
+      "style": "normal",
+      "text": "Explain the principle and pharmaceutical applications of Difference Spectroscopy."
+    },
+    {
+      "i": 299,
+      "style": "normal",
+      "text": "Write a note on derivative spectroscopy and explain how it resolves overlapping spectral bands."
+    },
+    {
+      "i": 300,
+      "style": "Heading 3",
+      "text": "10 MARKS (Long Essays)"
+    },
+    {
+      "i": 301,
+      "style": "normal",
+      "text": "State and derive the Beer-Lambert Law. Discuss its chemical, instrumental, and real deviations in detail."
+    },
+    {
+      "i": 302,
+      "style": "normal",
+      "text": "Describe the construction, optical components, radiation sources, dispersing elements, and detectors used in a modern double-beam UV-Visible spectrophotometer."
+    },
+    {
+      "i": 303,
+      "style": "normal",
+      "text": "Discuss the theoretical basis, methodology, advantages, and pharmaceutical applications of Derivative Spectroscopy and Difference Spectroscopy."
+    },
+    {
+      "i": 304,
+      "style": "Heading 2",
+      "text": "READY-TO-WRITE EXAM ANSWERS"
+    },
+    {
+      "i": 305,
+      "style": "Heading 3",
+      "text": "QUESTION 1: Explain the Beer-Lambert Law, its mathematical derivation, and causes of deviation. [10 Marks]"
+    },
+    {
+      "i": 306,
+      "style": "Heading 4",
+      "text": "1. Statement"
+    },
+    {
+      "i": 307,
+      "style": "normal",
+      "text": "The Beer-Lambert Law states that when a beam of monochromatic radiation passes through a clear, homogeneous absorbing solution, the decrease in the radiant power of light with the path length and concentration of the solution is directly proportional to the incident radiant power."
+    },
+    {
+      "i": 308,
+      "style": "Heading 4",
+      "text": "2. Derivation"
+    },
+    {
+      "i": 309,
+      "style": "normal",
+      "text": "Combining Lambert’s Law and Beer’s Law:"
+    },
+    {
+      "i": 310,
+      "style": "normal",
+      "text": "−IdI​=k⋅c⋅db"
+    },
+    {
+      "i": 311,
+      "style": "normal",
+      "text": "Integrating between limits: when b=0, I=I0​; when path length is b, transmitted intensity is It​:"
+    },
+    {
+      "i": 312,
+      "style": "normal",
+      "text": "∫I0​It​​−IdI​=k⋅c∫0b​db"
+    },
+    {
+      "i": 313,
+      "style": "normal",
+      "text": "−ln(I0​It​​)=k⋅c⋅b"
+    },
+    {
+      "i": 314,
+      "style": "normal",
+      "text": "Converting natural logarithm (ln) to common logarithm (log10​):"
+    },
+    {
+      "i": 315,
+      "style": "normal",
+      "text": "log10​(It​I0​​)=2.303k​⋅c⋅b"
+    },
+    {
+      "i": 316,
+      "style": "normal",
+      "text": "Substituting A=log10​(I0​/It​) and ϵ=k/2.303:"
+    },
+    {
+      "i": 317,
+      "style": "normal",
+      "text": "A=ϵ⋅b⋅c"
+    },
+    {
+      "i": 318,
+      "style": "normal",
+      "text": "Where:"
+    },
+    {
+      "i": 319,
+      "style": "normal",
+      "text": "A = Absorbance (unitless)"
+    },
+    {
+      "i": 320,
+      "style": "normal",
+      "text": "ϵ = Molar absorptivity (L⋅mol−1⋅cm−1)"
+    },
+    {
+      "i": 321,
+      "style": "normal",
+      "text": "b = Path length (cm)"
+    },
+    {
+      "i": 322,
+      "style": "normal",
+      "text": "c = Concentration (mol⋅L−1)"
+    },
+    {
+      "i": 323,
+      "style": "Heading 4",
+      "text": "3. Deviations from Beer-Lambert Law"
+    },
+    {
+      "i": 324,
+      "style": "normal",
+      "text": "Deviations occur when an experimental plot of Absorbance vs. Concentration is not linear across the measured concentration range."
+    },
+    {
+      "i": 325,
+      "style": "normal",
+      "text": "Real / Fundamental Deviations:"
+    },
+    {
+      "i": 326,
+      "style": "normal",
+      "text": "High concentrations (>0.01 M): Inter-ionic or inter-molecular interactions alter charge distribution, changing ϵ."
+    },
+    {
+      "i": 327,
+      "style": "normal",
+      "text": "Refractive index changes at high solute loads."
+    },
+    {
+      "i": 328,
+      "style": "normal",
+      "text": "Chemical Deviations:"
+    },
+    {
+      "i": 329,
+      "style": "normal",
+      "text": "Association, dissociation, or ionization of analyte:"
+    },
+    {
+      "i": 330,
+      "style": "normal",
+      "text": "Example: Potassium dichromate shifting between Cr2​O72−​ and CrO42−​ with pH."
+    },
+    {
+      "i": 331,
+      "style": "normal",
+      "text": "Interaction with solvent forming solvated complexes."
+    },
+    {
+      "i": 332,
+      "style": "normal",
+      "text": "Instrumental Deviations:"
+    },
+    {
+      "i": 333,
+      "style": "normal",
+      "text": "Non-monochromatic radiation: Using polychromatic radiation flattens the curve (negative deviation)."
+    },
+    {
+      "i": 334,
+      "style": "normal",
+      "text": "Stray light: Unwanted wavelengths reaching the detector lead to negative deviations at high absorbance."
+    },
+    {
+      "i": 335,
+      "style": "normal",
+      "text": "Mismatched cuvettes: Differences in path length or optical transmittance between sample and reference cells."
+    },
+    {
+      "i": 336,
+      "style": "Heading 3",
+      "text": "QUESTION 2: Explain the electronic transitions involved in UV-Visible Spectroscopy. [5 Marks]"
+    },
+    {
+      "i": 337,
+      "style": "Heading 4",
+      "text": "1. Principle"
+    },
+    {
+      "i": 338,
+      "style": "normal",
+      "text": "Absorption of UV-Vis radiation causes excitation of electrons from bonding/non-bonding orbitals to anti-bonding orbitals. The energy absorbed must match the gap ΔE=hν."
+    },
+    {
+      "i": 339,
+      "style": "Heading 4",
+      "text": "2. Types of Transitions"
+    },
+    {
+      "i": 340,
+      "style": "normal",
+      "text": "σ→σ∗ Transition:"
+    },
+    {
+      "i": 341,
+      "style": "normal",
+      "text": "Promotion of an electron from a σ bonding orbital to a σ∗ anti-bonding orbital."
+    },
+    {
+      "i": 342,
+      "style": "normal",
+      "text": "Requires very high energy (ΔE large); absorbs in the Vacuum UV (<200 nm)."
+    },
+    {
+      "i": 343,
+      "style": "normal",
+      "text": "Example: Methane (C–H bond) at 125 nm."
+    },
+    {
+      "i": 344,
+      "style": "normal",
+      "text": "n→σ∗ Transition:"
+    },
+    {
+      "i": 345,
+      "style": "normal",
+      "text": "Promotion of an unshared non-bonding lone pair electron to a σ∗ orbital."
+    },
+    {
+      "i": 346,
+      "style": "normal",
+      "text": "Requires less energy than σ→σ∗; absorbs between 160–260 nm."
+    },
+    {
+      "i": 347,
+      "style": "normal",
+      "text": "Example: Saturated halides, alcohols (CH3​OH at 183 nm)."
+    },
+    {
+      "i": 348,
+      "style": "normal",
+      "text": "π→π∗ Transition:"
+    },
+    {
+      "i": 349,
+      "style": "normal",
+      "text": "Promotion of an electron from a π bonding orbital to a π∗ anti-bonding orbital."
+    },
+    {
+      "i": 350,
+      "style": "normal",
+      "text": "Readily accessible analytical region (200–700 nm). Molar absorptivity is high (ϵ>10,000)."
+    },
+    {
+      "i": 351,
+      "style": "normal",
+      "text": "Example: Alkenes, alkynes, aromatics (1,3-Butadiene at 217 nm)."
+    },
+    {
+      "i": 352,
+      "style": "normal",
+      "text": "n→π∗ Transition:"
+    },
+    {
+      "i": 353,
+      "style": "normal",
+      "text": "Promotion of a non-bonding electron to a π∗ anti-bonding orbital."
+    },
+    {
+      "i": 354,
+      "style": "normal",
+      "text": "Lowest energy requirement; absorbs at longer wavelengths (270–350 nm)."
+    },
+    {
+      "i": 355,
+      "style": "normal",
+      "text": "Symmetry forbidden: results in low intensity (ϵ<100)."
+    },
+    {
+      "i": 356,
+      "style": "normal",
+      "text": "Example: Carbonyls (Acetone at 279 nm, ϵ≈15)."
+    },
+    {
+      "i": 357,
+      "style": "Heading 4",
+      "text": "3. Energy Sequence"
+    },
+    {
+      "i": 358,
+      "style": "normal",
+      "text": "σ→σ∗>n→σ∗>π→π∗>n→π∗"
+    },
+    {
+      "i": 359,
+      "style": "Heading 3",
+      "text": "QUESTION 3: Write a complete note on Derivative Spectroscopy. [5 Marks]"
+    },
+    {
+      "i": 360,
+      "style": "Heading 4",
+      "text": "1. Definition"
+    },
+    {
+      "i": 361,
+      "style": "normal",
+      "text": "Derivative Spectroscopy involves calculating and displaying the first, second, or higher-order derivatives of absorbance with respect to wavelength (dA/dλ, d2A/dλ2, etc.) as a function of wavelength."
+    },
+    {
+      "i": 362,
+      "style": "Heading 4",
+      "text": "2. Principle and Mathematical Characteristic"
+    },
+    {
+      "i": 363,
+      "style": "normal",
+      "text": "First Derivative (D1​=dA/dλ): Converts peak maximum (λmax​) into a zero-crossing point (dA/dλ=0). Peak amplitude is proportional to analyte concentration."
+    },
+    {
+      "i": 364,
+      "style": "normal",
+      "text": "Second Derivative (D2​=d2A/dλ2): Inverts the original peak into a sharp negative band. Bandwidth narrows by a factor of ≈1.7, separating closely overlapping adjacent peaks."
+    },
+    {
+      "i": 365,
+      "style": "Heading 4",
+      "text": "3. Advantages"
+    },
+    {
+      "i": 366,
+      "style": "normal",
+      "text": "Resolves Overlapping Spectra: Resolves multi-component mixtures with overlapping absorption profiles without physical extraction or chromatographic separation."
+    },
+    {
+      "i": 367,
+      "style": "normal",
+      "text": "Suppression of Broad Background Interference: Scattering from matrix turbidity or formulation excipients (Abackground​=aλ+b) drops to zero in second derivative spectra (d2/dλ2[aλ+b]=0)."
+    },
+    {
+      "i": 368,
+      "style": "Heading 4",
+      "text": "4. Pharmaceutical Applications"
+    },
+    {
+      "i": 369,
+      "style": "normal",
+      "text": "Assay of Paracetamol and Ibuprofen combinations in solid oral dosage forms."
+    },
+    {
+      "i": 370,
+      "style": "normal",
+      "text": "Quantification of drugs in colloidal suspensions, liposomes, and ophthalmic preparations without filtration."
+    },
+    {
+      "i": 371,
+      "style": "Heading 2",
+      "text": "UV-VISIBLE SPECTROSCOPY — LAST-MINUTE REVISION"
+    },
+    {
+      "i": 372,
+      "style": "normal",
+      "text": "UV Range: Near UV: 200–400 nm; Vacuum UV: 10–200 nm."
+    },
+    {
+      "i": 373,
+      "style": "normal",
+      "text": "Visible Range: 400–800 nm."
+    },
+    {
+      "i": 374,
+      "style": "normal",
+      "text": "Core Mechanism: Electronic excitation coupled with vibrational and rotational transitions."
+    },
+    {
+      "i": 375,
+      "style": "normal",
+      "text": "Energy Order: σ→σ∗>n→σ∗>π→π∗>n→π∗."
+    },
+    {
+      "i": 376,
+      "style": "normal",
+      "text": "π→π∗ Transition: Symmetry-allowed, high intensity (ϵ>10,000)."
+    },
+    {
+      "i": 377,
+      "style": "normal",
+      "text": "n→π∗ Transition: Symmetry-forbidden, low intensity (ϵ<100)."
+    },
+    {
+      "i": 378,
+      "style": "normal",
+      "text": "Chromophore: Covalently unsaturated group that absorbs light (e.g., C=C,C=O,NO2​)."
+    },
+    {
+      "i": 379,
+      "style": "normal",
+      "text": "Auxochrome: Saturated group with lone pairs that increases λmax​ and ϵ when attached to a chromophore (e.g., −OH,−NH2​)."
+    },
+    {
+      "i": 380,
+      "style": "normal",
+      "text": "Bathochromic Shift (Red Shift): Shift of λmax​ to longer wavelength."
+    },
+    {
+      "i": 381,
+      "style": "normal",
+      "text": "Hypsochromic Shift (Blue Shift): Shift of λmax​ to shorter wavelength."
+    },
+    {
+      "i": 382,
+      "style": "normal",
+      "text": "Hyperchromic Effect: Increase in absorption intensity (ϵ)."
+    },
+    {
+      "i": 383,
+      "style": "normal",
+      "text": "Hypochromic Effect: Decrease in absorption intensity (ϵ)."
+    },
+    {
+      "i": 384,
+      "style": "normal",
+      "text": "Phenol in Alkali: Undergoes bathochromic shift due to phenolate ion formation (270→287 nm)."
+    },
+    {
+      "i": 385,
+      "style": "normal",
+      "text": "Aniline in Acid: Undergoes hypsochromic shift due to anilinium ion formation (280→254 nm)."
+    },
+    {
+      "i": 386,
+      "style": "normal",
+      "text": "Beer-Lambert Equation: A=log10​(I0​/It​)=ϵ⋅b⋅c."
+    },
+    {
+      "i": 387,
+      "style": "normal",
+      "text": "Transmittance Equation: A=2−log10​(%T)."
+    },
+    {
+      "i": 388,
+      "style": "normal",
+      "text": "Specific Absorbance Formula: ϵ=(A1 cm1%​×MW)/10."
+    },
+    {
+      "i": 389,
+      "style": "normal",
+      "text": "UV Source: Deuterium Arc Lamp (D2​, 190–380 nm)."
+    },
+    {
+      "i": 390,
+      "style": "normal",
+      "text": "Visible Source: Tungsten Filament Lamp (350–2500 nm)."
+    },
+    {
+      "i": 391,
+      "style": "normal",
+      "text": "Cuvette for UV: Quartz/Fused Silica (glass absorbs below 350 nm)."
+    },
+    {
+      "i": 392,
+      "style": "normal",
+      "text": "High Sensitivity Detector: Photomultiplier Tube (PMT, internal gain 106–107)."
+    },
+    {
+      "i": 393,
+      "style": "normal",
+      "text": "Simultaneous Multi-wavelength Detector: Photodiode Array (PDA/DAD)."
+    },
+    {
+      "i": 394,
+      "style": "normal",
+      "text": "Solvent Cut-offs: Acetonitrile (190 nm), Water (191 nm), Methanol (205 nm)."
+    },
+    {
+      "i": 395,
+      "style": "normal",
+      "text": "Polarity effect on π→π∗: Red shift (excited state stabilized)."
+    },
+    {
+      "i": 396,
+      "style": "normal",
+      "text": "Polarity effect on n→π∗: Blue shift (ground state stabilized by H-bonding)."
+    },
+    {
+      "i": 397,
+      "style": "normal",
+      "text": "Difference Spectroscopy (ΔA): Eliminates excipient interference using two different chemical states (e.g., sample at pH 12 vs. reference at pH 2)."
+    },
+    {
+      "i": 398,
+      "style": "normal",
+      "text": "Derivative Spectroscopy (D1​,D2​): Mathematical differentiation of spectra; resolves overlapping peaks and eliminates background scattering."
+    },
+    {
+      "i": 399,
+      "style": "normal",
+      "text": "Second Derivative Characteristic: Sharp negative peak at original λmax​ with narrowed bandwidth."
+    }
+  ],
+  "tables": [
+    {
+      "table_index": 0,
+      "rows": [
+        [
+          "Region",
+          "Wavelength Range",
+          "Sub-classification / Features"
+        ],
+        [
+          "Vacuum (Far) UV",
+          "10–200 nm",
+          "Atmospheric gases (O2​,N2​,CO2​) absorb strongly. Requires high vacuum and fluorite optics. Little practical use in routine pharmaceutical analysis."
+        ],
+        [
+          "Near UV (Quartz UV)",
+          "200–400 nm",
+          "Routine analytical region. Quartz cuvettes are mandatory (glass absorbs below 350 nm)."
+        ],
+        [
+          "Visible",
+          "400–800 nm",
+          "Analyzed using human eye or photometric detectors. Glass or plastic cuvettes can be used."
+        ]
+      ]
+    },
+    {
+      "table_index": 1,
+      "rows": [
+        [
+          "Transition",
+          "Energy Required",
+          "Analytical Region",
+          "Typical λmax​",
+          "Allowed / Forbidden",
+          "Representative Examples"
+        ],
+        [
+          "σ→σ∗",
+          "Very High",
+          "Vacuum UV (<200 nm)",
+          "120–180 nm",
+          "Symmetry allowed",
+          "Saturated hydrocarbons: Methane (125 nm), Ethane (135 nm)"
+        ],
+        [
+          "n→σ∗",
+          "Intermediate",
+          "Vacuum to Far UV",
+          "160–260 nm",
+          "Allowed to weakly allowed",
+          "Saturated compounds with heteroatoms: Methanol (183 nm), Methyl chloride (173 nm)"
+        ],
+        [
+          "π→π∗",
+          "Moderate",
+          "Analytical UV-Vis (200–700 nm)",
+          ">190 nm",
+          "Allowed (ϵmax​>10,000)",
+          "Alkenes, Aromatics: Ethylene (165 nm), 1,3-Butadiene (217 nm), Benzene (255 nm)"
+        ],
+        [
+          "n→π∗",
+          "Low",
+          "Analytical UV-Vis (270–350 nm)",
+          ">280 nm",
+          "Symmetry forbidden (ϵmax​<100)",
+          "Carbonyl compounds, Nitro compounds: Acetone (279 nm, ϵ≈15)"
+        ]
+      ]
+    },
+    {
+      "table_index": 2,
+      "rows": [
+        [
+          "Term",
+          "Alternative Name",
+          "Definition",
+          "Chemical / Environmental Cause",
+          "Direct Pharmaceutical Example"
+        ],
+        [
+          "Bathochromic Shift",
+          "Red Shift",
+          "Shift of λmax​ to a longer wavelength (lower energy).",
+          "Extended conjugation; attachment of auxochromes; basic medium for phenols.",
+          "Phenol (λmax​=270 nm) in alkaline solution forms Phenolate ion (λmax​=287 nm)."
+        ],
+        [
+          "Hypsochromic Shift",
+          "Blue Shift",
+          "Shift of λmax​ to a shorter wavelength (higher energy).",
+          "Removal of conjugation; loss of auxochrome resonance; acidic medium for amines.",
+          "Aniline (λmax​=280 nm) in acidic medium forms Anilinium cation (λmax​=254 nm)."
+        ],
+        [
+          "Hyperchromic Effect",
+          "—",
+          "Increase in molar absorptivity (ϵmax​); intensity increases.",
+          "Structural modification introducing an auxochrome; DNA denaturation.",
+          "Introduction of auxochrome: Pyridine (ϵ=2,750) → 2-Aminopyridine (ϵ=3,500)."
+        ],
+        [
+          "Hypochromic Effect",
+          "—",
+          "Decrease in molar absorptivity (ϵmax​); intensity decreases.",
+          "Distortion of planarity by steric hindrance; hypochromism in intact double-stranded DNA.",
+          "Biphenyl substituted with bulky ortho-groups (e.g., 2,2'-dimethylbiphenyl)."
+        ]
+      ]
+    },
+    {
+      "table_index": 3,
+      "rows": [
+        [
+          "Feature",
+          "Lambert's Law",
+          "Beer's Law"
+        ],
+        [
+          "Primary Variable",
+          "Path length / thickness (b)",
+          "Solute concentration (c)"
+        ],
+        [
+          "Constant Condition",
+          "Concentration kept constant",
+          "Path length kept constant"
+        ],
+        [
+          "Physical Scope",
+          "Applicable to all absorbing media (solids, liquids, gases)",
+          "Applicable specifically to solutions and dilute gaseous mixtures"
+        ],
+        [
+          "Core Limitation",
+          "Neglects refractive index variations",
+          "Restricted to dilute solutions (<0.01 M)"
+        ]
+      ]
+    },
+    {
+      "table_index": 4,
+      "rows": [
+        [
+          "Source Type",
+          "Usable Wavelength Range",
+          "Mechanism / Principle",
+          "Notes / Practical Handling"
+        ],
+        [
+          "Deuterium Arc Lamp (D2​)",
+          "190–380 nm (UV)",
+          "Electrical discharge through low-pressure deuterium gas causes molecular dissociation, yielding continuous UV emission.",
+          "Gold standard for UV. Quartz envelope required. Hydrogen (H2​) lamps provide lower intensity."
+        ],
+        [
+          "Tungsten Filament Lamp",
+          "350–2500 nm (Vis & NIR)",
+          "Thermal blackbody emission from heated incandescent tungsten wire (2870 K).",
+          "Standard for visible region; weak emission below 350 nm."
+        ],
+        [
+          "Tungsten-Halogen (Quartz-Iodine)",
+          "320–2500 nm (Vis & NIR)",
+          "Iodine vapor reacts with evaporated tungsten to redeposit it onto the filament (halogen cycle), allowing hotter operation.",
+          "Longer operational lifetime, higher intensity, quartz envelope."
+        ],
+        [
+          "Xenon Arc Lamp",
+          "190–1000 nm (UV + Vis)",
+          "Electrical discharge through high-pressure xenon gas.",
+          "Emits high-intensity continuous radiation covering both UV and visible; heats up rapidly."
+        ]
+      ]
+    },
+    {
+      "table_index": 5,
+      "rows": [
+        [
+          "Cuvette Material",
+          "Wavelength Cut-off",
+          "Analytical Applicability"
+        ],
+        [
+          "Fused Quartz / Synthetic Silica",
+          "Transparent down to 190 nm",
+          "Mandatory for UV region (190–400 nm); can also be used in Visible."
+        ],
+        [
+          "Silicate Glass (Corex)",
+          "Absorbs radiation below 350 nm",
+          "Strictly limited to Visible region (350–800 nm)."
+        ],
+        [
+          "Polystyrene / PMMA (Plastic)",
+          "Cut-off at ∼300–340 nm",
+          "Disposable cells for routine visible assays. Incompatible with organic solvents."
+        ]
+      ]
+    },
+    {
+      "table_index": 6,
+      "rows": [
+        [
+          "Detector Type",
+          "Principle of Operation",
+          "Features & Performance"
+        ],
+        [
+          "Photovoltaic (Barrier Layer) Cell",
+          "Photon strikes a semiconductor layer (Se on iron), exciting electrons into an outer silver film, generating an electromotive force (EMF).",
+          "Rugged, inexpensive, requires no external power. Suffers from fatigue, low sensitivity; used in basic colorimeters."
+        ],
+        [
+          "Phototube (Photoemissive Cell)",
+          "Light strikes a photo-emissive cesium-coated cathode inside an evacuated tube, releasing electrons drawn toward an anode.",
+          "Good stability; requires external high-voltage supply."
+        ],
+        [
+          "Photomultiplier Tube (PMT)",
+          "Primary photoelectrons emitted from photocathode strike a cascade of secondary dynodes (9–16 dynodes). Each dynode emits multiple secondary electrons.",
+          "Massive internal amplification (106–107 electrons per incident photon). Extremely sensitive to trace radiation; standard in research spectrophotometers."
+        ],
+        [
+          "Photodiode Array (PDA / DAD)",
+          "Array of hundreds of discrete silicon photodiodes on a single silicon chip placed at the focal plane of a polychromatic spectrograph.",
+          "Simultaneous multi-wavelength detection (190–800 nm) in milliseconds. Essential for HPLC UV-DAD detection and kinetic profiling."
+        ]
+      ]
+    },
+    {
+      "table_index": 7,
+      "rows": [
+        [
+          "Parameter",
+          "Single-Beam Spectrophotometer",
+          "Double-Beam Spectrophotometer"
+        ],
+        [
+          "Optical Layout",
+          "Single optical path through one cuvette.",
+          "Light split by rotating chopper into sample and reference beams."
+        ],
+        [
+          "Blank Measurement",
+          "Must insert reference blank, zero instrument, remove blank, then insert sample manually.",
+          "Blank and sample analyzed simultaneously in parallel."
+        ],
+        [
+          "Source Fluctuation",
+          "Vulnerable to lamp drift and line voltage fluctuations over time.",
+          "Self-compensating: real-time ratioing (Isample​/Ireference​) cancels drift."
+        ],
+        [
+          "Wavelength Scanning",
+          "Impractical for full-spectrum scanning because blank baseline shifts continuously.",
+          "Ideal for automated recording of absorption spectra (λ-scans)."
+        ],
+        [
+          "Cost & Complexity",
+          "Simple, compact, low cost.",
+          "Complex optics, higher cost."
+        ]
+      ]
+    },
+    {
+      "table_index": 8,
+      "rows": [
+        [
+          "Solvent",
+          "UV Cut-off (nm)",
+          "Polarity Character",
+          "Analytical Suitability"
+        ],
+        [
+          "Acetonitrile",
+          "190 nm",
+          "Polar aprotic",
+          "Excellent for far UV and reverse-phase HPLC."
+        ],
+        [
+          "Water (Milli-Q)",
+          "191 nm",
+          "Highly polar protic",
+          "Ideal transparent solvent for water-soluble drugs."
+        ],
+        [
+          "Cyclohexane",
+          "205 nm",
+          "Non-polar",
+          "Preserves fine vibrational structure of aromatics."
+        ],
+        [
+          "n-Hexane",
+          "201 nm",
+          "Non-polar",
+          "Excellent inert solvent for lipophilic molecules."
+        ],
+        [
+          "Methanol",
+          "205 nm",
+          "Polar protic",
+          "Widely used general pharmaceutical solvent."
+        ],
+        [
+          "Ethanol (95%)",
+          "205 nm",
+          "Polar protic",
+          "Clean transmission above 210 nm."
+        ],
+        [
+          "Dichloromethane",
+          "233 nm",
+          "Moderately polar",
+          "Use strictly above 245 nm."
+        ],
+        [
+          "Chloroform",
+          "245 nm",
+          "Moderately polar",
+          "Stabilized with ethanol; avoid below 250 nm."
+        ],
+        [
+          "Benzene",
+          "280 nm",
+          "Aromatic non-polar",
+          "Absorbs strongly due to π→π∗; poor UV solvent."
+        ],
+        [
+          "Acetone",
+          "330 nm",
+          "Polar carbonyl",
+          "Strong n→π∗ transition; unusable below 340 nm."
+        ]
+      ]
+    },
+    {
+      "table_index": 9,
+      "rows": [
+        [
+          "Transition Type",
+          "Solvent Shift with Increasing Polarity",
+          "Direction of ΔE",
+          "Direction of λmax​"
+        ],
+        [
+          "π→π∗",
+          "Bathochromic (Red Shift)",
+          "Decreases (↓)",
+          "Increases (↑)"
+        ],
+        [
+          "n→π∗",
+          "Hypsochromic (Blue Shift)",
+          "Increases (↑)",
+          "Decreases (↓)"
+        ],
+        [
+          "n→σ∗",
+          "Hypsochromic (Blue Shift)",
+          "Increases (↑)",
+          "Decreases (↓)"
+        ]
+      ]
+    },
+    {
+      "table_index": 10,
+      "rows": [
+        [
+          "Derivative Order",
+          "Mathematical Expression",
+          "Key Spectral Feature at λmax​",
+          "Signal Property & Utility"
+        ],
+        [
+          "Zero-Order (D0​)",
+          "A=ϵ⋅b⋅c",
+          "Absorbance Maximum (Amax​).",
+          "Standard absorption curve; subject to broad interference and turbidity."
+        ],
+        [
+          "First Derivative (D1​)",
+          "dλdA​",
+          "Zero-crossing point (dA/dλ=0). Peak converted to biphasic wave.",
+          "Inflection points of D0​ appear as maxima/minima. Useful for locating precise shoulder positions."
+        ],
+        [
+          "Second Derivative (D2​)",
+          "dλ2d2A​",
+          "Sharp negative peak at the original λmax​.",
+          "Inverts the peak. Significantly narrows bandwidth, separating closely overlapping adjacent peaks."
+        ],
+        [
+          "Third Derivative (D3​)",
+          "dλ3d3A​",
+          "Zero-crossing point.",
+          "Further resolves complex multiplet envelopes."
+        ],
+        [
+          "Fourth Derivative (D4​)",
+          "dλ4d4A​",
+          "Sharp positive peak at λmax​.",
+          "Highest resolving power; requires extremely low instrumental noise."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,96 +1,210 @@
 {
   "id": "instrumentation",
-  "title": "Instrumentation of UV-Visible Spectrophotometer",
+  "title": "8. Instrumentation",
+  "order": 8,
   "blocks": [
     {
-      "type": "paragraph",
-      "content": "A UV-Visible spectrophotometer generally contains:"
+      "type": "subheading",
+      "content": "General Exam Block Diagram"
     },
     {
-      "type": "numbered-list",
-      "items": [
-        "Radiation source",
-        "Wavelength selector / monochromator",
-        "Sample compartment",
-        "Detector",
-        "Signal processing system",
-        "Display/readout"
+      "type": "process-flow",
+      "id": "instrumentation-block"
+    },
+    {
+      "type": "subheading",
+      "content": "1. Radiation Sources"
+    },
+    {
+      "type": "paragraph",
+      "content": "Must emit a stable, continuous, high-intensity spectrum across the desired analytical wavelength range."
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Source Type",
+        "Usable Wavelength Range",
+        "Mechanism / Principle",
+        "Notes / Practical Handling"
+      ],
+      "rows": [
+        [
+          "Deuterium Arc Lamp (D₂)",
+          "190–380 nm (UV)",
+          "Electrical discharge through low-pressure deuterium gas causes molecular dissociation, yielding continuous UV emission.",
+          "Gold standard for UV. Quartz envelope required. Hydrogen (H₂) lamps provide lower intensity."
+        ],
+        [
+          "Tungsten Filament Lamp",
+          "350–2500 nm (Vis & NIR)",
+          "Thermal blackbody emission from heated incandescent tungsten wire (2870 K).",
+          "Standard for visible region; weak emission below 350 nm."
+        ],
+        [
+          "Tungsten-Halogen (Quartz-Iodine)",
+          "320–2500 nm (Vis & NIR)",
+          "Iodine vapor reacts with evaporated tungsten to redeposit it onto the filament (halogen cycle), allowing hotter operation.",
+          "Longer operational lifetime, higher intensity, quartz envelope."
+        ],
+        [
+          "Xenon Arc Lamp",
+          "190–1000 nm (UV + Vis)",
+          "Electrical discharge through high-pressure xenon gas.",
+          "Emits high-intensity continuous radiation covering both UV and visible; heats up rapidly."
+        ]
       ]
     },
     {
-      "type": "process-flow",
-      "id": "uv-visible-process"
-    },
-    {
       "type": "subheading",
-      "content": "5.1 Radiation sources"
+      "content": "2. Monochromators (Wavelength Selectors)"
     },
     {
       "type": "paragraph",
-      "content": "The source must provide suitable radiation over the required wavelength range and should have adequate intensity and stability."
+      "content": "Isolates a narrow band of wavelengths (spectral bandpass) from the polychromatic source spectrum."
     },
     {
-      "type": "key-points",
+      "type": "paragraph",
+      "content": "Components of a Monochromator:"
+    },
+    {
+      "type": "bullet-list",
       "items": [
-        "UV region: Deuterium discharge lamp",
-        "Visible region: Tungsten-halogen lamp"
+        "Entrance Slit: Produces a narrow, parallel beam of polychromatic light.",
+        "Collimating Mirror/Lens: Renders converging rays parallel.",
+        "Dispersing Element: Separates light into individual constituent wavelengths.",
+        "Focusing Element: Focuses dispersed wavelengths onto the focal plane.",
+        "Exit Slit: Isolates the chosen nominal analytical wavelength band."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Dispersing Elements:"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Prisms (Refraction): Differential Snell's law refraction — shorter wavelengths refract more strongly. Materials: Quartz/Fused Silica (UV: 190–400 nm); Glass (Visible: 350–800 nm). Drawback: Non-linear dispersion.",
+        "Diffraction Gratings: Constructive interference from closely spaced parallel reflective grooves (600–2400 grooves/mm). Advantages: Completely linear dispersion, superior resolving power, operates uniformly across both UV and visible regions. Predominantly used in modern instruments."
+      ]
+    },
+    {
+      "type": "formula",
+      "latex": "n\\lambda = d(\\sin\\theta \\pm \\sin\\phi)",
+      "description": "Grating equation: n = diffraction order, λ = wavelength, d = groove spacing, θ/ϕ = angles"
+    },
+    {
+      "type": "subheading",
+      "content": "3. Sample Cells (Cuvettes)"
+    },
+    {
+      "type": "paragraph",
+      "content": "Contains the analytical solution. Path length is standardized to 1.0 cm (standard square cell)."
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Cuvette Material",
+        "Wavelength Cut-off",
+        "Analytical Applicability"
+      ],
+      "rows": [
+        [
+          "Fused Quartz / Synthetic Silica",
+          "Transparent down to 190 nm",
+          "Mandatory for UV region (190–400 nm); can also be used in Visible."
+        ],
+        [
+          "Silicate Glass (Corex)",
+          "Absorbs radiation below 350 nm",
+          "Strictly limited to Visible region (350–800 nm)."
+        ],
+        [
+          "Polystyrene / PMMA (Plastic)",
+          "Cut-off at ~300–340 nm",
+          "Disposable cells for routine visible assays. Incompatible with organic solvents."
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "content": "Handling Rule: Never touch the optical faces of the cuvette; hold by frosted sides only."
+    },
+    {
+      "type": "subheading",
+      "content": "4. Detectors (Photometric Transducers)"
+    },
+    {
+      "type": "paragraph",
+      "content": "Converts absorbed radiant photon energy into an electrical signal (current/voltage) proportional to radiant power."
+    },
+    {
+      "type": "data-table",
+      "headers": [
+        "Detector Type",
+        "Principle of Operation",
+        "Features & Performance"
+      ],
+      "rows": [
+        [
+          "Photovoltaic (Barrier Layer) Cell",
+          "Photon strikes a semiconductor layer (Se on iron), exciting electrons into an outer silver film, generating an EMF.",
+          "Rugged, inexpensive, requires no external power. Suffers from fatigue, low sensitivity; used in basic colorimeters."
+        ],
+        [
+          "Phototube (Photoemissive Cell)",
+          "Light strikes a photo-emissive cesium-coated cathode inside an evacuated tube, releasing electrons drawn toward an anode.",
+          "Good stability; requires external high-voltage supply."
+        ],
+        [
+          "Photomultiplier Tube (PMT)",
+          "Primary photoelectrons emitted from photocathode strike a cascade of secondary dynodes (9–16 dynodes). Each dynode emits multiple secondary electrons.",
+          "Massive internal amplification (10⁶–10⁷ electrons per incident photon). Extremely sensitive; standard in research spectrophotometers."
+        ],
+        [
+          "Photodiode Array (PDA / DAD)",
+          "Array of hundreds of discrete silicon photodiodes on a single silicon chip placed at the focal plane of a polychromatic spectrograph.",
+          "Simultaneous multi-wavelength detection (190–800 nm) in milliseconds. Essential for HPLC UV-DAD detection and kinetic profiling."
+        ]
       ]
     },
     {
       "type": "subheading",
-      "content": "5.4 Monochromator"
+      "content": "Single-Beam vs. Double-Beam Spectrophotometers"
     },
     {
-      "type": "paragraph",
-      "content": "The monochromator selects a narrow wavelength band from the radiation provided by the source. Important components can include entrance slit, collimating optics, dispersing element, and exit slit. Modern UV-Visible instruments commonly use diffraction gratings."
-    },
-    {
-      "type": "subheading",
-      "content": "5.5 Sample cell / cuvette"
-    },
-    {
-      "type": "paragraph",
-      "content": "The sample is placed in a transparent cell. For measurements in the ultraviolet region, the cell material must transmit UV radiation adequately. Quartz or fused-silica cells are commonly used for UV measurements. Glass and many plastics absorb strongly in portions of the UV region."
-    },
-    {
-      "type": "subheading",
-      "content": "5.6 Detector"
-    },
-    {
-      "type": "paragraph",
-      "content": "The detector converts incident optical radiation into an electrical signal. Common detector types include photomultiplier tubes, photodiodes, and diode-array detectors."
-    },
-    {
-      "type": "subheading",
-      "content": "5.8 Single-beam spectrophotometer"
-    },
-    {
-      "type": "paragraph",
-      "content": "In a single-beam instrument, the radiation follows one optical path through the instrument. The reference/blank and sample measurements are generally made sequentially."
-    },
-    {
-      "type": "process-flow",
-      "id": "single-beam"
-    },
-    {
-      "type": "subheading",
-      "content": "5.9 Double-beam spectrophotometer"
-    },
-    {
-      "type": "paragraph",
-      "content": "A double-beam instrument divides or alternates the radiation so that sample and reference measurements can be compared through the instrument's optical system."
-    },
-    {
-      "type": "process-flow",
-      "id": "double-beam"
-    },
-    {
-      "type": "subheading",
-      "content": "5.10 Diode-array instruments"
-    },
-    {
-      "type": "paragraph",
-      "content": "A diode-array detector can measure many wavelengths simultaneously. This allows rapid acquisition of an entire spectrum and is particularly useful when fast spectral acquisition is required."
+      "type": "data-table",
+      "headers": [
+        "Parameter",
+        "Single-Beam Spectrophotometer",
+        "Double-Beam Spectrophotometer"
+      ],
+      "rows": [
+        [
+          "Optical Layout",
+          "Single optical path through one cuvette.",
+          "Light split by rotating chopper into sample and reference beams."
+        ],
+        [
+          "Blank Measurement",
+          "Must insert reference blank, zero instrument, remove blank, then insert sample manually.",
+          "Blank and sample analyzed simultaneously in parallel."
+        ],
+        [
+          "Source Fluctuation",
+          "Vulnerable to lamp drift and line voltage fluctuations over time.",
+          "Self-compensating: real-time ratioing (Isample/Ireference) cancels drift."
+        ],
+        [
+          "Wavelength Scanning",
+          "Impractical for full-spectrum scanning because blank baseline shifts continuously.",
+          "Ideal for automated recording of absorption spectra (λ-scans)."
+        ],
+        [
+          "Cost & Complexity",
+          "Simple, compact, low cost.",
+          "Complex optics, higher cost."
+        ]
+      ]
     }
   ]
 }
