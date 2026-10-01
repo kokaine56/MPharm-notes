@@ -56,3 +56,11 @@
 .callout-note {
   @apply bg-yellow-50 dark:bg-yellow-900/10 border-yellow-500 text-yellow-900 dark:text-yellow-200;
 }
+
+/* KaTeX Formula Card Style */
+.katex-display {
+  @apply bg-indigo-50/50 dark:bg-indigo-900/10 border-l-4 border-indigo-500 rounded-r-xl py-6 px-4 my-8 overflow-x-auto shadow-sm;
+}
+.katex-display > .katex {
+  @apply text-lg md:text-xl text-indigo-900 dark:text-indigo-200;
+}

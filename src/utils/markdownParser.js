@@ -1,4 +1,5 @@
 // src/utils/markdownParser.js
+
 export async function fetchAndParseNotes() {
   try {
     const response = await fetch('/notes.md');
@@ -6,11 +7,85 @@ export async function fetchAndParseNotes() {
       throw new Error('Failed to fetch notes.md');
     }
     const text = await response.text();
-    return parseMarkdownStructure(text);
+    return parseMarkdownStructure(normalizeMarkdown(text));
   } catch (error) {
     console.error('Error fetching notes:', error);
     return null;
   }
+}
+
+export function normalizeMarkdown(text) {
+  let normalized = text;
+
+  // 1. Convert Math Blocks: [\n ... \n] to $$\n ... \n$$
+  normalized = normalized.replace(/\[\n([\s\S]*?)\n\]/g, (match, mathContent) => {
+    return `$$\n${mathContent.trim()}\n$$`;
+  });
+
+  // 2. Fix inline electronic transitions: \sigma \rightarrow \sigma^* to σ → σ*
+  // The user requested that the asterisk should be attached.
+  normalized = normalized.replace(/\\sigma\s*\\rightarrow\s*\\sigma\^*/g, 'σ → σ*');
+  normalized = normalized.replace(/n\s*\\rightarrow\s*\\sigma\^*/g, 'n → σ*');
+  normalized = normalized.replace(/\\pi\s*\\rightarrow\s*\\pi\^*/g, 'π → π*');
+  normalized = normalized.replace(/n\s*\\rightarrow\s*\\pi\^*/g, 'n → π*');
+
+  // Also catch Unicode versions that might be broken
+  normalized = normalized.replace(/σ\s*→\s*σ\s*\*/g, 'σ → σ*');
+  normalized = normalized.replace(/n\s*→\s*σ\s*\*/g, 'n → σ*');
+  normalized = normalized.replace(/π\s*→\s*π\s*\*/g, 'π → π*');
+  normalized = normalized.replace(/n\s*→\s*π\s*\*/g, 'n → π*');
+
+  // 3. Normal text symbols (outside of $$ blocks)
+  // We'll temporarily mask $$ blocks to avoid changing them
+  const mathBlocks = [];
+  normalized = normalized.replace(/\$\$(.*?)\$\$/gs, (match) => {
+    mathBlocks.push(match);
+    return `__MATH_BLOCK_${mathBlocks.length - 1}__`;
+  });
+
+  // Safe unicode replacements outside math blocks
+  const unicodeMap = {
+    '\\\\lambda_?\\{?max\\}?': 'λmax',
+    '\\\\lambda': 'λ',
+    '\\\\Delta E': 'ΔE',
+    '\\\\Delta': 'Δ',
+    '\\\\varepsilon': 'ε',
+    '\\\\nu': 'ν',
+    '\\\\mu': 'μ',
+    '\\\\pi': 'π',
+    '\\\\sigma\\^\\*': 'σ*',
+    '\\\\sigma': 'σ',
+    '\\\\pi\\^\\*': 'π*',
+    '\\\\propto': '∝',
+    '\\\\rightarrow': '→',
+    '\\\\bar\\{\\\\nu\\}': 'ν̄'
+  };
+
+  for (const [key, value] of Object.entries(unicodeMap)) {
+    normalized = normalized.replace(new RegExp(key, 'g'), value);
+  }
+
+  // Restore math blocks
+  normalized = normalized.replace(/__MATH_BLOCK_(\d+)__/g, (match, index) => {
+    return mathBlocks[parseInt(index, 10)];
+  });
+
+  // 4. Diagram Replacements
+  // Linear Flow Diagrams (A \n ↓ \n B \n ↓ \n C)
+  normalized = normalized.replace(/(?:^([^\n]+)\n\s*↓\s*\n)+([^\n]+)$/gm, (match) => {
+    const steps = match.split(/\n\s*↓\s*\n/).map(s => s.trim());
+    return '```flow\n' + steps.join('\n') + '\n```';
+  });
+
+  // Double beam UV spectrophotometer specific diagram replacement
+  const doubleBeamRegex = /Double-beam UV spectrophotometer\s*\n\s*→ Reference cell →\s*\nSource → Monochromator →\s*→ Detector → Display/g;
+  normalized = normalized.replace(doubleBeamRegex, '```double-beam\n```');
+  
+  // Michelson Interferometer specific diagram replacement (if it exists as ascii)
+  const michelsonRegex = /Fixed Mirror\s*\n\s*↑\s*\n\s*│\s*\nIR Source → Beam Splitter\s*\n\s*│\s*\n\s*↓\s*\n\s*Moving Mirror/g;
+  normalized = normalized.replace(michelsonRegex, '```michelson\n```');
+
+  return normalized;
 }
 
 export function parseMarkdownStructure(markdownText) {
@@ -24,7 +99,6 @@ export function parseMarkdownStructure(markdownText) {
   let currentTopic = null;
   let currentTopicContent = [];
 
-  // Helper to save the current topic
   const saveCurrentTopic = () => {
     if (currentTopic && currentUnit) {
       currentTopic.content = currentTopicContent.join('\n').trim();
@@ -33,7 +107,6 @@ export function parseMarkdownStructure(markdownText) {
   };
 
   const unitRegex = /^#?\s*UNIT\s+([IVXLCDM]+)(?:\s*[—\-\:]\s*(.*))?$/i;
-  // Topic matches "## Topic Name" OR "1. ALL CAPS TOPIC"
   const topicRegex = /^(?:##\s+(.+)|(\d+)\.\s+([A-Z0-9\s\-]+))$/;
   
   for (let i = 0; i < lines.length; i++) {
@@ -61,14 +134,13 @@ export function parseMarkdownStructure(markdownText) {
     if (currentUnit) {
       const topicMatch = line.match(topicRegex);
       if (topicMatch) {
-        // Exclude lines that are actually subsections, like "1.1 SOMETHING" if we didn't use ^\d+\. but we did
         saveCurrentTopic();
         
         let topicTitle = '';
         if (topicMatch[1]) {
-          topicTitle = topicMatch[1].trim(); // From "## Title"
+          topicTitle = topicMatch[1].trim();
         } else {
-          topicTitle = topicMatch[3].trim(); // From "1. TITLE"
+          topicTitle = topicMatch[3].trim();
         }
         
         const safeId = topicTitle.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -80,7 +152,6 @@ export function parseMarkdownStructure(markdownText) {
         };
         currentTopicContent = [];
         
-        // Include the topic heading itself in the content so it renders
         currentTopicContent.push(`## ${topicTitle}`);
         continue;
       }
@@ -93,7 +164,7 @@ export function parseMarkdownStructure(markdownText) {
   
   saveCurrentTopic();
 
-  // Extract sections (H3/H4 or "1.1 TITLE") for the Table of Contents
+  // Extract sections
   units.forEach(unit => {
     unit.topics.forEach(topic => {
       topic.sections = extractSections(topic.content);
@@ -112,7 +183,7 @@ function extractSections(content) {
   const sections = [];
   const sectionRegex = /^(?:###\s+(.+)|(\d+\.\d+)\s+([A-Z0-9\s\-]+))$/i;
   
-  lines.forEach((line, index) => {
+  lines.forEach((line) => {
     const match = line.match(sectionRegex);
     if (match) {
       const title = match[1] || match[3];
