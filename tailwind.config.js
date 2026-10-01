@@ -11,6 +11,8 @@ export default {
         background: '#07080C',
         surface: '#0f111a',
         primary: '#4f46e5',
+        'primary-hover': '#4338ca',
+        'primary-foreground': '#ffffff',
         'surface-light': '#ffffff',
         'background-light': '#f8fafc',
       },

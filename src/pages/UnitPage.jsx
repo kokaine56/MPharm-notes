@@ -38,7 +38,7 @@ export default function UnitPage({ data }) {
         <div className="mb-12">
           <Link
             to={`/unit/${unit.id}/topic/${firstTopic.id}`}
-            className="inline-flex items-center justify-center bg-primary hover:bg-primary-hover text-primary-foreground px-6 py-3 rounded-lg font-bold text-[15px] transition-colors shadow-sm"
+            className="inline-flex items-center justify-center bg-primary hover:bg-primary/90 text-white hover:text-white focus:text-white active:text-white px-6 py-3 rounded-lg font-bold text-[15px] transition-colors shadow-sm"
           >
             START STUDYING &nbsp;→
           </Link>

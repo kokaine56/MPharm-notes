@@ -2,6 +2,26 @@ import React, { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import MarkdownRenderer from '../components/MarkdownRenderer';
 
+const SECTION_SLUG_MAP = {
+  'introduction': 'introduction',
+  'theory': 'theory',
+  'electronic-transitions': 'electronic-transitions',
+  'chromophores-shifts': 'chromophores-auxochromes-spectral-shifts',
+  'laws-of-absorption': 'laws-of-light-absorption',
+  'beer-lambert-law': 'beer-lambert-law',
+  'deviations': 'deviations-from-beer-lambert-law',
+  'instrumentation': 'instrumentation',
+  'choice-of-solvents': 'choice-of-solvents',
+  'solvent-effects': 'solvent-effects',
+  'applications': 'pharmaceutical-applications',
+  'difference-spectroscopy': 'difference-spectroscopy',
+  'derivative-spectroscopy': 'derivative-spectroscopy',
+  'formulas': 'important-formulas-constants',
+  'exam-answers': 'ready-to-write-exam-answers',
+  'exam-questions': 'important-exam-questions',
+  'revision': 'last-minute-revision',
+};
+
 export default function TopicPage({ data }) {
   const { unitId, topicId } = useParams();
   const [isCompleted, setIsCompleted] = useState(false);
@@ -18,26 +38,46 @@ export default function TopicPage({ data }) {
   useEffect(() => {
     if (topic) {
       setIsCompleted(!!localStorage.getItem(`progress_${topic.id}`));
-      window.scrollTo(0, 0);
     }
   }, [topicId, topic]);
 
+  // Active section tracking via IntersectionObserver
+  // IMPORTANT: Only updates active highlight styling, does NOT scroll the Contents panel
   useEffect(() => {
-    if (!topic || !topic.sections) return;
+    if (!topic || !topic.sections || topic.sections.length === 0) return;
     
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          setActiveSectionId(entry.target.id);
+    // Set initial active state from hash or first section
+    if (window.location.hash) {
+      const hashId = window.location.hash.replace('#', '');
+      setActiveSectionId(hashId);
+    } else if (topic.sections.length > 0) {
+      const firstSlug = SECTION_SLUG_MAP[topic.sections[0].id] || topic.sections[0].id;
+      setActiveSectionId(firstSlug);
+    }
+
+    const elements = topic.sections
+      .map(s => {
+        const slugId = SECTION_SLUG_MAP[s.id] || s.id;
+        return document.getElementById(slugId) || document.getElementById(s.id);
+      })
+      .filter(Boolean);
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visibleEntries = entries.filter(e => e.isIntersecting);
+        if (visibleEntries.length > 0) {
+          visibleEntries.sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+          setActiveSectionId(visibleEntries[0].target.id);
         }
-      });
-    }, { rootMargin: '-10% 0px -80% 0px' });
-    
-    topic.sections.forEach(section => {
-      const el = document.getElementById(section.id);
-      if (el) observer.observe(el);
-    });
-    
+      },
+      {
+        rootMargin: '-76px 0px -65% 0px',
+        threshold: [0, 0.2]
+      }
+    );
+
+    elements.forEach(el => observer.observe(el));
+
     return () => observer.disconnect();
   }, [topic]);
 
@@ -80,174 +120,230 @@ export default function TopicPage({ data }) {
     }
   }
 
-  const scrollToSection = (id) => {
-    const el = document.getElementById(id);
-    if (el) {
-      const y = el.getBoundingClientRect().top + window.scrollY - 80;
-      window.scrollTo({ top: y, behavior: 'smooth' });
+  const getNumberedTitle = (title, idx) => {
+    if (/^\d+\./.test(title.trim())) {
+      return title;
     }
-    setActiveSectionId(id);
-    setMobileTocOpen(false);
+    return `${idx + 1}. ${title}`;
   };
 
   return (
-    <div className="flex flex-col xl:flex-row max-w-[1200px] mx-auto animate-in fade-in duration-300 relative">
+    <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-8">
       
-      {/* Main Reading Column */}
-      <div className="flex-1 px-4 md:px-8 py-8 md:py-12 min-w-0 max-w-[850px] mx-auto w-full pb-32">
+      {/* 2-Column Responsive Layout: Main Content (Left) & Contents TOC (Right) */}
+      <div className="notes-layout grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-8 items-start">
         
-        {/* Navigation Breadcrumb */}
-        <div className="mb-4">
-          <Link to={`/unit/${unit.id}`} className="text-sm font-semibold text-slate-400 hover:text-primary transition-colors">
-            ← Back to Unit {unit.number} Overview
-          </Link>
-        </div>
-
-        {/* Subtle Header */}
-        <div className="mb-8 pb-4 border-b border-slate-200 dark:border-slate-800/60 flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div>
-            <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-slate-100 mb-2">
-              {topic.title}
-            </h1>
-            {topic.shortDescription && (
-              <p className="text-slate-500 text-[15px]">{topic.shortDescription}</p>
-            )}
-          </div>
+        {/* Main Reading Column */}
+        <div className="min-w-0 w-full pb-32">
           
-          <button 
-            onClick={toggleComplete}
-            className={`text-xs font-bold tracking-wider uppercase px-3 py-1.5 rounded-full transition-colors border whitespace-nowrap ${
-              isCompleted 
-                ? 'bg-emerald-50 border-emerald-200 text-emerald-700 dark:bg-emerald-900/20 dark:border-emerald-800/50 dark:text-emerald-400' 
-                : 'bg-transparent border-slate-200 text-slate-500 dark:border-slate-700 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800'
-            }`}
-          >
-            {isCompleted ? '✓ Completed' : 'Mark Complete'}
-          </button>
-        </div>
-
-        {/* Mobile Expandable TOC */}
-        {topic.sections && topic.sections.length > 0 && (
-          <div className="xl:hidden mb-10">
-            <button 
-              onClick={() => setMobileTocOpen(!mobileTocOpen)}
-              className="w-full flex items-center justify-between p-4 bg-slate-50 dark:bg-[#0a0c10] border border-slate-200 dark:border-slate-800 rounded-lg text-left"
+          {/* Navigation Breadcrumb */}
+          <div className="mb-4">
+            <Link 
+              to={`/unit/${unit.id}`} 
+              className="inline-flex items-center text-sm font-semibold text-slate-400 hover:text-primary transition-colors"
             >
-              <span className="font-bold text-sm text-slate-700 dark:text-slate-300 uppercase tracking-wide">Contents</span>
-              <span className={`text-slate-400 transition-transform duration-200 ${mobileTocOpen ? 'rotate-180' : ''}`}>▼</span>
-            </button>
-            
-            {mobileTocOpen && (
-              <div className="mt-2 p-2 border border-slate-200 dark:border-slate-800 rounded-lg bg-white dark:bg-background">
-                <nav className="flex flex-col">
-                  {topic.sections.map((section, idx) => {
-                    const num = String(idx + 1).padStart(2, '0');
-                    return (
-                      <button
-                        key={section.id}
-                        onClick={() => scrollToSection(section.id)}
-                        className={`flex items-start text-left p-3 rounded-md transition-colors ${
-                          activeSectionId === section.id
-                            ? 'bg-primary/5 text-primary font-semibold'
-                            : 'text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-900/50'
-                        }`}
-                      >
-                        <span className="text-slate-400 font-mono text-[11px] mt-0.5 mr-3">{num}</span>
-                        <span className="text-[14px] leading-snug">{section.title}</span>
-                      </button>
-                    );
-                  })}
-                </nav>
-              </div>
-            )}
+              ← Back to Unit {unit.number} Overview
+            </Link>
           </div>
-        )}
 
-        {/* Structured Content Rendering */}
-        <div className="study-content space-y-16">
-          {topic.sections ? topic.sections.map((section) => (
-            <div key={section.id} id={section.id} className="scroll-mt-24">
-              <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-6 pb-2 border-b border-slate-100 dark:border-slate-800/60">
-                {section.title}
-              </h2>
-              {section.blocks ? (
-                <MarkdownRenderer blocks={section.blocks} />
-              ) : (
-                <div className="p-4 bg-red-50 text-red-600 border border-red-200 rounded-md text-sm">
-                  ⚠️ <strong>Missing Content:</strong> Section data for "{section.title}" is missing or empty.
+          {/* Header */}
+          <div className="mb-8 pb-4 border-b border-slate-200 dark:border-slate-800/60 flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-slate-100 mb-2 tracking-tight">
+                {topic.title}
+              </h1>
+              {topic.shortDescription && (
+                <p className="text-slate-500 dark:text-slate-400 text-[15px] leading-relaxed max-w-3xl">
+                  {topic.shortDescription}
+                </p>
+              )}
+            </div>
+            
+            <button 
+              onClick={toggleComplete}
+              className={`text-xs font-bold tracking-wider uppercase px-3.5 py-1.5 rounded-full transition-all border whitespace-nowrap self-start md:self-auto ${
+                isCompleted 
+                  ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-600 dark:text-emerald-400 shadow-sm' 
+                  : 'bg-transparent border-slate-200 text-slate-500 dark:border-white/10 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-white/5'
+              }`}
+            >
+              {isCompleted ? '✓ Completed' : 'Mark Complete'}
+            </button>
+          </div>
+
+          {/* Mobile Expandable Contents (Visible on Mobile & Tablet < lg) */}
+          {topic.sections && topic.sections.length > 0 && (
+            <div className="lg:hidden mb-8">
+              <button 
+                onClick={() => setMobileTocOpen(!mobileTocOpen)}
+                className="w-full flex items-center justify-between p-3.5 bg-slate-50/80 dark:bg-[#0c0d14] border border-slate-200 dark:border-white/10 rounded-xl text-left shadow-sm backdrop-blur-md transition-all active:scale-[0.99]"
+                aria-expanded={mobileTocOpen}
+                aria-label="Toggle Table of Contents"
+              >
+                <div className="flex items-center gap-2.5">
+                  <span className="font-bold text-xs text-slate-700 dark:text-slate-200 uppercase tracking-widest">
+                    Contents
+                  </span>
+                  <span className="text-[11px] font-mono px-2 py-0.5 rounded-full bg-slate-200/60 dark:bg-white/10 text-slate-600 dark:text-slate-400">
+                    {topic.sections.length}
+                  </span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="text-xs text-slate-400 font-medium">
+                    {mobileTocOpen ? 'Hide' : 'Jump to section'}
+                  </span>
+                  <span className={`text-slate-400 text-xs transition-transform duration-200 ${mobileTocOpen ? 'rotate-180' : ''}`}>
+                    ▼
+                  </span>
+                </div>
+              </button>
+              
+              {mobileTocOpen && (
+                <div className="mt-2 p-2 border border-slate-200 dark:border-white/10 rounded-xl bg-white dark:bg-[#0c0d14] shadow-lg max-h-[60vh] overflow-y-auto custom-scrollbar">
+                  <nav className="flex flex-col space-y-0.5">
+                    {topic.sections.map((section, idx) => {
+                      const slugId = SECTION_SLUG_MAP[section.id] || section.id;
+                      const displayTitle = getNumberedTitle(section.title, idx);
+                      const isActive = activeSectionId === slugId || activeSectionId === section.id;
+                      
+                      return (
+                        <a
+                          key={section.id}
+                          href={`#${slugId}`}
+                          onClick={() => {
+                            setActiveSectionId(slugId);
+                            setMobileTocOpen(false);
+                          }}
+                          className={`flex items-start text-left p-2.5 rounded-lg transition-colors text-[14px] leading-snug ${
+                            isActive
+                              ? 'bg-primary/10 text-primary dark:text-indigo-400 font-semibold'
+                              : 'text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-white/5'
+                          }`}
+                        >
+                          <span>{displayTitle}</span>
+                        </a>
+                      );
+                    })}
+                  </nav>
                 </div>
               )}
             </div>
-          )) : (
-            <div className="p-4 bg-amber-50 text-amber-700 border border-amber-200 rounded-md">
-              No sections found for this topic.
-            </div>
           )}
-        </div>
 
-        {/* Minimal Previous / Next Navigation */}
-        <div className="mt-16 pt-6 pb-8 border-t border-slate-200 dark:border-slate-800/60 flex flex-col sm:flex-row gap-3 sm:gap-6">
-          {prevLink ? (
-            <Link 
-              to={`/unit/${prevLink.unit.id}/topic/${prevLink.topic.id}`}
-              className="flex-1 flex flex-col items-start p-4 sm:p-5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 dark:hover:bg-[#0a0c10] dark:hover:border-slate-800 transition-all duration-200 group text-left"
-              aria-label={`Previous topic: ${prevLink.topic.title}`}
-            >
-              <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-1.5 group-hover:-translate-x-1 transition-transform duration-300">
-                <span aria-hidden="true" className="mr-1.5">←</span> Previous topic
+          {/* Structured Content Rendering */}
+          <div className="study-content space-y-16">
+            {topic.sections ? topic.sections.map((section) => {
+              const slugId = SECTION_SLUG_MAP[section.id] || section.id;
+              
+              return (
+                <section key={section.id} id={slugId} className="notes-section scroll-mt-24">
+                  {/* Anchor alias if slugId differs from original section.id */}
+                  {slugId !== section.id && <span id={section.id} className="scroll-mt-24 -mt-24 block pointer-events-none" />}
+                  
+                  <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-6 pb-2 border-b border-slate-100 dark:border-white/5">
+                    {section.title}
+                  </h2>
+                  
+                  {section.blocks ? (
+                    <MarkdownRenderer blocks={section.blocks} />
+                  ) : (
+                    <div className="p-4 bg-red-50 dark:bg-red-950/20 text-red-600 dark:text-red-400 border border-red-200 dark:border-red-900/40 rounded-md text-sm">
+                      ⚠️ <strong>Missing Content:</strong> Section data for "{section.title}" is missing or empty.
+                    </div>
+                  )}
+                </section>
+              );
+            }) : (
+              <div className="p-4 bg-amber-50 dark:bg-amber-950/20 text-amber-700 dark:text-amber-400 border border-amber-200 dark:border-amber-900/40 rounded-md">
+                No sections found for this topic.
               </div>
-              <div className="text-[15px] sm:text-[16px] font-semibold text-slate-700 dark:text-slate-300 group-hover:text-primary transition-colors leading-snug">
-                {prevLink.topic.title}
-              </div>
-            </Link>
-          ) : (
-            <div className="flex-1"></div>
-          )}
-          
-          {nextLink ? (
-            <Link 
-              to={`/unit/${nextLink.unit.id}/topic/${nextLink.topic.id}`}
-              className="flex-1 flex flex-col items-start sm:items-end p-4 sm:p-5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 dark:hover:bg-[#0a0c10] dark:hover:border-slate-800 transition-all duration-200 group text-left sm:text-right"
-              aria-label={`Next topic: ${nextLink.topic.title}`}
-            >
-              <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-1.5 group-hover:translate-x-1 transition-transform duration-300">
-                Next topic <span aria-hidden="true" className="ml-1.5">→</span>
-              </div>
-              <div className="text-[15px] sm:text-[16px] font-semibold text-slate-700 dark:text-slate-300 group-hover:text-primary transition-colors leading-snug">
-                {nextLink.topic.title}
-              </div>
-            </Link>
-          ) : (
-            <div className="flex-1"></div>
-          )}
-        </div>
-      </div>
+            )}
+          </div>
 
-      {/* Right Sidebar - Desktop Table of Contents */}
-      {topic.sections && topic.sections.length > 0 && (
-        <div className="hidden xl:block w-64 flex-shrink-0 relative">
-          <div className="sticky top-20 pt-12 pl-4 pr-4 h-[calc(100vh-6rem)] overflow-y-auto">
-            <h4 className="text-[11px] font-bold uppercase tracking-widest text-slate-400 mb-4">
-              Contents
-            </h4>
-            <nav className="space-y-2.5">
-              {topic.sections.map((section) => (
-                <button
-                  key={section.id}
-                  onClick={() => scrollToSection(section.id)}
-                  className={`block w-full text-left text-[13px] leading-snug transition-colors pl-3 border-l ${
-                    activeSectionId === section.id
-                      ? 'border-slate-800 text-slate-900 font-semibold dark:border-slate-200 dark:text-white'
-                      : 'border-slate-200 text-slate-500 hover:text-slate-800 dark:border-slate-800 dark:hover:text-slate-300'
-                  }`}
-                >
-                  {section.title}
-                </button>
-              ))}
-            </nav>
+          {/* Previous / Next Navigation */}
+          <div className="mt-16 pt-6 pb-8 border-t border-slate-200 dark:border-slate-800/60 flex flex-col sm:flex-row gap-3 sm:gap-6">
+            {prevLink ? (
+              <Link 
+                to={`/unit/${prevLink.unit.id}/topic/${prevLink.topic.id}`}
+                className="flex-1 flex flex-col items-start p-4 sm:p-5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 dark:hover:bg-[#0a0c10] dark:hover:border-slate-800 transition-all duration-200 group text-left"
+                aria-label={`Previous topic: ${prevLink.topic.title}`}
+              >
+                <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-1.5 group-hover:-translate-x-1 transition-transform duration-300">
+                  <span aria-hidden="true" className="mr-1.5">←</span> Previous topic
+                </div>
+                <div className="text-[15px] sm:text-[16px] font-semibold text-slate-700 dark:text-slate-300 group-hover:text-primary transition-colors leading-snug">
+                  {prevLink.topic.title}
+                </div>
+              </Link>
+            ) : (
+              <div className="flex-1"></div>
+            )}
+            
+            {nextLink ? (
+              <Link 
+                to={`/unit/${nextLink.unit.id}/topic/${nextLink.topic.id}`}
+                className="flex-1 flex flex-col items-start sm:items-end p-4 sm:p-5 rounded-xl border border-transparent hover:bg-slate-50 hover:border-slate-200 dark:hover:bg-[#0a0c10] dark:hover:border-slate-800 transition-all duration-200 group text-left sm:text-right"
+                aria-label={`Next topic: ${nextLink.topic.title}`}
+              >
+                <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-1.5 group-hover:translate-x-1 transition-transform duration-300">
+                  Next topic <span aria-hidden="true" className="ml-1.5">→</span>
+                </div>
+                <div className="text-[15px] sm:text-[16px] font-semibold text-slate-700 dark:text-slate-300 group-hover:text-primary transition-colors leading-snug">
+                  {nextLink.topic.title}
+                </div>
+              </Link>
+            ) : (
+              <div className="flex-1"></div>
+            )}
           </div>
         </div>
-      )}
+
+        {/* Right Column - Desktop Table of Contents (Sticky, Top-Right) */}
+        {topic.sections && topic.sections.length > 0 && (
+          <aside className="contents-panel hidden lg:block w-[280px] sticky top-[76px] self-start z-20">
+            <div className="max-h-[calc(100vh-6rem)] flex flex-col rounded-xl border border-slate-200 dark:border-white/10 bg-slate-50/70 dark:bg-[#0c0d14]/80 backdrop-blur-md p-4 shadow-sm">
+              
+              {/* Contents Header */}
+              <div className="flex items-center justify-between pb-3 mb-3 border-b border-slate-200/80 dark:border-white/10">
+                <h3 className="text-xs font-bold uppercase tracking-widest text-slate-700 dark:text-slate-300">
+                  Contents
+                </h3>
+                <span className="text-[11px] font-mono px-2 py-0.5 rounded-full bg-slate-200/60 dark:bg-white/10 text-slate-500 dark:text-slate-400 font-medium">
+                  {topic.sections.length}
+                </span>
+              </div>
+
+              {/* Scrollable Navigation List with pure anchor links */}
+              <nav 
+                aria-label="Table of contents"
+                className="contents-list overflow-y-auto pr-1 space-y-1 custom-scrollbar overscroll-contain"
+              >
+                {topic.sections.map((section, idx) => {
+                  const slugId = SECTION_SLUG_MAP[section.id] || section.id;
+                  const displayTitle = getNumberedTitle(section.title, idx);
+                  const isActive = activeSectionId === slugId || activeSectionId === section.id;
+                  
+                  return (
+                    <a
+                      key={section.id}
+                      href={`#${slugId}`}
+                      className={`group flex items-start py-1.5 px-2.5 rounded-lg text-[13px] leading-snug transition-all ${
+                        isActive
+                          ? 'bg-primary/10 text-primary dark:text-indigo-400 font-semibold'
+                          : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-100/70 dark:hover:bg-white/5'
+                      }`}
+                      title={section.title}
+                    >
+                      <span className="line-clamp-2">{displayTitle}</span>
+                    </a>
+                  );
+                })}
+              </nav>
+            </div>
+          </aside>
+        )}
+
+      </div>
     </div>
   );
 }
