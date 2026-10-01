@@ -1,0 +1,39 @@
+{
+  "id": "ir",
+  "title": "IR Spectroscopy",
+  "shortDescription": "Molecular vibrations, instrumentation, FTIR, and interpretation.",
+  "sections": [
+    {
+      "id": "theory",
+      "path": "./sections/theory.json"
+    },
+    {
+      "id": "molecular-vibrations",
+      "path": "./sections/molecular-vibrations.json"
+    },
+    {
+      "id": "sample-handling",
+      "path": "./sections/sample-handling.json"
+    },
+    {
+      "id": "dispersive-ir-instrumentation",
+      "path": "./sections/dispersive-ir-instrumentation.json"
+    },
+    {
+      "id": "ft-ir-instrumentation",
+      "path": "./sections/ft-ir-instrumentation.json"
+    },
+    {
+      "id": "factors-affecting-vibrational-frequencies",
+      "path": "./sections/factors-affecting-vibrational-frequencies.json"
+    },
+    {
+      "id": "applications",
+      "path": "./sections/applications.json"
+    },
+    {
+      "id": "data-interpretation",
+      "path": "./sections/data-interpretation.json"
+    }
+  ]
+}

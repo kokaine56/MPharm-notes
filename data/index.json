@@ -1,0 +1,11 @@
+{
+  "units": [
+    {
+      "id": "unit-1",
+      "code": "UNIT I",
+      "title": "Spectroscopic Techniques",
+      "status": "available",
+      "path": "./units/unit-1/unit.json"
+    }
+  ]
+}

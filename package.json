@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "validate-content": "node validate-content.js",
+    "validate:content": "node scripts/validate-content.js",
+    "generate:unit1": "node scripts/generate-all.js"
   },
   "dependencies": {
     "clsx": "^2.1.1",

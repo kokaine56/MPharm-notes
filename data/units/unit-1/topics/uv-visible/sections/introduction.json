@@ -1,0 +1,27 @@
+{
+  "id": "introduction",
+  "title": "Introduction",
+  "order": 1,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "UV-Visible spectroscopy is a quantitative analytical technique that measures the absorption of ultraviolet (UV) and visible electromagnetic radiation by a substance."
+    },
+    {
+      "type": "data-table",
+      "headers": ["Region", "Wavelength Range (nm)"],
+      "rows": [
+        ["Far UV (Vacuum UV)", "10 - 200 nm"],
+        ["Near UV (Analytical)", "200 - 400 nm"],
+        ["Visible", "400 - 800 nm"]
+      ]
+    },
+    {
+      "type": "key-points",
+      "items": [
+        "The absorption of UV-Vis radiation causes excitation of valence electrons.",
+        "It is widely used for quantitative determination of highly conjugated organic compounds and transition metal ions."
+      ]
+    }
+  ]
+}

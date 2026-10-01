@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
-import { ChevronRight, ChevronDown, BookOpen, Layers } from 'lucide-react';
 import { clsx } from 'clsx';
 
 export default function Sidebar({ data, isMobile, closeSidebar }) {
@@ -16,7 +15,6 @@ export default function Sidebar({ data, isMobile, closeSidebar }) {
     }));
   };
 
-  // Auto-expand current unit
   React.useEffect(() => {
     const currentUnitMatch = pathname.match(/\/unit\/([^/]+)/);
     if (currentUnitMatch) {
@@ -29,78 +27,70 @@ export default function Sidebar({ data, isMobile, closeSidebar }) {
 
   return (
     <div className="h-full flex flex-col pt-6 pb-20 overflow-y-auto w-full">
-      <div className="px-6 mb-6">
+      <div className="px-5 mb-8">
         <Link 
           to="/" 
           onClick={() => isMobile && closeSidebar()}
-          className="flex items-center gap-3 text-slate-800 dark:text-white font-bold text-lg hover:text-primary transition-colors"
+          className="text-slate-800 dark:text-slate-100 font-bold tracking-tight hover:text-primary transition-colors"
         >
-          <div className="p-2 bg-primary/10 rounded-lg text-primary">
-            <BookOpen size={20} />
-          </div>
-          <span>MPAT Dashboard</span>
+          MPAT Contents
         </Link>
       </div>
 
-      <div className="flex-1 px-4">
-        <p className="px-2 text-xs font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-4">
-          Course Content
-        </p>
-
-        <nav className="space-y-1">
+      <div className="flex-1 px-3">
+        <nav className="space-y-4">
           {data.units.map((unit) => {
-            const isExpanded = expandedUnits[unit.id];
+            const isExpanded = expandedUnits[unit.id] !== false; // Default expanded for current unit
             
             return (
-              <div key={unit.id} className="mb-2">
+              <div key={unit.id}>
                 <button
                   onClick={() => toggleUnit(unit.id)}
-                  className="w-full flex items-center justify-between p-2 rounded-lg text-left text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/50 transition-colors"
+                  className="w-full text-left px-2 py-1 mb-1"
                 >
-                  <div className="flex items-center gap-2 truncate">
-                    <Layers size={16} className="text-slate-400 flex-shrink-0" />
-                    <span className="font-semibold text-sm truncate">
-                      Unit {unit.number}: {unit.title}
-                    </span>
-                  </div>
-                  {isExpanded ? (
-                    <ChevronDown size={16} className="text-slate-400 flex-shrink-0" />
-                  ) : (
-                    <ChevronRight size={16} className="text-slate-400 flex-shrink-0" />
-                  )}
+                  <p className="text-[11px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider mb-0.5">
+                    Unit {unit.number}
+                  </p>
+                  <p className="text-sm font-semibold text-slate-800 dark:text-slate-200">
+                    {unit.title}
+                  </p>
                 </button>
                 
                 {isExpanded && (
-                  <div className="mt-1 ml-4 pl-3 border-l border-slate-200 dark:border-slate-800 space-y-1">
+                  <div className="mt-1 space-y-0.5">
                     <NavLink
                       to={`/unit/${unit.id}`}
                       onClick={() => isMobile && closeSidebar()}
+                      end
                       className={({ isActive }) => clsx(
-                        "block px-3 py-1.5 text-sm rounded-md transition-colors",
+                        "block px-3 py-1.5 text-sm transition-colors border-l-2",
                         isActive 
-                          ? "bg-primary/10 text-primary font-medium" 
-                          : "text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/50 hover:text-slate-900 dark:hover:text-slate-200"
+                          ? "border-primary text-primary font-medium bg-primary/5" 
+                          : "border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200"
                       )}
                     >
-                      Unit Overview
+                      Overview
                     </NavLink>
                     
-                    {unit.topics.map((topic) => (
-                      <NavLink
-                        key={topic.id}
-                        to={`/unit/${unit.id}/topic/${topic.id}`}
-                        onClick={() => isMobile && closeSidebar()}
-                        className={({ isActive }) => clsx(
-                          "block px-3 py-1.5 text-sm rounded-md transition-colors truncate",
-                          isActive 
-                            ? "bg-primary text-white shadow-sm font-medium" 
-                            : "text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800/50 hover:text-slate-900 dark:hover:text-slate-200"
-                        )}
-                        title={topic.title}
-                      >
-                        {topic.title}
-                      </NavLink>
-                    ))}
+                    {unit.topics.map((topic, index) => {
+                      const topicNumber = String(index + 1).padStart(2, '0');
+                      return (
+                        <NavLink
+                          key={topic.id}
+                          to={`/unit/${unit.id}/topic/${topic.id}`}
+                          onClick={() => isMobile && closeSidebar()}
+                          className={({ isActive }) => clsx(
+                            "flex px-3 py-1.5 text-[14px] transition-colors border-l-2 leading-snug",
+                            isActive 
+                              ? "border-primary text-primary font-medium bg-primary/5" 
+                              : "border-transparent text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200"
+                          )}
+                        >
+                          <span className="opacity-50 mr-2 text-[12px] font-mono mt-0.5">{topicNumber}</span>
+                          <span>{topic.title}</span>
+                        </NavLink>
+                      )
+                    })}
                   </div>
                 )}
               </div>

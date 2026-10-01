@@ -1,0 +1,11 @@
+{
+  "id": "sample-handling",
+  "title": "Sample Handling",
+  "order": 3,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Content for Sample Handling goes here."
+    }
+  ]
+}

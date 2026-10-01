@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import { fetchAndParseNotes } from './utils/markdownParser';
+import { fetchStudyData } from './content';
 
 import StudyLayout from './layouts/StudyLayout';
 import Dashboard from './pages/Dashboard';
@@ -15,11 +15,11 @@ function App() {
   useEffect(() => {
     async function loadData() {
       try {
-        const parsedData = await fetchAndParseNotes();
+        const parsedData = await fetchStudyData();
         if (parsedData) {
           setData(parsedData);
         } else {
-          setError("Could not parse notes.md");
+          setError("Could not load study content structure");
         }
       } catch (err) {
         setError(err.message);

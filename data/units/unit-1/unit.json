@@ -1,0 +1,62 @@
+{
+  "id": "unit-1",
+  "code": "UNIT I",
+  "title": "Spectroscopic Techniques",
+  "description": "A comprehensive study of major spectroscopic analytical techniques including UV-Visible, IR, Spectrofluorimetry, Flame Emission, and Atomic Absorption Spectroscopy.",
+  "learningObjectives": [
+    "Understand the interaction of electromagnetic radiation with matter.",
+    "Explain the principles, theory, and laws governing spectroscopic techniques.",
+    "Describe the instrumentation and components of various spectrometers.",
+    "Understand the factors affecting spectra and spectral shifts.",
+    "Apply spectroscopic techniques for quantitative and qualitative pharmaceutical analysis."
+  ],
+  "importantConcepts": [
+    "Electromagnetic radiation",
+    "Electronic transitions",
+    "Beer-Lambert law",
+    "Molecular vibrations",
+    "FTIR",
+    "Fluorescence",
+    "Atomic emission",
+    "Atomic absorption"
+  ],
+  "examPreparation": {
+    "formulas": [
+      "A = εbc",
+      "ΔE = hν",
+      "ν̄ = 1/(2πc) √(k/μ)"
+    ],
+    "longAnswerTopics": [
+      "Instrumentation of double beam UV spectrophotometer",
+      "Principle and instrumentation of FTIR",
+      "Factors affecting fluorescence"
+    ]
+  },
+  "topics": [
+    {
+      "id": "uv-visible",
+      "title": "UV-Visible Spectroscopy",
+      "path": "./topics/uv-visible/topic.json"
+    },
+    {
+      "id": "ir",
+      "title": "IR Spectroscopy",
+      "path": "./topics/ir/topic.json"
+    },
+    {
+      "id": "spectrofluorimetry",
+      "title": "Spectrofluorimetry",
+      "path": "./topics/spectrofluorimetry/topic.json"
+    },
+    {
+      "id": "flame-emission",
+      "title": "Flame Emission Spectroscopy",
+      "path": "./topics/flame-emission/topic.json"
+    },
+    {
+      "id": "aas",
+      "title": "Atomic Absorption Spectroscopy",
+      "path": "./topics/aas/topic.json"
+    }
+  ]
+}

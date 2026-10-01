@@ -1,0 +1,19 @@
+{
+  "id": "principle",
+  "title": "Principle",
+  "order": 1,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Atomic Absorption Spectroscopy (AAS) measures the absorption of characteristic resonance radiation by unexcited ground-state atoms in a gaseous cloud."
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Source: Hollow Cathode Lamp (HCL) made of the target element provides the highly specific characteristic radiation.",
+        "Atomizer: Flame (Air-Acetylene) or Electrothermal (Graphite Furnace).",
+        "Detection: Monochromator is placed AFTER the flame to block flame emission and only measure transmitted HCL radiation."
+      ]
+    }
+  ]
+}

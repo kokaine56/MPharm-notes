@@ -1,0 +1,6 @@
+{
+  "id": "uv-vis-flow",
+  "type": "process-flow",
+  "title": "UV-Vis Instrumentation",
+  "nodes": ["Source", "Monochromator", "Sample Cell", "Detector", "Readout"]
+}

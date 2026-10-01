@@ -1,0 +1,11 @@
+{
+  "id": "laws",
+  "title": "Laws",
+  "order": 3,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Content for Laws goes here."
+    }
+  ]
+}

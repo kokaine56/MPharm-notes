@@ -1,0 +1,39 @@
+{
+  "id": "theory",
+  "title": "Theory",
+  "order": 2,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Absorption of UV-Visible radiation results in the excitation of electrons from lower energy molecular orbitals (bonding or non-bonding) to higher energy antibonding orbitals."
+    },
+    {
+      "type": "formula",
+      "latex": "\\Delta E = h\\nu = \\frac{hc}{\\lambda}",
+      "description": "Energy gap relation to wavelength"
+    },
+    {
+      "type": "subheading",
+      "content": "Electronic Transitions"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "σ → σ*: High energy (vacuum UV <150 nm). Found in alkanes (e.g., Methane).",
+        "n → σ*: Lower energy (150-250 nm). Found in saturated compounds with heteroatoms (O, N, S, Halogens).",
+        "π → π*: Occurs in unsaturated compounds (double/triple bonds). Peak around 170-200 nm, heavily bathochromically shifted by conjugation.",
+        "n → π*: Occurs in compounds with multiple bonds containing heteroatoms (e.g., C=O). Lowest energy transition (longest wavelength)."
+      ]
+    },
+    {
+      "type": "definition",
+      "term": "Chromophore",
+      "definition": "A covalently bonded group of atoms that absorbs characteristic UV/Vis radiation regardless of whether color is produced (e.g., C=C, C=O, -NO2)."
+    },
+    {
+      "type": "definition",
+      "term": "Auxochrome",
+      "definition": "A saturated functional group with non-bonding electrons that, when attached to a chromophore, alters both the wavelength (bathochromic shift) and intensity (hyperchromic effect) of absorption (e.g., -OH, -NH2)."
+    }
+  ]
+}

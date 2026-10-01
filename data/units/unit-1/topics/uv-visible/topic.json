@@ -1,0 +1,47 @@
+{
+  "id": "uv-visible",
+  "title": "UV-Visible Spectroscopy",
+  "shortDescription": "Electronic transitions, Beer-Lambert law, instrumentation, solvents and applications.",
+  "sections": [
+    {
+      "id": "introduction",
+      "path": "./sections/introduction.json"
+    },
+    {
+      "id": "theory",
+      "path": "./sections/theory.json"
+    },
+    {
+      "id": "laws",
+      "path": "./sections/laws.json"
+    },
+    {
+      "id": "beer-lambert-law",
+      "path": "./sections/beer-lambert-law.json"
+    },
+    {
+      "id": "instrumentation",
+      "path": "./sections/instrumentation.json"
+    },
+    {
+      "id": "choice-of-solvents",
+      "path": "./sections/choice-of-solvents.json"
+    },
+    {
+      "id": "solvent-effect",
+      "path": "./sections/solvent-effect.json"
+    },
+    {
+      "id": "applications",
+      "path": "./sections/applications.json"
+    },
+    {
+      "id": "difference-spectroscopy",
+      "path": "./sections/difference-spectroscopy.json"
+    },
+    {
+      "id": "derivative-spectroscopy",
+      "path": "./sections/derivative-spectroscopy.json"
+    }
+  ]
+}

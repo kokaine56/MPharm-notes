@@ -1,0 +1,42 @@
+{
+  "id": "beer-lambert-law",
+  "title": "Beer-Lambert Law",
+  "order": 4,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "The Beer-Lambert Law is the fundamental principle of quantitative spectrophotometry."
+    },
+    {
+      "type": "formula",
+      "latex": "A = \\varepsilon b c",
+      "description": "Beer's Law"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "A = Absorbance (no units)",
+        "ε = Molar absorptivity (L·mol⁻¹·cm⁻¹)",
+        "b = Path length (usually 1 cm)",
+        "c = Concentration of the analyte (mol/L)"
+      ]
+    },
+    {
+      "type": "formula",
+      "latex": "A = -\\log_{10}(T) = 2 - \\log_{10}(\\%T)",
+      "description": "Relation of Absorbance to Transmittance"
+    },
+    {
+      "type": "subheading",
+      "content": "Deviations from Beer's Law"
+    },
+    {
+      "type": "numbered-list",
+      "items": [
+        "Real Deviations: Occur at high concentrations (>0.01M) where electrostatic interactions alter absorptivity.",
+        "Chemical Deviations: Analyte dissociates, associates, or reacts with the solvent.",
+        "Instrumental Deviations: Polychromatic light, stray light, mismatched cuvettes."
+      ]
+    }
+  ]
+}

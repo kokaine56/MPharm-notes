@@ -1,0 +1,11 @@
+{
+  "id": "derivative-spectroscopy",
+  "title": "Derivative Spectroscopy",
+  "order": 10,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Content for Derivative Spectroscopy goes here."
+    }
+  ]
+}

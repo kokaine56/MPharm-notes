@@ -23,27 +23,22 @@ export function normalizeMarkdown(text) {
   });
 
   // 2. Fix inline electronic transitions: \sigma \rightarrow \sigma^* to σ → σ*
-  // The user requested that the asterisk should be attached.
   normalized = normalized.replace(/\\sigma\s*\\rightarrow\s*\\sigma\^*/g, 'σ → σ*');
   normalized = normalized.replace(/n\s*\\rightarrow\s*\\sigma\^*/g, 'n → σ*');
   normalized = normalized.replace(/\\pi\s*\\rightarrow\s*\\pi\^*/g, 'π → π*');
   normalized = normalized.replace(/n\s*\\rightarrow\s*\\pi\^*/g, 'n → π*');
-
-  // Also catch Unicode versions that might be broken
   normalized = normalized.replace(/σ\s*→\s*σ\s*\*/g, 'σ → σ*');
   normalized = normalized.replace(/n\s*→\s*σ\s*\*/g, 'n → σ*');
   normalized = normalized.replace(/π\s*→\s*π\s*\*/g, 'π → π*');
   normalized = normalized.replace(/n\s*→\s*π\s*\*/g, 'n → π*');
 
   // 3. Normal text symbols (outside of $$ blocks)
-  // We'll temporarily mask $$ blocks to avoid changing them
   const mathBlocks = [];
   normalized = normalized.replace(/\$\$(.*?)\$\$/gs, (match) => {
     mathBlocks.push(match);
     return `__MATH_BLOCK_${mathBlocks.length - 1}__`;
   });
 
-  // Safe unicode replacements outside math blocks
   const unicodeMap = {
     '\\\\lambda_?\\{?max\\}?': 'λmax',
     '\\\\lambda': 'λ',
@@ -65,25 +60,67 @@ export function normalizeMarkdown(text) {
     normalized = normalized.replace(new RegExp(key, 'g'), value);
   }
 
-  // Restore math blocks
   normalized = normalized.replace(/__MATH_BLOCK_(\d+)__/g, (match, index) => {
     return mathBlocks[parseInt(index, 10)];
   });
 
   // 4. Diagram Replacements
-  // Linear Flow Diagrams (A \n ↓ \n B \n ↓ \n C)
-  normalized = normalized.replace(/(?:^([^\n]+)\n\s*↓\s*\n)+([^\n]+)$/gm, (match) => {
-    const steps = match.split(/\n\s*↓\s*\n/).map(s => s.trim());
-    return '```flow\n' + steps.join('\n') + '\n```';
-  });
-
-  // Double beam UV spectrophotometer specific diagram replacement
-  const doubleBeamRegex = /Double-beam UV spectrophotometer\s*\n\s*→ Reference cell →\s*\nSource → Monochromator →\s*→ Detector → Display/g;
-  normalized = normalized.replace(doubleBeamRegex, '```double-beam\n```');
+  
+  // Double-beam UV spectrophotometer
+  normalized = normalized.replace(/Basic diagram\s*\n\s*┌──→ Reference cell ──→ Detector[\s\S]*?Display/g, '```double-beam\n```');
   
   // Michelson Interferometer specific diagram replacement (if it exists as ascii)
   const michelsonRegex = /Fixed Mirror\s*\n\s*↑\s*\n\s*│\s*\nIR Source → Beam Splitter\s*\n\s*│\s*\n\s*↓\s*\n\s*Moving Mirror/g;
   normalized = normalized.replace(michelsonRegex, '```michelson\n```');
+
+  // Molecular Vibrations Tree
+  const molVibJson = JSON.stringify({
+    title: "Classification of Molecular Vibrations",
+    root: "Molecular Vibrations",
+    branches: [
+      {
+        label: "Stretching",
+        children: ["Symmetric stretching", "Asymmetric stretching"]
+      },
+      {
+        label: "Bending",
+        children: ["Scissoring", "Rocking", "Wagging", "Twisting"]
+      }
+    ]
+  }, null, 2);
+  normalized = normalized.replace(/Simple classification\s*\n\s*Molecular vibration[\s\S]*?Twisting/g, `\`\`\`tree\n${molVibJson}\n\`\`\``);
+
+  // Memory Map Tree
+  const memoryMapJson = JSON.stringify({
+    title: "UNIT I — MEMORY MAP",
+    root: "SPECTROSCOPIC TECHNIQUES",
+    branches: [
+      {
+        label: "UV-Visible",
+        children: ["Electronic transitions"]
+      },
+      {
+        label: "IR",
+        children: ["Molecular vibrations"]
+      },
+      {
+        label: "Spectrofluorimetry",
+        children: ["Fluorescence emission"]
+      },
+      {
+        label: "Atomic Spectroscopy",
+        children: ["Flame emission (Excited atoms)", "AAS (Ground-state atoms)"]
+      }
+    ]
+  }, null, 2);
+  normalized = normalized.replace(/UNIT I — ONE-PAGE MEMORY MAP[\s\S]*?Ground-state atoms/g, `\`\`\`tree\n${memoryMapJson}\n\`\`\``);
+
+  // Linear Flow Diagrams (A \n ↓ \n B \n ↓ \n C)
+  // We use a stricter regex that avoids matching lines with ascii structural characters.
+  normalized = normalized.replace(/(?:^([^┌│└┼\n]+)\n\s*↓\s*\n)+([^┌│└┼\n]+)$/gm, (match) => {
+    const steps = match.split(/\n\s*↓\s*\n/).map(s => s.trim());
+    return '```flow\n' + steps.join('\n') + '\n```';
+  });
 
   return normalized;
 }
@@ -164,7 +201,6 @@ export function parseMarkdownStructure(markdownText) {
   
   saveCurrentTopic();
 
-  // Extract sections
   units.forEach(unit => {
     unit.topics.forEach(topic => {
       topic.sections = extractSections(topic.content);

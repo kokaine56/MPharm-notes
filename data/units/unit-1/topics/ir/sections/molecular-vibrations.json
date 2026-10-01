@@ -1,0 +1,15 @@
+{
+  "id": "molecular-vibrations",
+  "title": "Molecular Vibrations",
+  "order": 2,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Molecules are not completely rigid; their bonds undergo continuous stretching and bending."
+    },
+    {
+      "type": "diagram",
+      "id": "molecular-vibrations"
+    }
+  ]
+}

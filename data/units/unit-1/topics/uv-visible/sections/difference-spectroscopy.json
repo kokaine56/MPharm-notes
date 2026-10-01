@@ -1,0 +1,11 @@
+{
+  "id": "difference-spectroscopy",
+  "title": "Difference Spectroscopy",
+  "order": 9,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Content for Difference Spectroscopy goes here."
+    }
+  ]
+}

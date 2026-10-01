@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
-import { Menu, X, Sun, Moon } from 'lucide-react';
+import { Menu, Moon, Sun } from 'lucide-react';
 import Sidebar from '../components/Sidebar';
 import { clsx } from 'clsx';
 
@@ -22,19 +22,19 @@ export default function StudyLayout({ data }) {
   };
 
   return (
-    <div className="flex h-screen overflow-hidden bg-background-light dark:bg-background transition-colors duration-300">
+    <div className="flex h-screen overflow-hidden bg-white dark:bg-[#07080C] transition-colors duration-200">
       
       {/* Mobile Sidebar Overlay */}
       {sidebarOpen && (
         <div 
-          className="fixed inset-0 bg-black/50 z-40 lg:hidden backdrop-blur-sm"
+          className="fixed inset-0 bg-black/60 z-40 lg:hidden"
           onClick={() => setSidebarOpen(false)}
         />
       )}
 
       {/* Sidebar */}
       <aside className={clsx(
-        "fixed inset-y-0 left-0 z-50 w-72 glass-panel border-r border-slate-200 dark:border-white/10 transform transition-transform duration-300 ease-in-out lg:translate-x-0 lg:static lg:block",
+        "fixed inset-y-0 left-0 z-50 w-[260px] bg-slate-50 dark:bg-[#0a0c10] border-r border-slate-200 dark:border-white/5 transform transition-transform duration-300 ease-in-out lg:translate-x-0 lg:static lg:block flex-shrink-0",
         sidebarOpen ? "translate-x-0" : "-translate-x-full"
       )}>
         <Sidebar data={data} isMobile={true} closeSidebar={() => setSidebarOpen(false)} />
@@ -43,39 +43,33 @@ export default function StudyLayout({ data }) {
       {/* Main Content Area */}
       <main className="flex-1 flex flex-col h-full min-w-0 overflow-hidden relative">
         
-        {/* Header */}
-        <header className="h-16 glass-header flex items-center justify-between px-4 sticky top-0 z-30">
+        {/* Compact Header (52px) */}
+        <header className="h-[52px] glass-header flex items-center justify-between px-4 sticky top-0 z-30">
           <div className="flex items-center gap-3">
             <button 
-              className="p-2 rounded-md lg:hidden text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+              className="p-1.5 -ml-1.5 rounded-md lg:hidden text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
               onClick={() => setSidebarOpen(true)}
             >
               <Menu size={20} />
             </button>
-            <div className="hidden sm:block">
-              <h1 className="text-sm font-bold text-slate-800 dark:text-white">M.Pharm | Semester 1 | MPAT</h1>
-            </div>
-            <div className="sm:hidden">
-              <h1 className="text-sm font-bold text-slate-800 dark:text-white">MPAT</h1>
+            <div className="font-semibold text-sm text-slate-800 dark:text-slate-200 tracking-tight">
+              <span className="hidden sm:inline">M.Pharm | Semester 1 | MPAT</span>
+              <span className="sm:hidden">MPAT</span>
             </div>
           </div>
           
-          <div className="flex items-center gap-2">
-            <button 
-              onClick={toggleTheme}
-              className="p-2 rounded-full text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
-              title="Toggle Theme"
-            >
-              {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
-            </button>
-          </div>
+          <button 
+            onClick={toggleTheme}
+            className="p-1.5 -mr-1.5 rounded-md text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+            title="Toggle Theme"
+          >
+            {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
+          </button>
         </header>
 
         {/* Scrollable Page Content */}
         <div className="flex-1 overflow-y-auto scroll-smooth">
-          <div className="mx-auto max-w-[1400px]">
-            <Outlet />
-          </div>
+          <Outlet />
         </div>
       </main>
 

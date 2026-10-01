@@ -4,63 +4,48 @@
 
 @layer base {
   body {
-    @apply bg-background-light text-slate-800 dark:bg-background dark:text-slate-200 antialiased selection:bg-primary/30;
+    @apply bg-white text-slate-800 dark:bg-[#07080C] dark:text-slate-200 antialiased selection:bg-primary/30;
   }
 }
 
 @layer utilities {
-  .glass-panel {
-    @apply bg-white/70 dark:bg-[#0f111a]/70 backdrop-blur-md border border-slate-200 dark:border-white/10;
-  }
-  
   .glass-header {
-    @apply bg-white/80 dark:bg-[#07080C]/80 backdrop-blur-lg border-b border-slate-200 dark:border-white/10;
+    @apply bg-white/90 dark:bg-[#07080C]/90 backdrop-blur-md border-b border-slate-200 dark:border-white/5;
   }
-}
-
-/* Custom Katex/Math styles */
-.math-display {
-  @apply overflow-x-auto py-2;
-}
-
-/* Table styles for markdown */
-.markdown-table-wrapper {
-  @apply overflow-x-auto my-6 rounded-lg border border-slate-200 dark:border-slate-800;
-}
-
-.markdown-table {
-  @apply w-full text-left border-collapse;
-}
-
-.markdown-table th {
-  @apply bg-slate-50 dark:bg-slate-900 p-3 font-semibold border-b border-slate-200 dark:border-slate-800;
-}
-
-.markdown-table td {
-  @apply p-3 border-b border-slate-200 dark:border-slate-800/50;
-}
-
-/* Callouts */
-.callout {
-  @apply my-6 p-4 rounded-lg border-l-4;
-}
-
-.callout-important {
-  @apply bg-red-50 dark:bg-red-900/10 border-red-500 text-red-900 dark:text-red-200;
-}
-
-.callout-definition {
-  @apply bg-blue-50 dark:bg-blue-900/10 border-blue-500 text-blue-900 dark:text-blue-200;
-}
-
-.callout-note {
-  @apply bg-yellow-50 dark:bg-yellow-900/10 border-yellow-500 text-yellow-900 dark:text-yellow-200;
 }
 
 /* KaTeX Formula Card Style */
 .katex-display {
-  @apply bg-indigo-50/50 dark:bg-indigo-900/10 border-l-4 border-indigo-500 rounded-r-xl py-6 px-4 my-8 overflow-x-auto shadow-sm;
+  @apply bg-slate-50 dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800 rounded-lg py-5 px-4 my-6 overflow-x-auto shadow-sm;
 }
 .katex-display > .katex {
-  @apply text-lg md:text-xl text-indigo-900 dark:text-indigo-200;
+  @apply text-[1.1rem] md:text-lg text-slate-900 dark:text-slate-100;
+}
+
+/* Table styles for markdown */
+.markdown-table-wrapper {
+  @apply overflow-x-auto my-6 border border-slate-200 dark:border-slate-800 rounded-lg;
+}
+
+.markdown-table {
+  @apply w-full text-left border-collapse text-sm md:text-base;
+}
+
+.markdown-table th {
+  @apply bg-slate-50 dark:bg-slate-900/50 p-3 font-semibold border-b border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white;
+}
+
+.markdown-table td {
+  @apply p-3 border-b border-slate-200 dark:border-slate-800/50 text-slate-700 dark:text-slate-300 align-top;
+}
+
+/* Remove default prose margins and override to match textbook style */
+.prose p {
+  @apply leading-[1.65] my-3;
+}
+.prose ul, .prose ol {
+  @apply my-3;
+}
+.prose li {
+  @apply my-1;
 }

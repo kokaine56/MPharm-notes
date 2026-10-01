@@ -1,0 +1,20 @@
+{
+  "id": "instrumentation",
+  "title": "Instrumentation",
+  "order": 5,
+  "blocks": [
+    {
+      "type": "process-flow",
+      "id": "uv-vis-flow"
+    },
+    {
+      "type": "bullet-list",
+      "items": [
+        "Radiation Sources: Deuterium lamp (UV), Tungsten-halogen lamp (Visible).",
+        "Monochromator: Gratings or prisms used to isolate a narrow waveband.",
+        "Sample Cells (Cuvettes): Quartz/fused silica (UV transparent), glass/plastic (visible only).",
+        "Detectors: Photomultiplier Tube (PMT), Photodiode Array (PDA)."
+      ]
+    }
+  ]
+}

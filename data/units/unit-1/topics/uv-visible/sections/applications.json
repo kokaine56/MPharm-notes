@@ -1,0 +1,11 @@
+{
+  "id": "applications",
+  "title": "Applications",
+  "order": 8,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Content for Applications goes here."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "data-interpretation",
+  "title": "Data Interpretation",
+  "order": 8,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "content": "Content for Data Interpretation goes here."
+    }
+  ]
+}
