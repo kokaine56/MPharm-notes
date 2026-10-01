@@ -170,8 +170,8 @@ export default function TopicPage({ data }) {
               <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-6 pb-2 border-b border-slate-100 dark:border-slate-800/60">
                 {section.title}
               </h2>
-              {section.content ? (
-                <MarkdownRenderer content={section.content} />
+              {section.blocks ? (
+                <MarkdownRenderer blocks={section.blocks} />
               ) : (
                 <div className="p-4 bg-red-50 text-red-600 border border-red-200 rounded-md text-sm">
                   ⚠️ <strong>Missing Content:</strong> Section data for "{section.title}" is missing or empty.
