@@ -72,7 +72,7 @@ export default function TopicPage({ data }) {
         }
       },
       {
-        rootMargin: '-76px 0px -65% 0px',
+        rootMargin: '-100px 0px -65% 0px',
         threshold: [0, 0.2]
       }
     );
@@ -197,9 +197,9 @@ export default function TopicPage({ data }) {
             )}
           </div>
 
-          {/* Mobile Sticky Contents Bar & Dropdown (Accessible while scrolling, lg:hidden) */}
+          {/* Mobile Sticky Contents Bar (Fixed compact height ~46px, lg:hidden) */}
           {topic.sections && topic.sections.length > 0 && (
-            <div className="lg:hidden sticky top-[52px] z-20 -mx-4 sm:-mx-6 px-4 sm:px-6 py-2 bg-white/95 dark:bg-[#07080C]/95 backdrop-blur-md border-b border-slate-200/80 dark:border-white/10 mb-8 transition-colors">
+            <div className="lg:hidden sticky top-[52px] z-30 -mx-4 sm:-mx-6 px-4 sm:px-6 py-2 bg-white/95 dark:bg-[#07080C]/95 backdrop-blur-md border-b border-slate-200/80 dark:border-white/10 mb-8 transition-colors">
               <button 
                 onClick={() => setMobileTocOpen(!mobileTocOpen)}
                 className="w-full flex items-center justify-between py-2 px-3 rounded-lg bg-slate-100/80 dark:bg-white/5 hover:bg-slate-200/60 dark:hover:bg-white/10 active:scale-[0.99] border border-slate-200/60 dark:border-white/5 transition-all text-left shadow-xs"
@@ -234,55 +234,65 @@ export default function TopicPage({ data }) {
                 </div>
               </button>
               
-              {/* Expanded Dropdown Panel */}
+              {/* Floating Dropdown Panel with Backdrop - Does not shift page content */}
               {mobileTocOpen && (
-                <div className="mt-2 p-2 border border-slate-200/80 dark:border-white/10 rounded-xl bg-white dark:bg-[#0c0d14] shadow-xl max-h-[min(380px,calc(100vh-140px))] overflow-y-auto custom-scrollbar">
-                  <nav className="flex flex-col space-y-1">
-                    {topic.sections.map((section, idx) => {
-                      const slugId = SECTION_SLUG_MAP[section.id] || section.id;
-                      const parsed = parseSectionTitle(section.title, idx);
-                      const isActive = activeSectionId === slugId || activeSectionId === section.id;
-                      
-                      return (
-                        <a
-                          key={section.id}
-                          href={`#${slugId}`}
-                          onClick={() => {
-                            setActiveSectionId(slugId);
-                            setMobileTocOpen(false);
-                          }}
-                          className={`group flex items-start gap-2.5 p-2.5 rounded-lg transition-colors text-[13px] leading-snug ${
-                            isActive
-                              ? 'bg-primary/10 text-primary dark:text-indigo-400 font-semibold'
-                              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-50 dark:hover:bg-white/5'
-                          }`}
-                        >
-                          <span className={`text-[11px] font-mono mt-0.5 px-1.5 py-0.5 rounded flex-shrink-0 ${
-                            isActive
-                              ? 'bg-primary/20 text-primary dark:text-indigo-300 font-bold'
-                              : 'bg-slate-100 dark:bg-white/5 text-slate-400 dark:text-slate-500'
-                          }`}>
-                            {parsed.num}
-                          </span>
-                          <span className="flex-1 break-words">
-                            {parsed.title}
-                          </span>
-                        </a>
-                      );
-                    })}
-                  </nav>
-                </div>
+                <>
+                  {/* Backdrop for easy click-to-dismiss */}
+                  <div 
+                    className="fixed inset-0 z-20 bg-black/25 dark:bg-black/50 backdrop-blur-[1px]"
+                    onClick={() => setMobileTocOpen(false)}
+                    aria-hidden="true"
+                  />
+                  
+                  {/* Floating Menu */}
+                  <div className="absolute left-4 right-4 sm:left-6 sm:right-6 top-full mt-1.5 z-30 p-2 border border-slate-200 dark:border-white/10 rounded-xl bg-white dark:bg-[#0c0d14] shadow-2xl max-h-[min(380px,calc(100vh-140px))] overflow-y-auto custom-scrollbar">
+                    <nav className="flex flex-col space-y-1">
+                      {topic.sections.map((section, idx) => {
+                        const slugId = SECTION_SLUG_MAP[section.id] || section.id;
+                        const parsed = parseSectionTitle(section.title, idx);
+                        const isActive = activeSectionId === slugId || activeSectionId === section.id;
+                        
+                        return (
+                          <a
+                            key={section.id}
+                            href={`#${slugId}`}
+                            onClick={() => {
+                              setActiveSectionId(slugId);
+                              setMobileTocOpen(false);
+                            }}
+                            className={`group flex items-start gap-2.5 p-2.5 rounded-lg transition-colors text-[13px] leading-snug ${
+                              isActive
+                                ? 'bg-primary/10 text-primary dark:text-indigo-400 font-semibold'
+                                : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-50 dark:hover:bg-white/5'
+                            }`}
+                          >
+                            <span className={`text-[11px] font-mono mt-0.5 px-1.5 py-0.5 rounded flex-shrink-0 ${
+                              isActive
+                                ? 'bg-primary/20 text-primary dark:text-indigo-300 font-bold'
+                                : 'bg-slate-100 dark:bg-white/5 text-slate-400 dark:text-slate-500'
+                            }`}>
+                              {parsed.num}
+                            </span>
+                            <span className="flex-1 break-words">
+                              {parsed.title}
+                            </span>
+                          </a>
+                        );
+                      })}
+                    </nav>
+                  </div>
+                </>
               )}
             </div>
           )}
 
           {/* Structured Content Rendering */}
-          <div className="study-content space-y-16 md:space-y-20">
+          <div className="study-content space-y-16 md:space-y-20 pt-1">
             {topic.sections ? topic.sections.map((section) => {
               const slugId = SECTION_SLUG_MAP[section.id] || section.id;
               
               return (
-                <section key={section.id} id={slugId} className="notes-section scroll-mt-24 pt-2">
+                <section key={section.id} id={slugId} className="notes-section scroll-mt-[120px] pt-2">
                   {/* Invisible anchor alias if slugId differs from original section.id */}
                   {slugId !== section.id && <span id={section.id} className="sr-only" aria-hidden="true" />}
                   
