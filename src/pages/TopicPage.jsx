@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
+import { ChevronDown, Check } from 'lucide-react';
 import MarkdownRenderer from '../components/MarkdownRenderer';
 
 const SECTION_SLUG_MAP = {
@@ -120,15 +121,31 @@ export default function TopicPage({ data }) {
     }
   }
 
-  const getNumberedTitle = (title, idx) => {
-    if (/^\d+\./.test(title.trim())) {
-      return title;
+  const parseSectionTitle = (title, idx) => {
+    const match = title.match(/^(\d+)\.\s*(.*)$/);
+    if (match) {
+      return {
+        num: String(match[1]).padStart(2, '0'),
+        title: match[2],
+        fullTitle: title
+      };
     }
-    return `${idx + 1}. ${title}`;
+    return {
+      num: String(idx + 1).padStart(2, '0'),
+      title: title,
+      fullTitle: `${idx + 1}. ${title}`
+    };
   };
 
+  const activeSection = topic.sections?.find(
+    s => (SECTION_SLUG_MAP[s.id] || s.id) === activeSectionId || s.id === activeSectionId
+  );
+  const activeDisplayTitle = activeSection 
+    ? parseSectionTitle(activeSection.title, 0).title 
+    : '';
+
   return (
-    <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-8">
+    <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 md:py-8">
       
       {/* 2-Column Responsive Layout: Main Content (Left) & Contents TOC (Right) */}
       <div className="notes-layout grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-8 items-start">
@@ -136,74 +153,94 @@ export default function TopicPage({ data }) {
         {/* Main Reading Column */}
         <div className="min-w-0 w-full pb-32">
           
-          {/* Navigation Breadcrumb */}
-          <div className="mb-4">
+          {/* Top Meta Bar: Navigation Breadcrumb & Mark Complete Pill */}
+          <div className="flex items-center justify-between gap-3 mb-4">
             <Link 
               to={`/unit/${unit.id}`} 
-              className="inline-flex items-center text-sm font-semibold text-slate-400 hover:text-primary transition-colors"
+              className="inline-flex items-center text-xs sm:text-sm font-semibold text-slate-400 hover:text-primary transition-colors truncate"
             >
               ← Back to Unit {unit.number} Overview
             </Link>
-          </div>
 
-          {/* Header */}
-          <div className="mb-8 pb-4 border-b border-slate-200 dark:border-slate-800/60 flex flex-col md:flex-row md:items-end justify-between gap-4">
-            <div>
-              <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-slate-100 mb-2 tracking-tight">
-                {topic.title}
-              </h1>
-              {topic.shortDescription && (
-                <p className="text-slate-500 dark:text-slate-400 text-[15px] leading-relaxed max-w-3xl">
-                  {topic.shortDescription}
-                </p>
-              )}
-            </div>
-            
             <button 
               onClick={toggleComplete}
-              className={`text-xs font-bold tracking-wider uppercase px-3.5 py-1.5 rounded-full transition-all border whitespace-nowrap self-start md:self-auto ${
+              className={`inline-flex items-center gap-1.5 text-xs font-bold tracking-wider uppercase px-3 py-1.5 rounded-full transition-all border whitespace-nowrap active:scale-95 flex-shrink-0 ${
                 isCompleted 
                   ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-600 dark:text-emerald-400 shadow-sm' 
-                  : 'bg-transparent border-slate-200 text-slate-500 dark:border-white/10 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-white/5'
+                  : 'bg-slate-100/80 dark:bg-white/5 border-slate-200 text-slate-600 dark:border-white/10 dark:text-slate-300 hover:bg-slate-200/60 dark:hover:bg-white/10'
               }`}
+              aria-label={isCompleted ? "Mark topic as incomplete" : "Mark topic as completed"}
             >
-              {isCompleted ? '✓ Completed' : 'Mark Complete'}
+              {isCompleted ? (
+                <>
+                  <Check size={13} className="stroke-[2.5]" />
+                  <span>Completed</span>
+                </>
+              ) : (
+                <>
+                  <span className="w-1.5 h-1.5 rounded-full bg-slate-400 dark:bg-slate-500" />
+                  <span>Mark Complete</span>
+                </>
+              )}
             </button>
           </div>
 
-          {/* Mobile Expandable Contents (Visible on Mobile & Tablet < lg) */}
+          {/* Header */}
+          <div className="mb-6 pb-4 border-b border-slate-200 dark:border-slate-800/60">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-slate-100 mb-2 tracking-tight">
+              {topic.title}
+            </h1>
+            {topic.shortDescription && (
+              <p className="text-slate-500 dark:text-slate-400 text-[14px] sm:text-[15px] leading-relaxed max-w-3xl">
+                {topic.shortDescription}
+              </p>
+            )}
+          </div>
+
+          {/* Mobile Sticky Contents Bar & Dropdown (Accessible while scrolling, lg:hidden) */}
           {topic.sections && topic.sections.length > 0 && (
-            <div className="lg:hidden mb-8">
+            <div className="lg:hidden sticky top-[52px] z-20 -mx-4 sm:-mx-6 px-4 sm:px-6 py-2 bg-white/95 dark:bg-[#07080C]/95 backdrop-blur-md border-b border-slate-200/80 dark:border-white/10 mb-8 transition-colors">
               <button 
                 onClick={() => setMobileTocOpen(!mobileTocOpen)}
-                className="w-full flex items-center justify-between p-3.5 bg-slate-50/80 dark:bg-[#0c0d14] border border-slate-200 dark:border-white/10 rounded-xl text-left shadow-sm backdrop-blur-md transition-all active:scale-[0.99]"
+                className="w-full flex items-center justify-between py-2 px-3 rounded-lg bg-slate-100/80 dark:bg-white/5 hover:bg-slate-200/60 dark:hover:bg-white/10 active:scale-[0.99] border border-slate-200/60 dark:border-white/5 transition-all text-left shadow-xs"
                 aria-expanded={mobileTocOpen}
-                aria-label="Toggle Table of Contents"
+                aria-label="Table of contents"
               >
-                <div className="flex items-center gap-2.5">
-                  <span className="font-bold text-xs text-slate-700 dark:text-slate-200 uppercase tracking-widest">
+                <div className="flex items-center gap-2 min-w-0 pr-2">
+                  <span className="font-bold text-[11px] tracking-wider text-slate-700 dark:text-slate-200 uppercase whitespace-nowrap">
                     Contents
                   </span>
-                  <span className="text-[11px] font-mono px-2 py-0.5 rounded-full bg-slate-200/60 dark:bg-white/10 text-slate-600 dark:text-slate-400">
+                  <span className="text-[10px] font-mono px-1.5 py-0.5 rounded-full bg-slate-200/70 dark:bg-white/10 text-slate-600 dark:text-slate-400 font-semibold">
                     {topic.sections.length}
                   </span>
+                  {activeDisplayTitle && (
+                    <>
+                      <span className="text-slate-300 dark:text-slate-700 text-xs">·</span>
+                      <span className="text-xs text-slate-500 dark:text-slate-400 truncate font-medium">
+                        {activeDisplayTitle}
+                      </span>
+                    </>
+                  )}
                 </div>
-                <div className="flex items-center gap-2">
-                  <span className="text-xs text-slate-400 font-medium">
-                    {mobileTocOpen ? 'Hide' : 'Jump to section'}
+
+                <div className="flex items-center gap-1.5 flex-shrink-0 text-slate-500 dark:text-slate-400">
+                  <span className="text-[11px] font-medium hidden xs:inline text-slate-400 dark:text-slate-500">
+                    {mobileTocOpen ? 'Close' : 'Jump'}
                   </span>
-                  <span className={`text-slate-400 text-xs transition-transform duration-200 ${mobileTocOpen ? 'rotate-180' : ''}`}>
-                    ▼
-                  </span>
+                  <ChevronDown 
+                    size={16} 
+                    className={`transition-transform duration-200 ease-out ${mobileTocOpen ? 'rotate-180 text-primary dark:text-indigo-400' : ''}`}
+                  />
                 </div>
               </button>
               
+              {/* Expanded Dropdown Panel */}
               {mobileTocOpen && (
-                <div className="mt-2 p-2 border border-slate-200 dark:border-white/10 rounded-xl bg-white dark:bg-[#0c0d14] shadow-lg max-h-[60vh] overflow-y-auto custom-scrollbar">
-                  <nav className="flex flex-col space-y-0.5">
+                <div className="mt-2 p-2 border border-slate-200/80 dark:border-white/10 rounded-xl bg-white dark:bg-[#0c0d14] shadow-xl max-h-[min(380px,calc(100vh-140px))] overflow-y-auto custom-scrollbar">
+                  <nav className="flex flex-col space-y-1">
                     {topic.sections.map((section, idx) => {
                       const slugId = SECTION_SLUG_MAP[section.id] || section.id;
-                      const displayTitle = getNumberedTitle(section.title, idx);
+                      const parsed = parseSectionTitle(section.title, idx);
                       const isActive = activeSectionId === slugId || activeSectionId === section.id;
                       
                       return (
@@ -214,13 +251,22 @@ export default function TopicPage({ data }) {
                             setActiveSectionId(slugId);
                             setMobileTocOpen(false);
                           }}
-                          className={`flex items-start text-left p-2.5 rounded-lg transition-colors text-[14px] leading-snug ${
+                          className={`group flex items-start gap-2.5 p-2.5 rounded-lg transition-colors text-[13px] leading-snug ${
                             isActive
                               ? 'bg-primary/10 text-primary dark:text-indigo-400 font-semibold'
-                              : 'text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-white/5'
+                              : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-50 dark:hover:bg-white/5'
                           }`}
                         >
-                          <span>{displayTitle}</span>
+                          <span className={`text-[11px] font-mono mt-0.5 px-1.5 py-0.5 rounded flex-shrink-0 ${
+                            isActive
+                              ? 'bg-primary/20 text-primary dark:text-indigo-300 font-bold'
+                              : 'bg-slate-100 dark:bg-white/5 text-slate-400 dark:text-slate-500'
+                          }`}>
+                            {parsed.num}
+                          </span>
+                          <span className="flex-1 break-words">
+                            {parsed.title}
+                          </span>
                         </a>
                       );
                     })}
@@ -231,16 +277,16 @@ export default function TopicPage({ data }) {
           )}
 
           {/* Structured Content Rendering */}
-          <div className="study-content space-y-16">
+          <div className="study-content space-y-16 md:space-y-20">
             {topic.sections ? topic.sections.map((section) => {
               const slugId = SECTION_SLUG_MAP[section.id] || section.id;
               
               return (
-                <section key={section.id} id={slugId} className="notes-section scroll-mt-24">
-                  {/* Anchor alias if slugId differs from original section.id */}
-                  {slugId !== section.id && <span id={section.id} className="scroll-mt-24 -mt-24 block pointer-events-none" />}
+                <section key={section.id} id={slugId} className="notes-section scroll-mt-24 pt-2">
+                  {/* Invisible anchor alias if slugId differs from original section.id */}
+                  {slugId !== section.id && <span id={section.id} className="sr-only" aria-hidden="true" />}
                   
-                  <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-6 pb-2 border-b border-slate-100 dark:border-white/5">
+                  <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100 mb-6 pb-2 border-b border-slate-100 dark:border-white/5 tracking-tight">
                     {section.title}
                   </h2>
                   
@@ -320,7 +366,7 @@ export default function TopicPage({ data }) {
               >
                 {topic.sections.map((section, idx) => {
                   const slugId = SECTION_SLUG_MAP[section.id] || section.id;
-                  const displayTitle = getNumberedTitle(section.title, idx);
+                  const parsed = parseSectionTitle(section.title, idx);
                   const isActive = activeSectionId === slugId || activeSectionId === section.id;
                   
                   return (
@@ -334,7 +380,7 @@ export default function TopicPage({ data }) {
                       }`}
                       title={section.title}
                     >
-                      <span className="line-clamp-2">{displayTitle}</span>
+                      <span className="line-clamp-2">{parsed.fullTitle}</span>
                     </a>
                   );
                 })}
